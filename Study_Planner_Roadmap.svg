@@ -1,13 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="710" viewBox="0 0 1600 710" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="750" viewBox="0 0 1600 750" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif">
 <defs>
   <pattern id="hatch" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
     <rect width="14" height="14" fill="#FBE5D6"/>
     <line x1="0" y1="0" x2="0" y2="14" stroke="#E08A3C" stroke-width="3" stroke-opacity="0.5"/>
   </pattern>
 </defs>
-<rect width="1600" height="710" fill="#FFFFFF"/>
+<rect width="1600" height="750" fill="#FFFFFF"/>
 <text x="40.0" y="56.0" font-size="40" fill="#1F3864" font-weight="bold" text-anchor="start" >Study Planner — Product Roadmap</text>
-<text x="40.0" y="92.0" font-size="20" fill="#5B6473" font-weight="normal" text-anchor="start" >8-week plan · baseline v2 · high-level stages and major milestones only (task detail lives in the Gantt Chart and Dependency Map)</text>
+<text x="40.0" y="92.0" font-size="20" fill="#5B6473" font-weight="normal" text-anchor="start" >8-week plan · baseline v3 · high-level stages and major milestones only (task detail lives in the Gantt Chart and Dependency Map)</text>
 <g transform="translate(0,110)">
 <rect x="40.0" y="10" width="897.0" height="52" rx="8" fill="#5FA052"/>
 <text x="490.0" y="45.0" font-size="26" fill="#FFFFFF" font-weight="bold" text-anchor="middle" >MVP RELEASE  ·  Weeks 1–5</text>
@@ -21,52 +21,56 @@
 <text x="1030.0" y="100.0" font-size="26" fill="#1F3864" font-weight="bold" text-anchor="middle" >Week 6</text>
 <text x="1210.0" y="100.0" font-size="26" fill="#1F3864" font-weight="bold" text-anchor="middle" >Week 7</text>
 <text x="1390.0" y="100.0" font-size="26" fill="#1F3864" font-weight="bold" text-anchor="middle" >Week 8</text>
-<polygon points="1480.0,106 1540.0,210.0 1480.0,314" fill="#1F3864"/>
-<rect x="42.0" y="120" width="356.0" height="180" fill="#4E8AC8"/>
-<text x="220.0" y="200.0" font-size="30" fill="#FFFFFF" font-weight="bold" text-anchor="middle" >Design & Foundation</text>
-<text x="220.0" y="238.0" font-size="22" fill="#FFFFFF" font-weight="normal" text-anchor="middle" >UX/UI · infrastructure · sign-in</text>
-<rect x="402.0" y="120" width="356.0" height="180" fill="#5FA052"/>
-<text x="580.0" y="200.0" font-size="30" fill="#FFFFFF" font-weight="bold" text-anchor="middle" >Build & Test MVP</text>
-<text x="580.0" y="238.0" font-size="22" fill="#FFFFFF" font-weight="normal" text-anchor="middle" >core features · import · acceptance</text>
-<rect x="762.0" y="120" width="176.0" height="180" fill="url(#hatch)" stroke="#E08A3C" stroke-width="3" stroke-dasharray="9 6"/>
-<text x="850.0" y="198.0" font-size="28" fill="#A0521A" font-weight="bold" text-anchor="middle" >MVP</text>
-<text x="850.0" y="232.0" font-size="28" fill="#A0521A" font-weight="bold" text-anchor="middle" >buffer</text>
-<rect x="942.0" y="120" width="356.0" height="180" fill="#8C74C0"/>
-<text x="1120.0" y="200.0" font-size="30" fill="#FFFFFF" font-weight="bold" text-anchor="middle" >Pilot & Improvements</text>
-<text x="1120.0" y="238.0" font-size="22" fill="#FFFFFF" font-weight="normal" text-anchor="middle" >W6 user pilot · W7 fixes</text>
-<rect x="1302.0" y="120" width="176.0" height="180" fill="#2E9C9C"/>
-<text x="1390.0" y="198.0" font-size="28" fill="#FFFFFF" font-weight="bold" text-anchor="middle" >Final</text>
-<text x="1390.0" y="232.0" font-size="28" fill="#FFFFFF" font-weight="bold" text-anchor="middle" >testing</text>
-<line x1="940.0" y1="110" x2="940.0" y2="440" stroke="#C00000" stroke-width="3.5" stroke-dasharray="11 7"/>
-<line x1="1480.0" y1="110" x2="1480.0" y2="440" stroke="#C00000" stroke-width="3.5" stroke-dasharray="11 7"/>
-<polygon points="220.0,283 237.0,300 220.0,317 203.0,300" fill="#F5C342" stroke="#B8860B" stroke-width="3"/>
-<text x="220.0" y="352.0" font-size="22" fill="#1F3864" font-weight="bold" text-anchor="middle" >M1</text>
-<text x="220.0" y="380.0" font-size="21" fill="#1F2A3C" font-weight="normal" text-anchor="middle" >Design</text>
-<text x="220.0" y="406.0" font-size="21" fill="#1F2A3C" font-weight="normal" text-anchor="middle" >approved</text>
-<polygon points="400.0,283 417.0,300 400.0,317 383.0,300" fill="#F5C342" stroke="#B8860B" stroke-width="3"/>
-<text x="400.0" y="352.0" font-size="22" fill="#1F3864" font-weight="bold" text-anchor="middle" >M2</text>
-<text x="400.0" y="380.0" font-size="21" fill="#1F2A3C" font-weight="normal" text-anchor="middle" >Infrastructure</text>
-<text x="400.0" y="406.0" font-size="21" fill="#1F2A3C" font-weight="normal" text-anchor="middle" >ready</text>
-<polygon points="760.0,283 777.0,300 760.0,317 743.0,300" fill="#F5C342" stroke="#B8860B" stroke-width="3"/>
-<text x="760.0" y="352.0" font-size="22" fill="#1F3864" font-weight="bold" text-anchor="middle" >M3</text>
-<text x="760.0" y="380.0" font-size="21" fill="#1F2A3C" font-weight="normal" text-anchor="middle" >MVP features</text>
-<text x="760.0" y="406.0" font-size="21" fill="#1F2A3C" font-weight="normal" text-anchor="middle" >complete</text>
-<polygon points="1120.0,283 1137.0,300 1120.0,317 1103.0,300" fill="#F5C342" stroke="#B8860B" stroke-width="3"/>
-<text x="1120.0" y="352.0" font-size="22" fill="#1F3864" font-weight="bold" text-anchor="middle" >M5</text>
-<text x="1120.0" y="380.0" font-size="21" fill="#1F2A3C" font-weight="normal" text-anchor="middle" >Pilot</text>
-<text x="1120.0" y="406.0" font-size="21" fill="#1F2A3C" font-weight="normal" text-anchor="middle" >completed</text>
-<polygon points="1300.0,283 1317.0,300 1300.0,317 1283.0,300" fill="#F5C342" stroke="#B8860B" stroke-width="3"/>
-<text x="1300.0" y="352.0" font-size="22" fill="#1F3864" font-weight="bold" text-anchor="middle" >M6</text>
-<text x="1300.0" y="380.0" font-size="21" fill="#1F2A3C" font-weight="normal" text-anchor="middle" >Improvements</text>
-<text x="1300.0" y="406.0" font-size="21" fill="#1F2A3C" font-weight="normal" text-anchor="middle" >done</text>
-<polygon points="940.0,272 968.0,300 940.0,328 912.0,300" fill="#F5C342" stroke="#C00000" stroke-width="5"/>
-<rect x="790.0" y="440" width="300" height="92" rx="12" fill="#C00000"/>
-<text x="940.0" y="478.0" font-size="24" fill="#FFFFFF" font-weight="bold" text-anchor="middle" >M4 · MVP DELIVERED</text>
-<text x="940.0" y="513.0" font-size="21" fill="#FFFFFF" font-weight="normal" text-anchor="middle" >end of Week 5 · Fri 2 Apr</text>
-<polygon points="1480.0,272 1508.0,300 1480.0,328 1452.0,300" fill="#F5C342" stroke="#C00000" stroke-width="5"/>
-<rect x="1288" y="440" width="300" height="92" rx="12" fill="#C00000"/>
-<text x="1438.0" y="478.0" font-size="24" fill="#FFFFFF" font-weight="bold" text-anchor="middle" >M7 · FINAL DELIVERY</text>
-<text x="1438.0" y="513.0" font-size="21" fill="#FFFFFF" font-weight="normal" text-anchor="middle" >end of Week 8 · Fri 23 Apr</text>
-<text x="40.0" y="580.0" font-size="19" fill="#5B6473" font-weight="normal" text-anchor="start" >Phases overlap in the detailed plan (building starts in Week 1); each stage shows the main focus of that period. Planning estimates, not measured results.</text>
+<polygon points="1480.0,136 1540.0,240.0 1480.0,344" fill="#1F3864"/>
+<rect x="42.0" y="150" width="176.0" height="180" fill="#4E8AC8"/>
+<text x="130.0" y="230.0" font-size="26" fill="#FFFFFF" font-weight="bold" text-anchor="middle" >Design</text>
+<text x="130.0" y="268.0" font-size="22" fill="#FFFFFF" font-weight="normal" text-anchor="middle" >UX/UI · setup</text>
+<rect x="222.0" y="150" width="536.0" height="180" fill="#5FA052"/>
+<text x="490.0" y="230.0" font-size="30" fill="#FFFFFF" font-weight="bold" text-anchor="middle" >Build MVP features</text>
+<text x="490.0" y="268.0" font-size="19" fill="#FFFFFF" font-weight="normal" text-anchor="middle" >accounts · courses & sections · import · dashboard · analytics</text>
+<rect x="762.0" y="150" width="140.0000000000001" height="180" fill="#E08A3C"/>
+<text x="832.0" y="230.0" font-size="26" fill="#FFFFFF" font-weight="bold" text-anchor="middle" >MVP</text>
+<text x="832.0" y="262.0" font-size="24" fill="#FFFFFF" font-weight="bold" text-anchor="middle" >acceptance</text>
+<rect x="906.0000000000001" y="150" width="356.0000000000001" height="180" fill="#8C74C0"/>
+<text x="1103.0" y="230.0" font-size="26" fill="#FFFFFF" font-weight="bold" text-anchor="middle" >Pilot & Improvements</text>
+<text x="1103.0" y="268.0" font-size="22" fill="#FFFFFF" font-weight="normal" text-anchor="middle" >pilot · KPI report · fixes · Should</text>
+<rect x="1266.0000000000002" y="150" width="116.00000000000023" height="180" fill="#2E9C9C"/>
+<text x="1324.0" y="230.0" font-size="26" fill="#FFFFFF" font-weight="bold" text-anchor="middle" >Final</text>
+<text x="1324.0" y="262.0" font-size="24" fill="#FFFFFF" font-weight="bold" text-anchor="middle" >tests</text>
+<rect x="904.0000000000001" y="150" width="35.999999999999886" height="180" fill="url(#hatch)" stroke="#E08A3C" stroke-width="3" stroke-dasharray="9 6"/>
+<text x="934.0" y="140.0" font-size="19" fill="#A0521A" font-weight="bold" text-anchor="end" >MVP buffer 0.2 wk</text>
+<rect x="1384.0000000000005" y="150" width="95.99999999999955" height="180" fill="url(#hatch)" stroke="#E08A3C" stroke-width="3" stroke-dasharray="9 6"/>
+<text x="1474.0" y="140.0" font-size="19" fill="#A0521A" font-weight="bold" text-anchor="end" >project buffer 0.5 wk</text>
+<line x1="940.0" y1="140" x2="940.0" y2="470" stroke="#C00000" stroke-width="3.5" stroke-dasharray="11 7"/>
+<line x1="1480.0" y1="140" x2="1480.0" y2="470" stroke="#C00000" stroke-width="3.5" stroke-dasharray="11 7"/>
+<polygon points="184.0,313 201.0,330 184.0,347 167.0,330" fill="#F5C342" stroke="#B8860B" stroke-width="3"/>
+<text x="184.0" y="382.0" font-size="22" fill="#1F3864" font-weight="bold" text-anchor="middle" >M1</text>
+<text x="184.0" y="410.0" font-size="21" fill="#1F2A3C" font-weight="normal" text-anchor="middle" >Design</text>
+<text x="184.0" y="436.0" font-size="21" fill="#1F2A3C" font-weight="normal" text-anchor="middle" >approved</text>
+<polygon points="640.0,313 657.0,330 640.0,347 623.0,330" fill="#F5C342" stroke="#B8860B" stroke-width="3"/>
+<text x="632.0" y="382.0" font-size="22" fill="#1F3864" font-weight="bold" text-anchor="end" >M2</text>
+<text x="632.0" y="410.0" font-size="21" fill="#1F2A3C" font-weight="normal" text-anchor="end" >Access</text>
+<text x="632.0" y="436.0" font-size="21" fill="#1F2A3C" font-weight="normal" text-anchor="end" >ready</text>
+<polygon points="736.0,313 753.0,330 736.0,347 719.0,330" fill="#F5C342" stroke="#B8860B" stroke-width="3"/>
+<text x="744.0" y="382.0" font-size="22" fill="#1F3864" font-weight="bold" text-anchor="start" >M3</text>
+<text x="744.0" y="410.0" font-size="21" fill="#1F2A3C" font-weight="normal" text-anchor="start" >MVP features</text>
+<text x="744.0" y="436.0" font-size="21" fill="#1F2A3C" font-weight="normal" text-anchor="start" >complete</text>
+<polygon points="1072.0,313 1089.0,330 1072.0,347 1055.0,330" fill="#F5C342" stroke="#B8860B" stroke-width="3"/>
+<text x="1072.0" y="382.0" font-size="22" fill="#1F3864" font-weight="bold" text-anchor="middle" >M5</text>
+<text x="1072.0" y="410.0" font-size="21" fill="#1F2A3C" font-weight="normal" text-anchor="middle" >Pilot</text>
+<text x="1072.0" y="436.0" font-size="21" fill="#1F2A3C" font-weight="normal" text-anchor="middle" >completed</text>
+<polygon points="1264.0,313 1281.0,330 1264.0,347 1247.0,330" fill="#F5C342" stroke="#B8860B" stroke-width="3"/>
+<text x="1264.0" y="382.0" font-size="22" fill="#1F3864" font-weight="bold" text-anchor="middle" >M6</text>
+<text x="1264.0" y="410.0" font-size="21" fill="#1F2A3C" font-weight="normal" text-anchor="middle" >Improvements</text>
+<text x="1264.0" y="436.0" font-size="21" fill="#1F2A3C" font-weight="normal" text-anchor="middle" >done</text>
+<polygon points="904.0,302 932.0,330 904.0,358 876.0,330" fill="#F5C342" stroke="#C00000" stroke-width="5"/>
+<rect x="704.0000000000001" y="470" width="400" height="92" rx="12" fill="#C00000"/>
+<text x="904.0" y="508.0" font-size="24" fill="#FFFFFF" font-weight="bold" text-anchor="middle" >M4 · MVP RELEASED</text>
+<text x="904.0" y="543.0" font-size="20" fill="#FFFFFF" font-weight="normal" text-anchor="middle" >planned week 4.8 · due end of Week 5</text>
+<polygon points="1384.0,302 1412.0,330 1384.0,358 1356.0,330" fill="#F5C342" stroke="#C00000" stroke-width="5"/>
+<rect x="1184.0000000000005" y="470" width="400" height="92" rx="12" fill="#C00000"/>
+<text x="1384.0" y="508.0" font-size="24" fill="#FFFFFF" font-weight="bold" text-anchor="middle" >M7 · FINAL DELIVERY</text>
+<text x="1384.0" y="543.0" font-size="20" fill="#FFFFFF" font-weight="normal" text-anchor="middle" >planned week 7.5 · due end of Week 8</text>
+<text x="40.0" y="615.0" font-size="18" fill="#5B6473" font-weight="normal" text-anchor="start" >Work packages overlap in the detailed plan (building starts in Week 1); each stage shows the main focus of that period. Weeks only, no calendar dates. Planning estimates, not measured results.</text>
 </g>
 </svg>

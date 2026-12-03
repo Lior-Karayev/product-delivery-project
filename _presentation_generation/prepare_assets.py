@@ -1,24 +1,17 @@
 #!/usr/bin/env python3
-"""Prepare slide-ready crops of the EXISTING Dependency Map (baseline v2).
+"""Slide assets for the Dependency Map (baseline v3).
 
-The source file is read only; crops are written to ./assets/.
-  - depmap_full.png     : Dependency Map without its title lines (phases + legend kept)
-  - depmap_zoom_mvp.png : zoom on the MVP gate (T10 -> BUF2 MVP buffer -> T11 MVP delivery)
+The map and its slide versions are now drawn from the generated schedule by
+../_planning_generation/make_dependency_map.py, which writes
+  assets/depmap_full.png      compact slide view of the network
+  assets/depmap_zoom_mvp.png  MVP-gate example (feature QA -> integration -> acceptance -> approval -> M4 -> buffer)
+This wrapper is kept so build_all.sh and older instructions still work.
 The Gantt Chart is intentionally NOT used in the 6-minute presentation.
-The roadmap slide image (assets/roadmap_slide.png) is written by make_roadmap.py.
-Usage: python3 prepare_assets.py
 """
 import os
-from PIL import Image
+import subprocess
+import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-SRC = os.path.dirname(HERE)
-ASSETS = os.path.join(HERE, "assets")
-os.makedirs(ASSETS, exist_ok=True)
-
-d = Image.open(os.path.join(SRC, "Study_Planner_Dependency_Map.png")).convert("RGB")
-s = d.width / 2576.0                   # crop boxes measured on a 2576-px preview
-d.crop((0, int(72 * s), d.width, int(612 * s))).save(os.path.join(ASSETS, "depmap_full.png"))
-d.crop((int(1100 * s), int(262 * s), int(1560 * s), int(372 * s))).save(
-    os.path.join(ASSETS, "depmap_zoom_mvp.png"))
-print("dependency-map crops written to", ASSETS)
+subprocess.run([sys.executable, os.path.join(os.path.dirname(HERE), "_planning_generation", "make_dependency_map.py")],
+               check=True)

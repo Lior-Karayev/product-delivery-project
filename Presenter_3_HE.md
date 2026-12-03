@@ -17,16 +17,16 @@
 
 ## איך זה מתבטא ב-Study Planner
 
-- שבועות 1–2: **עיצוב ותשתית**. עד שבוע 4: **בנייה ובדיקה של ה-MVP**. שבוע 5: בעיקר **חוצץ**.
-- **סוף שבוע 5: מסירת ה-MVP** (אבן דרך M4).
-- שבוע 6: **פיילוט** עם סטודנטים. שבוע 7: **תיקונים ושיפורים**. שבוע 8: **בדיקות סופיות**.
-- **סוף שבוע 8: מסירה סופית** (אבן דרך M7).
+- שבוע 1: **עיצוב** והקמת הכלים. עד שבוע 4: **בניית פיצ'רי ה-MVP**. אחר כך: **בדיקות קבלה של ה-MVP**.
+- **מסירת ה-MVP** (אבן דרך M4) מתוכננת לשבוע 5, קצת לפני הדדליין בסוף שבוע 5. החוצץ שנשאר קטן (כ-0.2 שבוע).
+- מיד אחרי המסירה: **פיילוט** עם כ-20 סטודנטים. בשבועות 6–7: דוח KPI, **תיקונים ושיפורים**. בסוף: **בדיקות סופיות**.
+- **המוצר הסופי מוכן** (M7) לפני הדדליין בסוף שבוע 8, עם חוצץ של כחצי שבוע.
 
 ## מה הכי חשוב להבין
 
 - המפה מציגה את **המוקד העיקרי** של כל תקופה. בתוכנית המפורטת השלבים חופפים (למשל, הבנייה מתחילה כבר בשבוע 1).
 - שתי אבני הדרך האדומות הן העיקר: MVP בסוף שבוע 5, מוצר סופי בסוף שבוע 8.
-- תאריכים ומשכים הם **הערכות תכנון**, לא תוצאות.
+- אין תאריכים קלנדריים – רק שבועות. המשכים הם **הערכות תכנון**, לא תוצאות.
 
 </div>
 
@@ -38,9 +38,9 @@ _Same text as the PowerPoint speaker notes (from `Study_Planner_Presentation_Scr
 
 > Thank you. This is our **Product Roadmap**. It shows the big picture: one timeline of **eight weeks**, with only the main stages and milestones.
 >
-> In weeks one and two, we **design** the product and build the **foundation**. Until week four, we **build and test the MVP** features. Week five is mostly a **buffer**, and at the **end of week five we deliver the MVP**.
+> In week one, we **design** the product and set up our tools. Until week four, we **build the MVP features**. Then we run the **MVP acceptance tests**, and we **release the MVP in week five**, a little before the deadline.
 >
-> After that, real students try the product in a **pilot**. In week seven, we fix what they found and add improvements. In week eight, we run final tests, and at the **end of week eight we deliver the final product**.
+> Right after the release, real students try the product in a **pilot**. In weeks six and seven, we add the KPI report, fix what the students found and add improvements. Then we run **final tests**, and the **final product is ready before the end of week eight**.
 >
 > Why deliver an MVP first? It gives us a working product early. We can test it with real users, learn from their feedback, and improve it before the final delivery. And if something is late, the most important features are already done.
 

@@ -2,3 +2,4 @@ node_modules/
 .claude/
 .~lock.*#
 *~
+__pycache__/

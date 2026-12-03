@@ -1,3 +1,5 @@
+> **SUPERSEDED (2026-12-03).** This questionnaire was replaced by [`MVP_QUESTIONS.md`](../MVP_QUESTIONS.md) following the PM direction on PR #2. It is kept as historical evidence. How each question was resolved is listed in `DOCUMENTATION_AUDIT.md` §6.
+
 # שאלות הבהרה למנהל/ת הפרויקט — Study Planner (פרויקט הקורס)
 
 <div dir="rtl">

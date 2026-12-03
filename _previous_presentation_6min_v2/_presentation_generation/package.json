@@ -1,0 +1,6 @@
+{
+  "name": "study-planner-presentation",
+  "private": true,
+  "description": "Generators for the Study Planner presentation deliverables",
+  "dependencies": { "pptxgenjs": "^4.0.1" }
+}
