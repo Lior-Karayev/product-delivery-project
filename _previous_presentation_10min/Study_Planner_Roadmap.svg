@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="840" viewBox="0 0 1920 840" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif">
+<defs>
+  <pattern id="hatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <rect width="10" height="10" fill="#FBE5D6"/>
+    <line x1="0" y1="0" x2="0" y2="10" stroke="#E08A3C" stroke-width="2" stroke-opacity="0.55"/>
+  </pattern>
+  <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+    <path d="M0,0 L10,5 L0,10 z" fill="#1F3864"/>
+  </marker>
+</defs>
+<rect width="1920" height="840" fill="#FFFFFF"/>
+<text x="60.0" y="62.0" font-size="38" fill="#1F3864" font-weight="bold" text-anchor="start" >Study Planner — Product Roadmap · baseline v2</text>
+<text x="60.0" y="96.0" font-size="17" fill="#5B6473" font-weight="normal" text-anchor="start" >High-level view of the 8-week Gantt baseline v2 · phases and major milestones only · task-level detail lives in the Gantt Chart and Dependency Map</text>
+<rect x="1520" y="30" width="340" height="44" rx="22" fill="#FFFFFF" stroke="#E08A3C" stroke-width="2.5"/>
+<text x="1690.0" y="59.0" font-size="19" fill="#E08A3C" font-weight="bold" text-anchor="middle" letter-spacing="1.5">PROPOSED BASELINE</text>
+<text x="1690.0" y="96.0" font-size="15" fill="#5B6473" font-weight="normal" text-anchor="middle" >planning estimate · not a delivery commitment</text>
+<rect x="150.0" y="128" width="1025.0" height="34" fill="#5FA052"/>
+<text x="662.5" y="151.0" font-size="17" fill="#FFFFFF" font-weight="bold" text-anchor="middle" >MVP PHASE  ·  Weeks 1–5  ·  MVP due end of Week 5</text>
+<rect x="1175.0" y="128" width="615.0" height="34" fill="#8C74C0"/>
+<text x="1482.5" y="151.0" font-size="17" fill="#FFFFFF" font-weight="bold" text-anchor="middle" >POST-MVP  ·  Weeks 6–8</text>
+<rect x="150.0" y="162" width="205.0" height="52" fill="#1F3864" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="252.5" y="186.0" font-size="18" fill="#FFFFFF" font-weight="bold" text-anchor="middle" >Week 1</text>
+<text x="252.5" y="206.0" font-size="13" fill="#C9D3E6" font-weight="normal" text-anchor="middle" >from Mon 1 Mar</text>
+<rect x="355.0" y="162" width="205.0" height="52" fill="#1F3864" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="457.5" y="186.0" font-size="18" fill="#FFFFFF" font-weight="bold" text-anchor="middle" >Week 2</text>
+<text x="457.5" y="206.0" font-size="13" fill="#C9D3E6" font-weight="normal" text-anchor="middle" >from Mon 8 Mar</text>
+<rect x="560.0" y="162" width="205.0" height="52" fill="#1F3864" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="662.5" y="186.0" font-size="18" fill="#FFFFFF" font-weight="bold" text-anchor="middle" >Week 3</text>
+<text x="662.5" y="206.0" font-size="13" fill="#C9D3E6" font-weight="normal" text-anchor="middle" >from Mon 15 Mar</text>
+<rect x="765.0" y="162" width="205.0" height="52" fill="#1F3864" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="867.5" y="186.0" font-size="18" fill="#FFFFFF" font-weight="bold" text-anchor="middle" >Week 4</text>
+<text x="867.5" y="206.0" font-size="13" fill="#C9D3E6" font-weight="normal" text-anchor="middle" >from Mon 22 Mar</text>
+<rect x="970.0" y="162" width="205.0" height="52" fill="#1F3864" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="1072.5" y="186.0" font-size="18" fill="#FFFFFF" font-weight="bold" text-anchor="middle" >Week 5</text>
+<text x="1072.5" y="206.0" font-size="13" fill="#C9D3E6" font-weight="normal" text-anchor="middle" >from Mon 29 Mar</text>
+<rect x="1175.0" y="162" width="205.0" height="52" fill="#1F3864" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="1277.5" y="186.0" font-size="18" fill="#FFFFFF" font-weight="bold" text-anchor="middle" >Week 6</text>
+<text x="1277.5" y="206.0" font-size="13" fill="#C9D3E6" font-weight="normal" text-anchor="middle" >from Mon 5 Apr</text>
+<rect x="1380.0" y="162" width="205.0" height="52" fill="#1F3864" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="1482.5" y="186.0" font-size="18" fill="#FFFFFF" font-weight="bold" text-anchor="middle" >Week 7</text>
+<text x="1482.5" y="206.0" font-size="13" fill="#C9D3E6" font-weight="normal" text-anchor="middle" >from Mon 12 Apr</text>
+<rect x="1585.0" y="162" width="205.0" height="52" fill="#1F3864" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="1687.5" y="186.0" font-size="18" fill="#FFFFFF" font-weight="bold" text-anchor="middle" >Week 8</text>
+<text x="1687.5" y="206.0" font-size="13" fill="#C9D3E6" font-weight="normal" text-anchor="middle" >from Mon 19 Apr</text>
+<rect x="150.0" y="220" width="1640.0" height="354" fill="#F4F6FA"/>
+<line x1="355.0" y1="220" x2="355.0" y2="574" stroke="#D5DAE3" stroke-width="1.2"/>
+<line x1="560.0" y1="220" x2="560.0" y2="574" stroke="#D5DAE3" stroke-width="1.2"/>
+<line x1="765.0" y1="220" x2="765.0" y2="574" stroke="#D5DAE3" stroke-width="1.2"/>
+<line x1="970.0" y1="220" x2="970.0" y2="574" stroke="#D5DAE3" stroke-width="1.2"/>
+<line x1="1175.0" y1="220" x2="1175.0" y2="574" stroke="#D5DAE3" stroke-width="1.2"/>
+<line x1="1380.0" y1="220" x2="1380.0" y2="574" stroke="#D5DAE3" stroke-width="1.2"/>
+<line x1="1585.0" y1="220" x2="1585.0" y2="574" stroke="#D5DAE3" stroke-width="1.2"/>
+<line x1="1175.0" y1="128" x2="1175.0" y2="630" stroke="#C00000" stroke-width="2.5" stroke-dasharray="9 6"/>
+<line x1="1790.0" y1="128" x2="1790.0" y2="630" stroke="#C00000" stroke-width="2.5" stroke-dasharray="9 6"/>
+<text x="132.0" y="272.0" font-size="22" fill="#4E8AC8" font-weight="bold" text-anchor="end" >P1</text>
+<rect x="150.0" y="228" width="410.0" height="74" rx="8" fill="#4E8AC8"/>
+<text x="166.0" y="259.0" font-size="20" fill="#FFFFFF" font-weight="bold" text-anchor="start" >PHASE 1 · Design & Foundation</text>
+<text x="166.0" y="284.0" font-size="15" fill="#FFFFFF" font-weight="normal" text-anchor="start" fill-opacity="0.95">UX/UI design · infrastructure · access</text>
+<text x="132.0" y="358.0" font-size="22" fill="#5FA052" font-weight="bold" text-anchor="end" >P2</text>
+<rect x="150.0" y="314" width="820.0" height="74" rx="8" fill="#5FA052"/>
+<rect x="973.0" y="314" width="202.0" height="74" rx="8" fill="url(#hatch)" stroke="#E08A3C" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="1073.5" y="357.0" font-size="15" fill="#A0521A" font-weight="bold" text-anchor="middle" >MVP buffer</text>
+<text x="166.0" y="345.0" font-size="20" fill="#FFFFFF" font-weight="bold" text-anchor="start" >PHASE 2 · MVP Build & Release</text>
+<text x="166.0" y="370.0" font-size="15" fill="#FFFFFF" font-weight="normal" text-anchor="start" fill-opacity="0.95">core features · academic import · dashboard · MVP acceptance</text>
+<text x="132.0" y="444.0" font-size="22" fill="#8C74C0" font-weight="bold" text-anchor="end" >P3</text>
+<rect x="1072.5" y="400" width="512.5" height="74" rx="8" fill="#8C74C0"/>
+<text x="1088.5" y="431.0" font-size="20" fill="#FFFFFF" font-weight="bold" text-anchor="start" >PHASE 3 · Pilot & Improvements</text>
+<text x="1088.5" y="456.0" font-size="15" fill="#FFFFFF" font-weight="normal" text-anchor="start" fill-opacity="0.95">user pilot · pilot fixes · Should features</text>
+<text x="132.0" y="530.0" font-size="22" fill="#2E9C9C" font-weight="bold" text-anchor="end" >P4</text>
+<rect x="1277.5" y="486" width="410.0" height="74" rx="8" fill="#2E9C9C"/>
+<rect x="1690.5" y="486" width="99.5" height="74" rx="8" fill="url(#hatch)" stroke="#E08A3C" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="1739.8" y="529.0" font-size="15" fill="#A0521A" font-weight="bold" text-anchor="middle" >buffer</text>
+<text x="1293.5" y="517.0" font-size="20" fill="#FFFFFF" font-weight="bold" text-anchor="start" >PHASE 4 · Final Testing & Closure</text>
+<text x="1293.5" y="542.0" font-size="15" fill="#FFFFFF" font-weight="normal" text-anchor="start" fill-opacity="0.95">final acceptance · documentation · delivery</text>
+<line x1="140.0" y1="630" x2="1824.0" y2="630" stroke="#1F3864" stroke-width="6" marker-end="url(#arrow)"/>
+<text x="132.0" y="637.0" font-size="17" fill="#1F3864" font-weight="bold" text-anchor="end" >Start</text>
+<line x1="150.0" y1="618" x2="150.0" y2="642" stroke="#1F3864" stroke-width="3"/>
+<polygon points="355.0,613 372.0,630 355.0,647 338.0,630" fill="#F5C342" stroke="#B8860B" stroke-width="2.5"/>
+<text x="355.0" y="680.0" font-size="17" fill="#1F3864" font-weight="bold" text-anchor="middle" >M1</text>
+<text x="355.0" y="702.0" font-size="16" fill="#1F2A3C" font-weight="normal" text-anchor="middle" >Design baseline</text>
+<text x="355.0" y="722.0" font-size="16" fill="#1F2A3C" font-weight="normal" text-anchor="middle" >approved</text>
+<text x="355.0" y="744.0" font-size="13" fill="#5B6473" font-weight="normal" text-anchor="middle" >Fri 5 Mar</text>
+<polygon points="560.0,613 577.0,630 560.0,647 543.0,630" fill="#F5C342" stroke="#B8860B" stroke-width="2.5"/>
+<text x="560.0" y="680.0" font-size="17" fill="#1F3864" font-weight="bold" text-anchor="middle" >M2</text>
+<text x="560.0" y="702.0" font-size="16" fill="#1F2A3C" font-weight="normal" text-anchor="middle" >Infrastructure &</text>
+<text x="560.0" y="722.0" font-size="16" fill="#1F2A3C" font-weight="normal" text-anchor="middle" >access ready</text>
+<text x="560.0" y="744.0" font-size="13" fill="#5B6473" font-weight="normal" text-anchor="middle" >Fri 12 Mar</text>
+<polygon points="970.0,613 987.0,630 970.0,647 953.0,630" fill="#F5C342" stroke="#B8860B" stroke-width="2.5"/>
+<text x="970.0" y="680.0" font-size="17" fill="#1F3864" font-weight="bold" text-anchor="middle" >M3</text>
+<text x="970.0" y="702.0" font-size="16" fill="#1F2A3C" font-weight="normal" text-anchor="middle" >MVP features</text>
+<text x="970.0" y="722.0" font-size="16" fill="#1F2A3C" font-weight="normal" text-anchor="middle" >complete</text>
+<text x="970.0" y="744.0" font-size="13" fill="#5B6473" font-weight="normal" text-anchor="middle" >Fri 26 Mar</text>
+<polygon points="1175.0,604 1201.0,630 1175.0,656 1149.0,630" fill="#F5C342" stroke="#C00000" stroke-width="4"/>
+<rect x="1071.0" y="670" width="208" height="66" rx="10" fill="#C00000"/>
+<text x="1175.0" y="696.0" font-size="18" fill="#FFFFFF" font-weight="bold" text-anchor="middle" >M4 · MVP DELIVERED</text>
+<text x="1175.0" y="722.0" font-size="14" fill="#FFFFFF" font-weight="normal" text-anchor="middle" >end of Week 5 · Fri 2 Apr</text>
+<polygon points="1380.0,613 1397.0,630 1380.0,647 1363.0,630" fill="#F5C342" stroke="#B8860B" stroke-width="2.5"/>
+<text x="1380.0" y="680.0" font-size="17" fill="#1F3864" font-weight="bold" text-anchor="middle" >M5</text>
+<text x="1380.0" y="702.0" font-size="16" fill="#1F2A3C" font-weight="normal" text-anchor="middle" >User pilot</text>
+<text x="1380.0" y="722.0" font-size="16" fill="#1F2A3C" font-weight="normal" text-anchor="middle" >completed</text>
+<text x="1380.0" y="744.0" font-size="13" fill="#5B6473" font-weight="normal" text-anchor="middle" >Fri 9 Apr</text>
+<polygon points="1585.0,613 1602.0,630 1585.0,647 1568.0,630" fill="#F5C342" stroke="#B8860B" stroke-width="2.5"/>
+<text x="1585.0" y="680.0" font-size="17" fill="#1F3864" font-weight="bold" text-anchor="middle" >M6</text>
+<text x="1585.0" y="702.0" font-size="16" fill="#1F2A3C" font-weight="normal" text-anchor="middle" >Improvements</text>
+<text x="1585.0" y="722.0" font-size="16" fill="#1F2A3C" font-weight="normal" text-anchor="middle" >completed</text>
+<text x="1585.0" y="744.0" font-size="13" fill="#5B6473" font-weight="normal" text-anchor="middle" >Fri 16 Apr</text>
+<polygon points="1790.0,604 1816.0,630 1790.0,656 1764.0,630" fill="#F5C342" stroke="#C00000" stroke-width="4"/>
+<rect x="1686.0" y="670" width="208" height="66" rx="10" fill="#C00000"/>
+<text x="1790.0" y="696.0" font-size="18" fill="#FFFFFF" font-weight="bold" text-anchor="middle" >M7 · FINAL DELIVERY</text>
+<text x="1790.0" y="722.0" font-size="14" fill="#FFFFFF" font-weight="normal" text-anchor="middle" >end of Week 8 · Fri 23 Apr</text>
+<rect x="60" y="777" width="30" height="16" rx="3" fill="#4E8AC8"/>
+<text x="100.0" y="790.0" font-size="15" fill="#1F2A3C" font-weight="normal" text-anchor="start" >Design & foundation</text>
+<rect x="287.9" y="777" width="30" height="16" rx="3" fill="#5FA052"/>
+<text x="327.9" y="790.0" font-size="15" fill="#1F2A3C" font-weight="normal" text-anchor="start" >MVP build</text>
+<rect x="434.79999999999995" y="777" width="30" height="16" rx="3" fill="#8C74C0"/>
+<text x="474.8" y="790.0" font-size="15" fill="#1F2A3C" font-weight="normal" text-anchor="start" >Pilot & improvements</text>
+<rect x="670.8" y="777" width="30" height="16" rx="3" fill="#2E9C9C"/>
+<text x="710.8" y="790.0" font-size="15" fill="#1F2A3C" font-weight="normal" text-anchor="start" >Final testing & closure</text>
+<rect x="931.0999999999999" y="777" width="30" height="16" rx="3" fill="url(#hatch)" stroke="#E08A3C" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="971.1" y="790.0" font-size="15" fill="#1F2A3C" font-weight="normal" text-anchor="start" >Time buffer (reserve, no planned work)</text>
+<polygon points="1327.8999999999999,775 1337.8999999999999,785 1327.8999999999999,795 1317.8999999999999,785" fill="#F5C342" stroke="#B8860B" stroke-width="2"/>
+<text x="1352.9" y="790.0" font-size="15" fill="#1F2A3C" font-weight="normal" text-anchor="start" >Milestone (end of week)</text>
+<line x1="1573.1999999999998" y1="785" x2="1603.1999999999998" y2="785" stroke="#C00000" stroke-width="2.5" stroke-dasharray="7 4"/>
+<text x="1613.2" y="790.0" font-size="15" fill="#1F2A3C" font-weight="normal" text-anchor="start" >Deadline</text>
+<text x="60.0" y="822.0" font-size="14" fill="#5B6473" font-weight="normal" text-anchor="start" >Source: Study_Planner_Gantt_Chart.xlsx (baseline v2). Dates use the placeholder start Mon 01-Mar-2027. Durations are planning estimates based on stated assumptions, not measured results.</text>
+</svg>
