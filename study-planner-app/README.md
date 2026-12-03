@@ -70,6 +70,7 @@ Results and AT-by-AT evidence: [`docs/ACCEPTANCE_RESULTS.md`](docs/ACCEPTANCE_RE
 
 ## Documentation
 
+- [`docs/TECHNICAL_HANDOFF.md`](docs/TECHNICAL_HANDOFF.md): handoff for the next developer: request flow, data model invariants, how to replace simulated auth, next backlog items.
 - [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md): stack, structure, security and privacy design.
 - [`docs/IMPORT_SCHEMA.md`](docs/IMPORT_SCHEMA.md) and [`schema/`](schema/): JSON import format v1.
 - [`docs/ACCEPTANCE_RESULTS.md`](docs/ACCEPTANCE_RESULTS.md): test results against AT-01–AT-18.
