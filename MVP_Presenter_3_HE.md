@@ -25,7 +25,7 @@
 2. מצביעים על **Problem set 1**: באיחור, באדום ובראש הרשימה (AT-16).
 3. מדביקים בשורת הכתובת את הכתובת ש-Presenter 2 העתיק ← Enter. מצביעים על **Not found** (AT-06).
 4. עוברים לטרמינל ומריצים `npm run events` (הפקודה כבר מוקלדת). מצביעים על עמודות **actor** (מזהה פסאודונימי), **type** ו-**meaningful**, ועל כך שאין שמות.
-5. עוברים ל**שקף 2**: 18/18, 54 בדיקות, 0 בעיות נגישות, 6 ms.
+5. עוברים ל**שקף 2**: 18/18, 69 בדיקות, 0 בעיות נגישות, 6 ms.
 6. מסיימים במשפט הסיום ובתודה. לא מוסיפים "זהו" או "יש שאלות?".
 
 ## מה הכי חשוב להעביר
@@ -62,7 +62,7 @@ _Lines that start with `>` are spoken; *[brackets]* are actions. Source: `MVP_De
 
 *[Switch to Slide 2.]*
 
-> So what do we have? **Eighteen out of eighteen** MVP acceptance tests pass, which means our MVP gate is met. **Fifty-four** automated tests, **no serious accessibility issues** on desktop and mobile, and a dashboard with two hundred assignments loads in **six milliseconds**.
+> So what do we have? **Eighteen out of eighteen** MVP acceptance tests pass, which means our MVP gate is met. **Sixty-nine** automated tests, **no serious accessibility issues** on desktop and mobile, and a dashboard with two hundred assignments loads in **six milliseconds**.
 >
 > Next is a pilot with about twenty students. Our targets: **eighty percent** create or import a course, and **sixty percent** come back in week four. After that we build the KPI report and the submission record.
 >

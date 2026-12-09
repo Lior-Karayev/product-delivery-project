@@ -21,7 +21,7 @@ That last sentence is the PRD's guiding principle (§10). We repeat it at the en
 
 | Presenter | Value claim | Proven by (Acceptance Matrix) | PRD / KPI link |
 |---|---|---|---|
-| **P1: Start in seconds** | No barrier to entry, privacy first | AT-01 registration, AT-18 privacy notice, AT-15 empty state | FR-01, NFR-04, KPI-01 |
+| **P1: Start in seconds** | No barrier to entry, privacy first | AT-01 registration, AT-18 Privacy Policy, AT-15 empty state | FR-01, NFR-04, KPI-01 |
 | **P2: Always know what's next** | Import a whole semester; the dashboard ranks it; your edits are safe | AT-09 import + re-import, AT-16 priority order, AT-14 completion, AT-10 bad file | FR-02, FR-03, FR-04, KPI-04, PT-1 |
 | **P3: Trust and measurement** | Your data is yours; we measure value without reading your content | AT-06 isolation, AT-16 overdue first, AT-17 / AT-18 events | FR-01.4, FR-05, KPI-02, KPI-04 |
 
@@ -52,7 +52,7 @@ Four big numbers, then one row for "next":
 | Number | Label | Source |
 |---|---|---|
 | **18 / 18** | MVP acceptance tests passed (AT-01–AT-18, the MVP gate) | `ACCEPTANCE_RESULTS.md` |
-| **54** | automated tests: 44 unit and integration, 10 browser (desktop and mobile) | `npm test`, `npm run test:e2e` |
+| **69** | automated tests: 47 unit and integration, 22 browser (desktop and mobile) | `npm test`, `npm run test:e2e` |
 | **0** | serious or critical accessibility violations (axe, WCAG 2.1 AA) | e2e accessibility test |
 | **6 ms** | to render a dashboard with 200 assignments (limit 2 s, AT-24) | `ACCEPTANCE_RESULTS.md` |
 
@@ -90,9 +90,11 @@ Lines that start with `>` are spoken. *[Brackets]* are actions. **Bold** words a
 
 *[Click **Create a simulated account**. Type "Demo Student 7".]*
 
-> Registration takes one field. Before any account exists, the student sees the **privacy notice**: what we store, and that analytics never contain their content. That's acceptance tests **AT-01** and **AT-18**.
+*[Click the **Privacy Policy** link: the policy opens in a pop-up.]*
 
-*[Tick the box → **Create simulated account**.]*
+> Registration takes one field. Before any account exists, the student must accept our **Privacy Policy**: what we store, and that analytics never contain their content. Until they accept it, the **Create** button stays disabled. That's acceptance tests **AT-01** and **AT-18**.
+
+*[**Accept and close** (the box is now ticked) → **Create simulated account**.]*
 
 > And we're in. An empty dashboard, with a clear next action (**AT-15**). Now let's add a real semester.
 
@@ -100,11 +102,13 @@ Lines that start with `>` are spoken. *[Brackets]* are actions. **Bold** words a
 
 ### Presenter 2: Always know what's next (1:20–2:40, about 200 words)
 
-*[Click **Import JSON**. Choose `sample-import.json` → **Import**.]*
+*[Click **Import JSON** → **Choose a JSON file** → `sample-import.json`. The preview pop-up opens.]*
 
-> Our browser extension exports a student's courses as a JSON file. One click, and we have **two courses, three sections, five assignments**. No typing.
+> Our browser extension exports a student's courses as a JSON file. Before anything is saved, we get a **preview**: **two courses, three sections, five assignments**, and each course opens to show its sections and deadlines.
 
-*[Click **Go to the dashboard**.]*
+*[Open "Data Structures" in the preview → **Import** → **Go to the dashboard**.]*
+
+> One click on **Import**, and the semester is in. No typing.
 
 > Here is the core value. The dashboard answers one question: **what should I do next?** Overdue items come first, then the nearest deadline, then items with no date. The most urgent item is highlighted as **Next up**. That's **AT-16**, the priority rule the PM approved.
 
@@ -116,13 +120,17 @@ Lines that start with `>` are spoken. *[Brackets]* are actions. **Bold** words a
 
 > Now the hard part: I edit an imported assignment and **import the same file again**.
 
-*[**Import** → `sample-import.json` → **Import**.]*
+*[**Import** → **Choose a JSON file** → `sample-import.json`.]*
 
-> **No duplicates**, and my edit is "**kept with your edits**" (**AT-09**). Students can re-sync every week without losing their changes.
+> The preview already knows: **nothing new**, and my homework says "**Keeps your edits**".
 
-*[Import `invalid-wrong-version.json`.]*
+*[**Import**.]*
 
-> A wrong file gives a clear error, and **nothing in the account changes** (**AT-10**).
+> **No duplicates**, and my edit is kept (**AT-09**). Students can re-sync every week without losing their changes.
+
+*[**Choose a JSON file** → `invalid-wrong-version.json`.]*
+
+> A wrong file gives a clear error straight away, and **nothing in the account changes** (**AT-10**).
 
 **Hand-over:** "*Presenter 3 will show why students can trust this with their data.*"
 
@@ -142,7 +150,7 @@ Lines that start with `>` are spoken. *[Brackets]* are actions. **Bold** words a
 
 *[Switch to Slide 2.]*
 
-> So what do we have? **Eighteen out of eighteen** MVP acceptance tests pass, which means our MVP gate is met. **Fifty-four** automated tests, **no serious accessibility issues** on desktop and mobile, and a dashboard with two hundred assignments loads in **six milliseconds**.
+> So what do we have? **Eighteen out of eighteen** MVP acceptance tests pass, which means our MVP gate is met. **Sixty-nine** automated tests, **no serious accessibility issues** on desktop and mobile, and a dashboard with two hundred assignments loads in **six milliseconds**.
 >
 > Next is a pilot with about twenty students. Our targets: **eighty percent** create or import a course, and **sixty percent** come back in week four. After that we build the KPI report and the submission record.
 >

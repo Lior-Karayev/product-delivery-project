@@ -13,6 +13,7 @@
 ## המושגים בעברית פשוטה
 
 - **ייבוא JSON (FR-02.3)** — תוסף הדפדפן של Study Planner מייצא קורסים, פרקים ומטלות לקובץ JSON (schema v1). האפליקציה מייבאת אותו.
+- **תצוגה מקדימה (Preview)** — אחרי שבוחרים קובץ נפתח חלון קופץ שמראה מה ייובא: כל קורס נפתח ונסגר ומציג את הפרקים והמטלות שלו, ולכל פריט תגית: New, Up to date, Keeps your edits. ליד כל קורס, פרק ומטלה יש כפתור Exclude שמוציא אותו מהייבוא (הפס בצד הופך לאדום). שום דבר לא נשמר עד שלוחצים Import, ו-Cancel סוגר בלי לשנות כלום.
 - **ייבוא חוזר בלי כפילויות** — ייבוא של אותו קובץ שוב לא יוצר כפילויות ושומר עריכות של המשתמש ("kept with your edits"). זה AT-09. פריט שהמשתמש מחק לא חוזר.
 - **סדר עדיפויות (FR-04.2)** — באיחור ← הקרוב ביותר בזמן ← בלי תאריך ← הושלמו. הפריט הדחוף ביותר מסומן **Next up**. החלטת PM Q5 (DEC-22). זה AT-16.
 - **השלמה ≠ הגשה (FR-03.3)** — סימון Complete אומר שהסטודנט סיים. זו לא הגשה (PRD §7). רישום הגשה הוא פיצ'ר Should לגרסה הסופית.
@@ -20,15 +21,16 @@
 
 ## מה עושים על המסך (לפי הסדר)
 
-1. בדשבורד הריק לוחצים **Import JSON** ← **Choose File** ← `sample-import.json` ← **Import**.
-2. מצביעים על הסיכום: **2 courses, 3 sections, 5 assignments added**. לוחצים **Go to the dashboard**.
-3. מצביעים על **Next up** ("Read chapter 2") ועל הסדר לפי תאריך.
-4. לוחצים **Complete** על הפריט העליון. הוא עובר ל-Completed, ו-**Lab 1** הופך ל-Next up.
-5. לוחצים על **Homework 1: write a PRD outline** ומשנים את הכותרת ל-`Homework 1: PRD outline (draft 2)` ← **Save assignment**.
-6. **מעתיקים את כתובת עמוד הקורס** משורת הכתובת (Presenter 3 צריך אותה).
-7. **Import** ← אותו קובץ `sample-import.json` ← **Import**. מצביעים על **"1 kept with your edits"** ועל כך שאין "added".
-8. בוחרים `invalid-wrong-version.json` ← **Import**. מצביעים על **The file was not imported / Nothing in your account was changed**.
-9. מעבירים את העכבר ל-Presenter 3.
+1. בדשבורד הריק לוחצים **Import JSON** ← **Choose a JSON file** ← `sample-import.json`. נפתח חלון התצוגה המקדימה.
+2. מצביעים על **2 courses · 3 sections · 5 assignments**, פותחים את הקורס **Data Structures** ומראים את הפרקים והמטלות שלו. לוחצים **Import**.
+3. בסיכום (**Import finished**) לוחצים **Go to the dashboard**.
+4. מצביעים על **Next up** ("Read chapter 2") ועל הסדר לפי תאריך.
+5. לוחצים **Complete** על הפריט העליון. הוא עובר ל-Completed, ו-**Lab 1** הופך ל-Next up.
+6. לוחצים על **Homework 1: write a PRD outline** ומשנים את הכותרת ל-`Homework 1: PRD outline (draft 2)` ← **Save assignment**.
+7. **מעתיקים את כתובת עמוד הקורס** משורת הכתובת (Presenter 3 צריך אותה).
+8. **Import** ← **Choose a JSON file** ← אותו קובץ `sample-import.json`. בתצוגה המקדימה מצביעים על **This file adds nothing new** ועל התגית **Keeps your edits** של שיעורי הבית. לוחצים **Import**.
+9. **Choose a JSON file** ← `invalid-wrong-version.json`. השגיאה מופיעה מיד, בלי תצוגה מקדימה. מצביעים על **The file was not imported / Nothing in your account was changed**.
+10. מעבירים את העכבר ל-Presenter 3.
 
 ## מה הכי חשוב להעביר
 
@@ -39,7 +41,7 @@
 
 ## אם משהו משתבש (Plan B)
 
-- אם בורר הקבצים לא מוצא את הקובץ: לוחצים **Download a sample file** ומעלים אותו, או מדביקים את התוכן בתיבת הטקסט.
+- אם בורר הקבצים לא מוצא את הקובץ: פותחים **Paste the JSON instead**, מדביקים את התוכן ולוחצים **Preview import**. אפשר גם לגרור את הקובץ לאזור ה-Drop.
 - אם שכחתם להעתיק את כתובת הקורס: Presenter 3 פותח `/courses/1` (קורס של Demo Student A), וגם הוא מחזיר Not found.
 
 **משפט המעבר (באנגלית, בזמן שהבא בתור לוקח את העכבר):** "Presenter 3 will show why students can trust this with their data."
@@ -52,11 +54,13 @@
 
 _Lines that start with `>` are spoken; *[brackets]* are actions. Source: `MVP_Demo_Presentation.md`, section 5._
 
-*[Click **Import JSON**. Choose `sample-import.json` → **Import**.]*
+*[Click **Import JSON** → **Choose a JSON file** → `sample-import.json`. The preview pop-up opens.]*
 
-> Our browser extension exports a student's courses as a JSON file. One click, and we have **two courses, three sections, five assignments**. No typing.
+> Our browser extension exports a student's courses as a JSON file. Before anything is saved, we get a **preview**: **two courses, three sections, five assignments**, and each course opens to show its sections and deadlines.
 
-*[Click **Go to the dashboard**.]*
+*[Open "Data Structures" in the preview → **Import** → **Go to the dashboard**.]*
+
+> One click on **Import**, and the semester is in. No typing.
 
 > Here is the core value. The dashboard answers one question: **what should I do next?** Overdue items come first, then the nearest deadline, then items with no date. The most urgent item is highlighted as **Next up**. That's **AT-16**, the priority rule the PM approved.
 
@@ -68,12 +72,16 @@ _Lines that start with `>` are spoken; *[brackets]* are actions. Source: `MVP_De
 
 > Now the hard part: I edit an imported assignment and **import the same file again**.
 
-*[**Import** → `sample-import.json` → **Import**.]*
+*[**Import** → **Choose a JSON file** → `sample-import.json`.]*
 
-> **No duplicates**, and my edit is "**kept with your edits**" (**AT-09**). Students can re-sync every week without losing their changes.
+> The preview already knows: **nothing new**, and my homework says "**Keeps your edits**".
 
-*[Import `invalid-wrong-version.json`.]*
+*[**Import**.]*
 
-> A wrong file gives a clear error, and **nothing in the account changes** (**AT-10**).
+> **No duplicates**, and my edit is kept (**AT-09**). Students can re-sync every week without losing their changes.
+
+*[**Choose a JSON file** → `invalid-wrong-version.json`.]*
+
+> A wrong file gives a clear error straight away, and **nothing in the account changes** (**AT-10**).
 
 **Hand-over:** "*Presenter 3 will show why students can trust this with their data.*"

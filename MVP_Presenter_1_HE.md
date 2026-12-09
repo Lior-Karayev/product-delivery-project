@@ -14,7 +14,7 @@
 
 - **MVP** — הגרסה הקטנה ביותר של המוצר שכבר נותנת ערך אמיתי. אצלנו: כל דרישות ה-Must של ה-FRD שסומנו MVP.
 - **כניסה מדומה (Simulated authentication)** — החלטת PM (DEC-23): אין סיסמאות ואין מיילים אמיתיים. בוחרים חשבון דמו או יוצרים חשבון עם שם בדוי. ה-Sessions, ההגנה מ-CSRF והפרדת הנתונים בין משתמשים אמיתיים לגמרי.
-- **הודעת פרטיות (NFR-04)** — הסטודנט רואה מה נשמר ולמה לפני שהחשבון נוצר. האירועים לא מכילים שמות קורסים או מטלות.
+- **מדיניות פרטיות (NFR-04)** — לפני שהחשבון נוצר, הסטודנט חייב לסמן "I accept the Privacy Policy". הקישור פותח חלון קופץ שמסביר מה נשמר ולמה. עד שמסמנים את התיבה ומזינים שם תקין, הכפתור Create simulated account מושבת (אפור). האירועים לא מכילים שמות קורסים או מטלות.
 - **מבחן קבלה (AT)** — שורה במטריצת הקבלה: פעולה ותוצאה צפויה. AT-01 = הרשמה תקינה, AT-18 = הודעת פרטיות, AT-15 = תוכן הדשבורד ומצב ריק.
 - **Empty state** — מסך ריק שמסביר מה לעשות עכשיו, במקום עמוד לבן. חלק מ-FR-04.1.
 
@@ -22,16 +22,16 @@
 
 1. שקף 1 על המסך. מדברים כ-25 שניות על הבעיה.
 2. עוברים לדפדפן: דף הכניסה (`/signin`). מצביעים על הכותרת "All your courses and deadlines in one place".
-3. לוחצים **Create a simulated account** ומקלידים `Demo Student 7`.
-4. מצביעים על תיבת **Privacy notice**: היא מופיעה לפני שהחשבון קיים.
-5. מסמנים **I have read the privacy notice** ולוחצים **Create simulated account**.
+3. לוחצים **Create a simulated account** ומקלידים `Demo Student 7`. מצביעים על הכפתור האפור: הוא מושבת עד שמאשרים את המדיניות.
+4. לוחצים על הקישור **Privacy Policy**: מדיניות הפרטיות נפתחת בחלון קופץ, לפני שהחשבון קיים.
+5. לוחצים **Accept and close** (התיבה **I accept the Privacy Policy** מסומנת והכפתור הופך לכחול), ואז **Create simulated account**.
 6. הדשבורד הריק מופיע. מצביעים על הכפתור **Import JSON** ומעבירים את העכבר ל-Presenter 2.
 
 ## מה הכי חשוב להעביר
 
 - המסר: **אפס חסם כניסה**. שדה אחד, קליק אחד, והסטודנט בפנים.
 - הכניסה המדומה היא **החלטה מודעת** (DEC-23), לא חוסר: לא אוספים פרטים אישיים אמיתיים במוצר אקדמי.
-- הפרטיות מגיעה **לפני** החשבון. זה גם PRD (NFR-04) וגם אמון של המשתמש.
+- הפרטיות מגיעה **לפני** החשבון: אי אפשר להירשם בלי לאשר את המדיניות. זה גם PRD (NFR-04) וגם אמון של המשתמש.
 - כל פעולה שמראים היא **מבחן קבלה שעובר**. אומרים את מספר ה-AT בקול, בקצרה.
 
 ## אם משהו משתבש (Plan B)
@@ -63,9 +63,11 @@ _Lines that start with `>` are spoken; *[brackets]* are actions. Source: `MVP_De
 
 *[Click **Create a simulated account**. Type "Demo Student 7".]*
 
-> Registration takes one field. Before any account exists, the student sees the **privacy notice**: what we store, and that analytics never contain their content. That's acceptance tests **AT-01** and **AT-18**.
+*[Click the **Privacy Policy** link: the policy opens in a pop-up.]*
 
-*[Tick the box → **Create simulated account**.]*
+> Registration takes one field. Before any account exists, the student must accept our **Privacy Policy**: what we store, and that analytics never contain their content. Until they accept it, the **Create** button stays disabled. That's acceptance tests **AT-01** and **AT-18**.
+
+*[**Accept and close** (the box is now ticked) → **Create simulated account**.]*
 
 > And we're in. An empty dashboard, with a clear next action (**AT-15**). Now let's add a real semester.
 
