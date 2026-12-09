@@ -16,7 +16,12 @@ export class Client {
 
   async request(method, path, fields, { follow = true } = {}) {
     let url = path;
-    let body = fields ? new URLSearchParams({ _csrf: this.csrf ?? "", ...fields }).toString() : undefined;
+    let body;
+    if (fields) { // list values are sent as repeated fields, like checkboxes in a browser form
+      const form = new URLSearchParams({ _csrf: this.csrf ?? "" });
+      for (const [k, v] of Object.entries(fields)) for (const one of [].concat(v)) form.append(k, one);
+      body = form.toString();
+    }
     for (let hop = 0; hop < 6; hop++) {
       const res = await fetch(this.base + url, {
         method, body, redirect: "manual",

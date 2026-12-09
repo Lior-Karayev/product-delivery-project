@@ -14,7 +14,7 @@ test("AT-01 valid simulated registration: no e-mail/password fields, account cre
   assert.equal(form.status, 200);
   assert.doesNotMatch(form.text, /type="(email|password)"/);
   assert.doesNotMatch(form.text, /name="(email|password)"/);
-  assert.match(form.text, /Privacy notice/);
+  assert.match(form.text, /I accept the <a[^>]*>Privacy Policy<\/a>/);
   const before = events("registration").length;
   const res = await c.post("/register", { display_name: "Demo Student 7", accept_privacy: "yes" });
   assert.equal(res.status, 200);
@@ -35,7 +35,7 @@ test("AT-02 invalid simulated registration: empty name, e-mail-like name, notice
   for (const [fields, message] of [
     [{ display_name: "", accept_privacy: "yes" }, /Enter a display name/],
     [{ display_name: "someone@example.com", accept_privacy: "yes" }, /not an e-mail address/],
-    [{ display_name: "Demo Student 8" }, /Confirm that you have read the privacy notice/],
+    [{ display_name: "Demo Student 8" }, /Accept the Privacy Policy/],
     [{ display_name: "x", accept_privacy: "yes" }, /2–40 characters/],
     [{ display_name: "<script>", accept_privacy: "yes" }, /letters, digits/],
   ]) {

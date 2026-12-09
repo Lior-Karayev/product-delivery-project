@@ -12,7 +12,7 @@ const allEvents = () => env.db.prepare("SELECT * FROM events ORDER BY id").all()
 test("AT-18 the privacy notice is shown before the account exists and its acceptance is stored", async () => {
   const c = env.client();
   const form = await c.get("/register");
-  assert.match(form.text, /Privacy notice/);
+  assert.match(form.text, /<dialog id="privacy-dialog"[\s\S]*never contain your course names, assignment titles[\s\S]*<\/dialog>/);
   assert.match(form.text, /never contain your course names, assignment titles/);
   assert.equal(env.db.prepare("SELECT COUNT(*) n FROM users WHERE display_name = 'Privacy Student'").get().n, 0);
   await c.post("/register", { display_name: "Privacy Student", accept_privacy: "yes" });

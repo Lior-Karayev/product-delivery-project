@@ -2,7 +2,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs";
 import { openDatabase } from "../../src/db.js";
-import { validateImport, applyImport, LIMITS } from "../../src/importer.js";
+import { validateImport, applyImport, excludeItems, parseExcludes, LIMITS } from "../../src/importer.js";
 
 const tz = "Asia/Jerusalem";
 const fixture = (name) => fs.readFileSync(new URL(`../../fixtures/${name}`, import.meta.url), "utf8");
@@ -88,4 +88,21 @@ test("imports are per user: the same file for two users creates separate copies"
   applyImport(db, b, data);
   assert.deepEqual(counts(db, a), counts(db, b));
   assert.equal(db.prepare("SELECT COUNT(*) n FROM courses").get().n, 4);
+});
+
+test("excludeItems drops excluded courses, sections (with their assignments) and assignments; parseExcludes ignores bad keys", () => {
+  const data = { courses: [
+    { externalId: "c0", name: "A", sections: [{ externalId: "s0", name: "S0" }, { externalId: "s1", name: "S1" }],
+      assignments: [{ externalId: "a0", title: "in s0", section: "s0" }, { externalId: "a1", title: "in s1", section: "s1" }, { externalId: "a2", title: "free", section: null }] },
+    { externalId: "c1", name: "B", sections: [], assignments: [{ externalId: "b0", title: "b", section: null }] },
+  ] };
+  const out = excludeItems(data, ["s:0:1", "a:0:2", "c:1"]);
+  assert.deepEqual(out.courses.map((c) => c.name), ["A"]);
+  assert.deepEqual(out.courses[0].sections.map((s) => s.name), ["S0"]);
+  assert.deepEqual(out.courses[0].assignments.map((a) => a.title), ["in s0"]);
+  assert.equal(data.courses[0].sections.length, 2, "the input is not modified");
+  assert.deepEqual(excludeItems(data, []).courses.length, 2);
+  assert.deepEqual(parseExcludes(["c:0", "s:1:2", "a:3:4", "x:1", "c:", "c:0:1", 5, "a:1"]), ["c:0", "s:1:2", "a:3:4"]);
+  assert.deepEqual(parseExcludes("c:2"), ["c:2"]);
+  assert.deepEqual(parseExcludes(undefined), []);
 });

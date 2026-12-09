@@ -8,11 +8,11 @@ This is a working MVP of the Study Planner web app, built for the *Product Deliv
 
 | Area | Features | Requirements |
 |---|---|---|
-| Accounts (simulated) | <ul><li>Demo accounts "Demo Student A/B"</li><li>Create a simulated account (display name and privacy notice)</li><li>Sign out</li><li>One-time recovery link in a simulated outbox</li><li>Each user sees only their own data</li></ul> | FR-01.1–FR-01.4 |
+| Accounts (simulated) | <ul><li>Demo accounts "Demo Student A/B"</li><li>Create a simulated account (display name; accepting the Privacy Policy, shown in a pop-up, is required)</li><li>Sign out</li><li>One-time recovery link in a simulated outbox</li><li>Each user sees only their own data</li></ul> | FR-01.1–FR-01.4 |
 | Courses and sections | <ul><li>Create, edit and delete courses; deleting a course with assignments asks for confirmation</li><li>Free, named sections: create, rename, delete (the section's assignments stay in the course)</li></ul> | FR-02.1, FR-02.2 |
-| JSON import | <ul><li>Schema v1 of the browser-extension export</li><li>Validation with clear errors and no partial writes</li><li>Re-import creates no duplicates, keeps the user's edits, and does not restore deleted items</li></ul> | FR-02.3 |
+| JSON import | <ul><li>Schema v1 of the browser-extension export</li><li>Choose or drop the file, then review a preview pop-up (collapsible courses with their sections and assignments, and what will be new, updated or kept) before choosing **Import** or **Cancel**</li><li>**Exclude** any course, section or assignment in the preview to leave it out (excluding a course or section excludes everything in it; existing data is never deleted)</li><li>Validation with clear errors and no partial writes</li><li>Re-import creates no duplicates, keeps the user's edits, and does not restore deleted items</li></ul> | FR-02.3 |
 | Assignments | <ul><li>Title and course required; section, deadline (date with optional time) and notes optional</li><li>Edit, delete, complete and reopen</li><li>Completion is not submission</li></ul> | FR-03.1–FR-03.3 |
-| Dashboard | <ul><li>Order: overdue → upcoming by nearest deadline → undated → completed</li><li>The most urgent open item is highlighted as "Next up"</li><li>Each item shows the course, the section, and the deadline with a relative label</li></ul> | FR-04.1, FR-04.2 |
+| Dashboard | <ul><li>Order: overdue → upcoming by nearest deadline → undated → completed</li><li>The most urgent open item is highlighted as "Next up"</li><li>Each item shows the course, the section, and the deadline with a relative label (red when overdue, amber within 3 days)</li><li>A "Your courses" panel with open counts (PRD FR-04: relevant courses)</li></ul> | FR-04.1, FR-04.2 |
 | Analytics | Pseudonymous, content-free events: <ul><li>Meaningful actions (A-09): course create/import, section and assignment create/edit/delete, complete/reopen</li><li>Supporting events: registration, activation, sign-in, session time</li><li>Page views are not logged</li></ul> | FR-05.1, NFR-04 |
 | UI | Responsive (phone and desktop), keyboard accessible, works without JavaScript | NFR-01, A-12 |
 
@@ -55,9 +55,9 @@ Results and AT-by-AT evidence: [`docs/ACCEPTANCE_RESULTS.md`](docs/ACCEPTANCE_RE
 
 ## Demo walk-through (about 5 minutes)
 
-1. **Start the app.** Open http://127.0.0.1:3000. The banner explains the simulated sign-in.
-2. **Create a simulated account.** Choose **Create a simulated account**, type a made-up name (e.g. "Demo Student 7"), read the privacy notice, tick the box and create the account. The dashboard shows an empty state.
-3. **Import.** Open **Import**, choose `fixtures/sample-import.json` (or use "Download a sample file") and select **Import**. The summary shows 2 courses, 3 sections and 5 assignments added.
+1. **Start the app.** Open http://127.0.0.1:3000. The sign-in card explains that sign-in is simulated (no password).
+2. **Create a simulated account.** Choose **Create a simulated account**, type a made-up name (e.g. "Demo Student 7"), open the **Privacy Policy** link (it opens in a pop-up), choose **Accept and close** and create the account. The button stays disabled until the name is valid and the policy is accepted. The dashboard shows an empty state.
+3. **Import.** Open **Import** and choose (or drop) `fixtures/sample-import.json`. A preview pop-up lists the 2 courses with their sections and assignments; select **Import**. The summary shows 2 courses, 3 sections and 5 assignments added. Without JavaScript, paste the JSON under "Paste the JSON instead" and select **Preview import**.
 4. **Dashboard.** The items are ordered by deadline, the undated item is last, and "Next up" is highlighted. Select **Complete** on the top item: it moves to *Completed*.
 5. **Courses → Product Delivery and Management.**
    - Rename the "Week 1" section.
@@ -72,6 +72,7 @@ Results and AT-by-AT evidence: [`docs/ACCEPTANCE_RESULTS.md`](docs/ACCEPTANCE_RE
 
 - [`docs/TECHNICAL_HANDOFF.md`](docs/TECHNICAL_HANDOFF.md): handoff for the next developer: request flow, data model invariants, how to replace simulated auth, next backlog items.
 - [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md): stack, structure, security and privacy design.
+- [`docs/ARCHITECTURE_PROPOSALS.md`](docs/ARCHITECTURE_PROPOSALS.md): proposed next architecture steps (for team review, not implemented).
 - [`docs/IMPORT_SCHEMA.md`](docs/IMPORT_SCHEMA.md) and [`schema/`](schema/): JSON import format v1.
 - [`docs/ACCEPTANCE_RESULTS.md`](docs/ACCEPTANCE_RESULTS.md): test results against AT-01–AT-18.
 - Project documents (PRD, FRD, acceptance matrix, backlog, plan): the repository root.
