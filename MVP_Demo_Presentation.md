@@ -60,7 +60,7 @@ Four big numbers, then one row for "next":
 
 ## 4. Demo preparation (do this the day of the talk)
 
-1. **Fresh data.** `cd study-planner-app && rm -rf data && npm run seed:demo && npm start`. Run the seed **on the day**: Demo Student B's "Problem set 1" is due *yesterday*, so it shows as overdue.
+1. **Fresh data.** `cd study-planner-app && rm -rf data && npm run seed:demo && npm start`. Run the seed **on the day**: Demo Student B's "Problem set 1" is due *yesterday*, so it shows as overdue. If you present from the Render copy instead, open it 2 minutes early (it may be asleep), then select **Synthetic data only** at the end of the footer and use **Reset demo** with the team's code. That gives the same fresh start, including the analytics events.
 2. **Browser.** Open http://127.0.0.1:3000/signin at **125% zoom**, desktop width. Close the other tabs and turn on Do Not Disturb.
 3. **Files.** Keep `fixtures/sample-import.json` and `fixtures/invalid-wrong-version.json` in a folder you can reach quickly from the file picker.
 4. **Terminal.** Open a second window in `study-planner-app/` with `npm run events` already typed (not run). Use a large font.

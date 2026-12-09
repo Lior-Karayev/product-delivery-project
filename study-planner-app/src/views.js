@@ -6,6 +6,7 @@ import { classify } from "./priority.js";
 const FLASH = {
   signin_required: "Please sign in to continue.",
   signed_out: "You are signed out.",
+  demo_reset: "The demo was reset. Demo Student A and Demo Student B are back to their starting data, and every other account was deleted.",
   welcome: "Your simulated account is ready. Add a course or import one to get started.",
   recovered: "Access recovered. All other sessions of this demo account were signed out.",
   course_created: "Course created.",
@@ -75,7 +76,7 @@ export function layout({ title, user, csrf, body, msg, path = "", assetVersion =
 ${flash ? html`<p class="flash" role="status">${flash}</p>` : ""}
 ${body}
 </main>
-<footer class="site-footer"><div class="wrap"><a href="/privacy">Privacy Policy</a> · Academic MVP for the Product Delivery and Management course · Synthetic data only</div></footer>
+<footer class="site-footer"><div class="wrap"><a href="/privacy">Privacy Policy</a> · Academic MVP for the Product Delivery and Management course · <span class="footer-end"><a href="/demo/reset" class="quiet-link">Synthetic data only</a></span></div></footer>
 </body>
 </html>`;
 }
@@ -92,6 +93,25 @@ export const PRIVACY_TEXT = html`
 <p>Study Planner is an academic demo. It stores only what you enter: a synthetic display name, your courses, sections and assignments.</p>
 <p>To measure the product goals (registrations, return visits and meaningful actions such as creating a course or completing an assignment), the app records usage events. Events use a pseudonymous ID and never contain your course names, assignment titles, notes or deadlines. Page views are not recorded.</p>
 <p>Use synthetic data only. Do not enter real names, e-mail addresses, passwords or other personal information.</p>`;
+
+export function resetDemoPage({ csrf, needsCode, error }) {
+  return html`<div class="narrow"><h1>Reset demo</h1>
+<p class="lead">Start the demo again from scratch: every account and all their courses, assignments and analytics events are deleted, then Demo Student A and Demo Student B are loaded with their starting data.</p>
+${error ? errorSummary([error]) : ""}
+<form method="post" action="/demo/reset" class="stack card">
+  ${csrfField(csrf)}
+  ${needsCode ? html`<div class="field">
+    <label for="code">Reset code</label>
+    <input id="code" name="code" type="password" autocomplete="off" required>
+  </div>` : ""}
+  <div class="field checkbox">
+    <input id="confirm" name="confirm" type="checkbox" value="yes" required>
+    <label for="confirm">I understand that everything will be deleted</label>
+  </div>
+  <button type="submit" class="button danger">Reset demo</button>
+</form>
+<p><a href="/signin">Cancel</a></p></div>`;
+}
 
 export function privacyPage() {
   return html`<div class="narrow card prose"><h1>Privacy Policy</h1>${PRIVACY_TEXT}<p><a href="/signin">Back to sign-in</a></p></div>`;

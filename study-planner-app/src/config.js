@@ -16,5 +16,11 @@ export function loadConfig(env = process.env) {
     sessionIdleMinutes: Number(env.SESSION_IDLE_MINUTES || 120),
     sessionMaxHours: Number(env.SESSION_MAX_HOURS || 12),
     logRequests: env.LOG_REQUESTS === "true",
+    // Code asked for on the hidden "Reset demo" page (/demo/reset). Empty: no code is asked (local use).
+    demoResetCode: env.DEMO_RESET_CODE || "",
+    // Load the demo data at start-up when the database has no courses (hosts whose disk is wiped on restart).
+    seedDemoOnStart: env.SEED_DEMO_ON_START === "true",
+    // When set, the browser asks for this password (any user name) before showing the site. /healthz stays open.
+    sitePassword: env.SITE_PASSWORD || "",
   };
 }

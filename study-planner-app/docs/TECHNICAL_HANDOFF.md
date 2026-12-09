@@ -19,7 +19,7 @@ This document explains how the app works inside, which rules must not be broken,
 | **Acceptance** | **Done.** AT-01–AT-18 pass. AT-24 (performance) passes early |
 | **Tests** | **Done.** `npm test`: 44 passed. `npm run test:e2e`: 10 passed (desktop + mobile, with axe) |
 | **Authentication** | **Simulated by design (DEC-23).** Not production security; see §7 |
-| **Deployment** | **Not deployed.** Local only (`127.0.0.1:3000`). No hosting, CI or secrets were set up |
+| **Deployment** | Local (`127.0.0.1:3000`), plus an optional demo copy on Render's free plan from `render.yaml` (README, "Deploy to Render"): data is wiped when it sleeps and the demo data reloads on start. No CI |
 | **Post-MVP** | **Not started:** KPI report FR-05.2, submission record FR-03.4, reminders FR-03.5, filtering FR-04.3, completion summary FR-04.4 |
 | **Known defects** | **None known** |
 
@@ -55,7 +55,7 @@ request
   → express.urlencoded       body limit 1.1 MB
   → sessionMiddleware        (auth.js)  cookie → session row → req.user; idle/absolute expiry; active-time counter
   → csrfProtection           (auth.js)  every POST: _csrf == session token (signed in) or sp_csrf cookie (anonymous)
-  → public routes            /, /privacy, /healthz, /signin, /register, /recover…
+  → public routes            /, /privacy, /healthz, /signin, /register, /recover…, /demo/reset (hidden; wipes and reseeds, src/demo.js)
   → requireUser              everything below needs a session (GET → redirect to /signin)
   → app routes               (app.js)   validate → query with user_id → track event → 303 redirect (PRG)
   → views                    (views.js) html`` template, auto-escaped, wrapped in layout()
@@ -198,7 +198,7 @@ Course edits and deletions are deliberately not tracked: they are not in the PM'
 - Who you are: anyone can choose any account listed on `/signin`.
 - Recovery: the link is shown on screen instead of being e-mailed.
 
-The PM decided this for the academic MVP (DEC-23). **Do not deploy this app to a public URL as it is.**
+The PM decided this for the academic MVP (DEC-23). **Do not deploy this app to a public URL as it is.** The Render demo copy is for the team and the presentation only: synthetic data, `SITE_PASSWORD` as a shared gate, `noindex`, and the hidden Reset demo protected by `DEMO_RESET_CODE`.
 
 To make authentication real later (this needs a new PM decision that reverses DEC-23):
 

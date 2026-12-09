@@ -2,10 +2,10 @@
 import { createApp } from "../src/app.js";
 import { openDatabase } from "../src/db.js";
 
-export async function startApp({ now = "2027-03-09T10:00:00+02:00" } = {}) {
+export async function startApp({ now = "2027-03-09T10:00:00+02:00", config = {} } = {}) {
   const db = openDatabase(":memory:");
   const clock = { date: new Date(now) };
-  const app = createApp({ db, clock: () => clock.date, config: { timeZone: "Asia/Jerusalem", databasePath: ":memory:" } });
+  const app = createApp({ db, clock: () => clock.date, config: { timeZone: "Asia/Jerusalem", databasePath: ":memory:", ...config } });
   const server = await new Promise((resolve) => { const s = app.listen(0, "127.0.0.1", () => resolve(s)); });
   const base = `http://127.0.0.1:${server.address().port}`;
   return { db, clock, base, client: () => new Client(base), close: () => new Promise((r) => server.close(r)) };

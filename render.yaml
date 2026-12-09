@@ -1,0 +1,30 @@
+# Render Blueprint for the Study Planner MVP demo (free plan). See study-planner-app/README.md, "Deploy to Render".
+# The free plan has no persistent disk: the SQLite file is wiped whenever the service sleeps (after 15 minutes
+# without visitors) or is redeployed, and SEED_DEMO_ON_START loads Demo Student A and B again on the next start.
+services:
+  - type: web
+    name: study-planner-demo
+    runtime: node
+    plan: free
+    region: frankfurt
+    branch: main
+    rootDir: study-planner-app
+    buildCommand: npm ci --omit=dev
+    startCommand: npm start
+    healthCheckPath: /healthz
+    envVars:
+      - key: NODE_VERSION
+        value: "24"
+      - key: HOST
+        value: 0.0.0.0
+      - key: COOKIE_SECURE
+        value: "true"
+      - key: SEED_DEMO_ON_START
+        value: "true"
+      - key: APP_TIMEZONE
+        value: Asia/Jerusalem
+      # Asked for when the Blueprint is created; they are not stored in the repository.
+      - key: DEMO_RESET_CODE   # code for the hidden Reset demo page
+        sync: false
+      - key: SITE_PASSWORD     # shared password your partners type once; leave empty for an open site
+        sync: false
