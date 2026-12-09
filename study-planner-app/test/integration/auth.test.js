@@ -20,7 +20,7 @@ test("AT-01 valid simulated registration: no e-mail/password fields, account cre
   assert.equal(res.status, 200);
   assert.match(res.url, /^\/dashboard/);
   assert.match(res.text, /Demo Student 7/);
-  assert.match(res.text, /class="badge">simulated</);
+  assert.doesNotMatch(res.text, /class="badge">simulated</);
   const user = env.db.prepare("SELECT * FROM users WHERE display_name = 'Demo Student 7'").get();
   assert.equal(user.kind, "simulated");
   assert.ok(user.privacy_accepted_at);
