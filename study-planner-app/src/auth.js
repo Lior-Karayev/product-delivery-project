@@ -86,6 +86,19 @@ export function sessionMiddleware(db, cfg) {
   };
 }
 
+/** Shared-password gate (HTTP Basic auth) for a demo deployment. Any user name; only the password is checked. */
+export function sitePasswordGate(password) {
+  const expected = sha256(password);
+  return (req, res, next) => {
+    if (!password || req.path === "/healthz") return next();
+    const m = /^Basic ([A-Za-z0-9+/=]+)$/.exec(req.get("authorization") || "");
+    const sent = m ? Buffer.from(m[1], "base64").toString("utf8").split(":").slice(1).join(":") : null;
+    if (sent !== null && crypto.timingSafeEqual(Buffer.from(sha256(sent)), Buffer.from(expected))) return next();
+    res.set("WWW-Authenticate", 'Basic realm="Study Planner demo", charset="UTF-8"');
+    res.status(401).type("text").send("This demo is password protected. Ask the team for the password.");
+  };
+}
+
 export function csrfProtection(renderError) {
   return (req, res, next) => {
     if (req.method !== "POST") return next();
@@ -112,6 +125,7 @@ export function securityHeaders(req, res, next) {
     "Referrer-Policy": "same-origin",
     "Cross-Origin-Opener-Policy": "same-origin",
     "Permissions-Policy": "camera=(), microphone=(), geolocation=()",
+    "X-Robots-Tag": "noindex, nofollow", // a demo: keep it out of search engines
   });
   if (req.method === "GET" && !req.path.startsWith("/static/")) res.set("Cache-Control", "no-store");
   next();

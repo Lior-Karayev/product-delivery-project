@@ -221,6 +221,10 @@ form.inline { display: inline; }
 .empty-art { display: inline-grid; place-items: center; width: 64px; height: 64px; border-radius: 18px; background: var(--primary-50); color: var(--primary); margin-bottom: 10px; }
 .empty-art .icon { width: 30px; height: 30px; }
 .site-footer { color: var(--muted); font-size: .875rem; border-top: 1px solid var(--line); background: var(--card); padding: 16px 0 20px; }
+/* "Synthetic data only" doubles as the hidden way into Reset demo: it looks like the text around it. */
+.site-footer .footer-end { display: inline-block; }
+.site-footer .quiet-link, .site-footer .quiet-link:visited { color: inherit; text-decoration: none; }
+.site-footer .quiet-link:hover { color: inherit; text-decoration: none; }
 
 /* ------------------------------------------------------------------ larger screens */
 @media (min-width: 720px) {

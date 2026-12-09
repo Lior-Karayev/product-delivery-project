@@ -262,6 +262,16 @@ test("AT-09 exclude in the preview: excluded items turn red, are left out, and e
   await expect(page.locator(".task .task-title")).toHaveText(["Read chapter 2: product discovery", "Lab 1: linked lists", "Prepare questions for the guest lecture"]);
 });
 
+test("hidden Reset demo: the footer text leads to a confirmation page (not submitted: other tests share the database)", async ({ page }) => {
+  await page.goto("/signin");
+  const link = page.locator(".site-footer").getByRole("link", { name: "Synthetic data only" });
+  await expect(link).toHaveCSS("text-decoration-line", "none");
+  await link.click();
+  await expect(page.getByRole("heading", { level: 1, name: "Reset demo" })).toBeVisible();
+  await expect(page.getByRole("button", { name: "Reset demo" })).toBeVisible();
+  await axe(page);
+});
+
 test("delete course asks for confirmation when it has assignments", async ({ page }) => {
   await register(page, uniqueName("Delete Student"));
   await page.goto("/courses");

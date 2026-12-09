@@ -40,8 +40,28 @@ npm run seed:demo           # optional: sample courses for Demo Student A, a sma
 npm start                   # http://127.0.0.1:3000
 ```
 
-- **Configuration** (`.env`): `PORT`, `HOST`, `DATABASE_PATH` (default `data/study-planner.db`), `APP_TIMEZONE` (default `Asia/Jerusalem`), `COOKIE_SECURE`, session timeouts. No secrets are needed.
-- **Database setup:** the schema (`src/schema.sql`) is applied automatically at start. To reset everything, delete the `data/` folder.
+- **Configuration** (`.env`): `PORT`, `HOST`, `DATABASE_PATH` (default `data/study-planner.db`), `APP_TIMEZONE` (default `Asia/Jerusalem`), `COOKIE_SECURE`, session timeouts, and for a shared copy `DEMO_RESET_CODE`, `SEED_DEMO_ON_START` and `SITE_PASSWORD` (see `.env.example`). No secrets are needed to run it locally.
+- **Database setup:** the schema (`src/schema.sql`) is applied automatically at start. To reset everything, delete the `data/` folder, or use **Reset demo** (below).
+
+### Reset demo (hidden)
+
+Select the words **Synthetic data only** at the end of the footer (they look like plain text), or open `/demo/reset`. Tick the confirmation (and type the reset code when `DEMO_RESET_CODE` is set), then select **Reset demo**. Every account, course, assignment, session and analytics event is deleted, and Demo Student A and Demo Student B are loaded with their starting data, as after `npm run seed:demo`. Use it just before the presentation. Five wrong codes lock the page for 15 minutes.
+
+## Deploy to Render (free)
+
+The repository root has a Render Blueprint, `render.yaml`, for one free web service in Frankfurt that deploys `main`.
+
+1. Sign in at https://dashboard.render.com with GitHub and allow Render to read this repository.
+2. Choose **New → Blueprint**, pick the repository and select **Apply**.
+3. When asked, enter `DEMO_RESET_CODE` (the code for Reset demo) and, to keep strangers out, `SITE_PASSWORD` (any user name works in the browser's prompt; leave it empty for an open site).
+4. Wait for the first deploy (2–3 minutes) and share the `https://study-planner-demo….onrender.com` address and the site password with your team.
+
+What to expect on the free plan:
+
+- After 15 minutes without visitors the service sleeps; the next visit takes about 30–60 seconds to load.
+- There is no persistent disk: each sleep or redeploy wipes the data. On start the demo data is loaded again, so Demo Student A and B are always there, but accounts created by visitors do not last between sessions.
+- Every push to `main` redeploys automatically.
+- Pages send `X-Robots-Tag: noindex`, so search engines do not list the site. Sign-in is still simulated (DEC-23): use synthetic data only.
 
 ## Tests
 
@@ -87,6 +107,6 @@ Results and AT-by-AT evidence: [`docs/ACCEPTANCE_RESULTS.md`](docs/ACCEPTANCE_RE
 
 ## Known limitations
 
-- Simulated authentication: anyone who can reach the app can choose any listed demo account.
+- Simulated authentication: anyone who can reach the app can choose any listed demo account. On a shared deployment, set `SITE_PASSWORD`.
 - No KPI report yet (FR-05.2, Final release). Events can be inspected with `npm run events`.
 - Reminders (FR-03.5) are written in the FRD as e-mail reminders. Under DEC-23 there is no e-mail, so if they are built later they need to be in-app.

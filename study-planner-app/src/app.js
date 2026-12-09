@@ -6,12 +6,13 @@ import express from "express";
 import { openDatabase, transaction } from "./db.js";
 import { loadConfig } from "./config.js";
 import {
-  sessionMiddleware, csrfProtection, requireUser, securityHeaders,
+  sessionMiddleware, csrfProtection, requireUser, securityHeaders, sitePasswordGate,
   startSession, endSession, endAllSessions, randomToken, sha256,
 } from "./auth.js";
 import { track, trackActivationIfFirst } from "./analytics.js";
 import { validateImport, applyImport, excludeItems, parseExcludes } from "./importer.js";
 import { prioritize } from "./priority.js";
+import { resetDemo } from "./demo.js";
 import { localNow, deadlineFromForm } from "./time.js";
 import * as V from "./views.js";
 
@@ -38,6 +39,7 @@ export function createApp(options = {}) {
 
   if (cfg.logRequests) app.use((req, res, next) => { console.log(req.method, req.path); next(); });
   app.use(securityHeaders);
+  app.use(sitePasswordGate(cfg.sitePassword));
   app.use("/static", express.static(path.join(cfg.root, "public"), { maxAge: "1h", index: false }));
   app.use(express.urlencoded({ extended: false, limit: "1100kb", parameterLimit: 5000 }));
   app.use(sessionMiddleware(db, cfg));
@@ -106,6 +108,29 @@ export function createApp(options = {}) {
   app.get("/", (req, res) => res.redirect(303, req.user ? "/dashboard" : "/signin"));
   app.get("/privacy", (req, res) => page(req, res, "Privacy Policy", V.privacyPage()));
   app.get("/healthz", (req, res) => res.type("text").send("ok"));
+
+  // ------------------------------------------------------------------ hidden demo reset (presentation helper)
+  // Deletes every account and all data, then loads the demo data again. Linked only from the footer's
+  // "Synthetic data only". When DEMO_RESET_CODE is set the code must be entered; 5 wrong codes lock it for 15 minutes.
+  const resetFails = [];
+  const recentFails = () => { const cut = clock().getTime() - 15 * 60000; while (resetFails.length && resetFails[0] < cut) resetFails.shift(); return resetFails.length; };
+  const resetView = (req, res, error, status = 200) =>
+    page(req, res, "Reset demo", V.resetDemoPage({ csrf: req.csrfToken, needsCode: Boolean(cfg.demoResetCode), error }), status);
+  app.get("/demo/reset", (req, res) => resetView(req, res));
+  app.post("/demo/reset", (req, res) => {
+    if (cfg.demoResetCode) {
+      if (recentFails() >= 5) return resetView(req, res, "Too many wrong codes. Try again in 15 minutes.", 429);
+      if (sha256(str(req.body.code)) !== sha256(cfg.demoResetCode)) {
+        resetFails.push(clock().getTime());
+        return resetView(req, res, "That reset code is not correct.", 403);
+      }
+    }
+    if (str(req.body.confirm) !== "yes") return resetView(req, res, "Tick the box to confirm that everything will be deleted.", 422);
+    resetDemo(db, cfg, clock);
+    req.session = null; // its account no longer exists: drop the cookie without recording a session_end event
+    endSession(db, cfg, req, res);
+    res.redirect(303, "/signin?msg=demo_reset");
+  });
 
   // ------------------------------------------------------------------ simulated authentication (DEC-23)
   app.get("/signin", (req, res) => {
