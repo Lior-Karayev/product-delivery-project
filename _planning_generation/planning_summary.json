@@ -1,0 +1,1197 @@
+{
+ "baseline": "v3",
+ "date": "2026-12-03",
+ "course": "Product Delivery and Management",
+ "hours_per_sp": 2.0,
+ "capacity": 15,
+ "counts": {
+  "fr_total": 22,
+  "fr_must_mvp": 13,
+  "fr_must_final": 1,
+  "fr_should": 4,
+  "fr_future": 4,
+  "nfr": 6,
+  "prd_reqs": 7,
+  "kpis": 7,
+  "at_total": 25,
+  "at_mvp": 18,
+  "at_final_must": 2,
+  "at_should": 4,
+  "at_pilot": 1,
+  "wp_total": 18,
+  "wp_committed": 17,
+  "tasks_total": 67,
+  "tasks_committed": 63,
+  "sp_total": 157,
+  "sp_committed": 145,
+  "sp_mvp": 96,
+  "hours_committed": 290.0
+ },
+ "key_dates": {
+  "M1": 0.8,
+  "M2": 3.333333333333333,
+  "M3": 3.8666666666666663,
+  "M4": 4.800000000000001,
+  "M5": 5.733333333333334,
+  "M6": 6.800000000000002,
+  "M7": 7.4666666666666694,
+  "mvp_buffer": 0.1999999999999993,
+  "final_buffer": 0.5333333333333306,
+  "pilot_start": 4.800000000000001
+ },
+ "wps": {
+  "B-01": {
+   "start": 0.0,
+   "finish": 0.8,
+   "s_slot": 1,
+   "f_slot": 2,
+   "sp": 6,
+   "critical": false,
+   "lead": "Member 2",
+   "name": "UX/UI design",
+   "cat": "design",
+   "prio": "Must",
+   "n": 3
+  },
+  "B-02": {
+   "start": 0.0,
+   "finish": 2.1333333333333333,
+   "s_slot": 1,
+   "f_slot": 5,
+   "sp": 10,
+   "critical": true,
+   "lead": "Member 4",
+   "name": "Infrastructure and data model",
+   "cat": "build",
+   "prio": "Must",
+   "n": 4
+  },
+  "B-03": {
+   "start": 0.6666666666666667,
+   "finish": 3.333333333333333,
+   "s_slot": 2,
+   "f_slot": 7,
+   "sp": 12,
+   "critical": false,
+   "lead": "Member 4",
+   "name": "Authentication and account isolation",
+   "cat": "build",
+   "prio": "Must",
+   "n": 5
+  },
+  "B-04": {
+   "start": 0.6666666666666667,
+   "finish": 2.8,
+   "s_slot": 2,
+   "f_slot": 6,
+   "sp": 12,
+   "critical": true,
+   "lead": "Member 3",
+   "name": "Course and section management",
+   "cat": "build",
+   "prio": "Must",
+   "n": 4
+  },
+  "B-05": {
+   "start": 0.6666666666666667,
+   "finish": 3.5999999999999996,
+   "s_slot": 2,
+   "f_slot": 8,
+   "sp": 12,
+   "critical": true,
+   "lead": "Member 3",
+   "name": "Assignment management and completion",
+   "cat": "build",
+   "prio": "Must",
+   "n": 4
+  },
+  "B-06": {
+   "start": 0.0,
+   "finish": 3.4666666666666663,
+   "s_slot": 1,
+   "f_slot": 7,
+   "sp": 16,
+   "critical": true,
+   "lead": "Member 4",
+   "name": "JSON course import",
+   "cat": "build",
+   "prio": "Must",
+   "n": 6
+  },
+  "B-07": {
+   "start": 1.8666666666666667,
+   "finish": 3.8666666666666663,
+   "s_slot": 4,
+   "f_slot": 8,
+   "sp": 12,
+   "critical": true,
+   "lead": "Member 2",
+   "name": "Dashboard and priority ordering",
+   "cat": "build",
+   "prio": "Must",
+   "n": 5
+  },
+  "B-08": {
+   "start": 0.26666666666666666,
+   "finish": 3.8666666666666663,
+   "s_slot": 1,
+   "f_slot": 8,
+   "sp": 6,
+   "critical": true,
+   "lead": "Member 4",
+   "name": "Usage analytics and privacy",
+   "cat": "build",
+   "prio": "Must",
+   "n": 4
+  },
+  "B-09": {
+   "start": 0.8,
+   "finish": 4.800000000000001,
+   "s_slot": 2,
+   "f_slot": 10,
+   "sp": 10,
+   "critical": true,
+   "lead": "Member 1",
+   "name": "MVP integration and acceptance",
+   "cat": "test",
+   "prio": "Must",
+   "n": 4
+  },
+  "B-10": {
+   "start": 0.4,
+   "finish": 5.733333333333334,
+   "s_slot": 1,
+   "f_slot": 12,
+   "sp": 7,
+   "critical": false,
+   "lead": "Member 1",
+   "name": "User pilot",
+   "cat": "test",
+   "prio": "Must",
+   "n": 3
+  },
+  "B-11": {
+   "start": 5.200000000000001,
+   "finish": 6.666666666666668,
+   "s_slot": 11,
+   "f_slot": 14,
+   "sp": 10,
+   "critical": true,
+   "lead": "Member 2",
+   "name": "Pilot fixes",
+   "cat": "post",
+   "prio": "Must",
+   "n": 3
+  },
+  "B-12": {
+   "start": 2.533333333333333,
+   "finish": 5.066666666666667,
+   "s_slot": 6,
+   "f_slot": 11,
+   "sp": 5,
+   "critical": false,
+   "lead": "Member 1",
+   "name": "KPI report",
+   "cat": "post",
+   "prio": "Must",
+   "n": 2
+  },
+  "B-13": {
+   "start": 4.800000000000001,
+   "finish": 5.466666666666668,
+   "s_slot": 10,
+   "f_slot": 11,
+   "sp": 5,
+   "critical": true,
+   "lead": "Member 3",
+   "name": "Submission record",
+   "cat": "post",
+   "prio": "Should",
+   "n": 3
+  },
+  "B-15": {
+   "start": 5.066666666666667,
+   "finish": 5.733333333333334,
+   "s_slot": 11,
+   "f_slot": 12,
+   "sp": 5,
+   "critical": true,
+   "lead": "Member 3",
+   "name": "Filtering",
+   "cat": "post",
+   "prio": "Should",
+   "n": 3
+  },
+  "B-16": {
+   "start": 5.333333333333334,
+   "finish": 6.800000000000002,
+   "s_slot": 11,
+   "f_slot": 14,
+   "sp": 5,
+   "critical": true,
+   "lead": "Member 3",
+   "name": "Completion summary",
+   "cat": "post",
+   "prio": "Should",
+   "n": 3
+  },
+  "B-17": {
+   "start": 4.666666666666667,
+   "finish": 7.333333333333336,
+   "s_slot": 10,
+   "f_slot": 15,
+   "sp": 7,
+   "critical": true,
+   "lead": "Member 4",
+   "name": "Final acceptance testing",
+   "cat": "test",
+   "prio": "Must",
+   "n": 4
+  },
+  "B-18": {
+   "start": 6.000000000000001,
+   "finish": 7.4666666666666694,
+   "s_slot": 13,
+   "f_slot": 15,
+   "sp": 5,
+   "critical": true,
+   "lead": "Member 1",
+   "name": "Documentation and presentation",
+   "cat": "close",
+   "prio": "Must",
+   "n": 3
+  }
+ },
+ "tasks": {
+  "B-01.01": {
+   "start": 0.0,
+   "finish": 0.26666666666666666,
+   "critical": false,
+   "owner": "Member 2",
+   "sp": 2
+  },
+  "B-01.02": {
+   "start": 0.26666666666666666,
+   "finish": 0.6666666666666667,
+   "critical": false,
+   "owner": "Member 2",
+   "sp": 3
+  },
+  "B-01.03": {
+   "start": 0.6666666666666667,
+   "finish": 0.8,
+   "critical": false,
+   "owner": "Member 1",
+   "sp": 1
+  },
+  "B-02.01": {
+   "start": 0.0,
+   "finish": 0.26666666666666666,
+   "critical": true,
+   "owner": "Member 4",
+   "sp": 2
+  },
+  "B-02.02": {
+   "start": 0.26666666666666666,
+   "finish": 0.6666666666666667,
+   "critical": true,
+   "owner": "Member 3",
+   "sp": 3
+  },
+  "B-02.03": {
+   "start": 1.7333333333333334,
+   "finish": 2.1333333333333333,
+   "critical": false,
+   "owner": "Member 4",
+   "sp": 3
+  },
+  "B-02.04": {
+   "start": 0.26666666666666666,
+   "finish": 0.5333333333333333,
+   "critical": false,
+   "owner": "Member 4",
+   "sp": 2
+  },
+  "B-03.01": {
+   "start": 0.6666666666666667,
+   "finish": 1.0666666666666669,
+   "critical": false,
+   "owner": "Member 4",
+   "sp": 3
+  },
+  "B-03.02": {
+   "start": 1.4666666666666668,
+   "finish": 1.7333333333333334,
+   "critical": false,
+   "owner": "Member 4",
+   "sp": 2
+  },
+  "B-03.03": {
+   "start": 1.0666666666666669,
+   "finish": 1.4666666666666668,
+   "critical": false,
+   "owner": "Member 2",
+   "sp": 3
+  },
+  "B-03.04": {
+   "start": 1.7333333333333334,
+   "finish": 2.0,
+   "critical": false,
+   "owner": "Member 1",
+   "sp": 2
+  },
+  "B-03.05": {
+   "start": 3.0666666666666664,
+   "finish": 3.333333333333333,
+   "critical": false,
+   "owner": "Member 3",
+   "sp": 2
+  },
+  "B-04.01": {
+   "start": 1.3333333333333335,
+   "finish": 2.0,
+   "critical": true,
+   "owner": "Member 3",
+   "sp": 5
+  },
+  "B-04.02": {
+   "start": 0.6666666666666667,
+   "finish": 1.0666666666666669,
+   "critical": false,
+   "owner": "Member 2",
+   "sp": 3
+  },
+  "B-04.03": {
+   "start": 2.0,
+   "finish": 2.2666666666666666,
+   "critical": false,
+   "owner": "Member 1",
+   "sp": 2
+  },
+  "B-04.04": {
+   "start": 2.533333333333333,
+   "finish": 2.8,
+   "critical": false,
+   "owner": "Member 4",
+   "sp": 2
+  },
+  "B-05.01": {
+   "start": 0.6666666666666667,
+   "finish": 1.3333333333333335,
+   "critical": true,
+   "owner": "Member 3",
+   "sp": 5
+  },
+  "B-05.02": {
+   "start": 1.4666666666666668,
+   "finish": 1.8666666666666667,
+   "critical": false,
+   "owner": "Member 2",
+   "sp": 3
+  },
+  "B-05.03": {
+   "start": 2.2666666666666666,
+   "finish": 2.533333333333333,
+   "critical": false,
+   "owner": "Member 1",
+   "sp": 2
+  },
+  "B-05.04": {
+   "start": 3.333333333333333,
+   "finish": 3.5999999999999996,
+   "critical": false,
+   "owner": "Member 3",
+   "sp": 2
+  },
+  "B-06.01": {
+   "start": 0.0,
+   "finish": 0.26666666666666666,
+   "critical": false,
+   "owner": "Member 1",
+   "sp": 2
+  },
+  "B-06.02": {
+   "start": 1.0666666666666669,
+   "finish": 1.4666666666666668,
+   "critical": false,
+   "owner": "Member 4",
+   "sp": 3
+  },
+  "B-06.03": {
+   "start": 2.0,
+   "finish": 2.6666666666666665,
+   "critical": true,
+   "owner": "Member 3",
+   "sp": 5
+  },
+  "B-06.04": {
+   "start": 2.2666666666666666,
+   "finish": 2.533333333333333,
+   "critical": false,
+   "owner": "Member 2",
+   "sp": 2
+  },
+  "B-06.05": {
+   "start": 2.933333333333333,
+   "finish": 3.1999999999999997,
+   "critical": false,
+   "owner": "Member 1",
+   "sp": 2
+  },
+  "B-06.06": {
+   "start": 3.1999999999999997,
+   "finish": 3.4666666666666663,
+   "critical": false,
+   "owner": "Member 4",
+   "sp": 2
+  },
+  "B-07.01": {
+   "start": 2.6666666666666665,
+   "finish": 3.0666666666666664,
+   "critical": true,
+   "owner": "Member 3",
+   "sp": 3
+  },
+  "B-07.02": {
+   "start": 1.8666666666666667,
+   "finish": 2.2666666666666666,
+   "critical": false,
+   "owner": "Member 2",
+   "sp": 3
+  },
+  "B-07.03": {
+   "start": 3.0666666666666664,
+   "finish": 3.333333333333333,
+   "critical": true,
+   "owner": "Member 2",
+   "sp": 2
+  },
+  "B-07.04": {
+   "start": 3.333333333333333,
+   "finish": 3.5999999999999996,
+   "critical": true,
+   "owner": "Member 1",
+   "sp": 2
+  },
+  "B-07.05": {
+   "start": 3.5999999999999996,
+   "finish": 3.8666666666666663,
+   "critical": true,
+   "owner": "Member 4",
+   "sp": 2
+  },
+  "B-08.01": {
+   "start": 0.26666666666666666,
+   "finish": 0.4,
+   "critical": false,
+   "owner": "Member 1",
+   "sp": 1
+  },
+  "B-08.02": {
+   "start": 2.1333333333333333,
+   "finish": 2.533333333333333,
+   "critical": false,
+   "owner": "Member 4",
+   "sp": 3
+  },
+  "B-08.03": {
+   "start": 3.5999999999999996,
+   "finish": 3.733333333333333,
+   "critical": true,
+   "owner": "Member 2",
+   "sp": 1
+  },
+  "B-08.04": {
+   "start": 3.733333333333333,
+   "finish": 3.8666666666666663,
+   "critical": true,
+   "owner": "Member 3",
+   "sp": 1
+  },
+  "B-09.01": {
+   "start": 0.8,
+   "finish": 1.2000000000000002,
+   "critical": false,
+   "owner": "Member 1",
+   "sp": 3
+  },
+  "B-09.02": {
+   "start": 3.8666666666666663,
+   "finish": 4.266666666666667,
+   "critical": true,
+   "owner": "Member 1",
+   "sp": 3
+  },
+  "B-09.03": {
+   "start": 4.266666666666667,
+   "finish": 4.666666666666667,
+   "critical": true,
+   "owner": "Member 4",
+   "sp": 3
+  },
+  "B-09.04": {
+   "start": 4.666666666666667,
+   "finish": 4.800000000000001,
+   "critical": true,
+   "owner": "Member 1",
+   "sp": 1
+  },
+  "B-10.01": {
+   "start": 0.4,
+   "finish": 0.6666666666666667,
+   "critical": false,
+   "owner": "Member 1",
+   "sp": 2
+  },
+  "B-10.02": {
+   "start": 4.800000000000001,
+   "finish": 5.200000000000001,
+   "critical": false,
+   "owner": "Member 1",
+   "sp": 3
+  },
+  "B-10.03": {
+   "start": 5.466666666666668,
+   "finish": 5.733333333333334,
+   "critical": false,
+   "owner": "Member 1",
+   "sp": 2
+  },
+  "B-11.01": {
+   "start": 5.200000000000001,
+   "finish": 5.466666666666668,
+   "critical": false,
+   "owner": "Member 1",
+   "sp": 2
+  },
+  "B-11.02": {
+   "start": 5.6000000000000005,
+   "finish": 6.2666666666666675,
+   "critical": true,
+   "owner": "Member 2",
+   "sp": 5
+  },
+  "B-11.03": {
+   "start": 6.2666666666666675,
+   "finish": 6.666666666666668,
+   "critical": true,
+   "owner": "Member 4",
+   "sp": 3
+  },
+  "B-12.01": {
+   "start": 2.533333333333333,
+   "finish": 2.933333333333333,
+   "critical": false,
+   "owner": "Member 1",
+   "sp": 3
+  },
+  "B-12.02": {
+   "start": 4.800000000000001,
+   "finish": 5.066666666666667,
+   "critical": false,
+   "owner": "Member 4",
+   "sp": 2
+  },
+  "B-13.01": {
+   "start": 4.800000000000001,
+   "finish": 5.066666666666667,
+   "critical": true,
+   "owner": "Member 3",
+   "sp": 2
+  },
+  "B-13.02": {
+   "start": 5.066666666666667,
+   "finish": 5.333333333333334,
+   "critical": true,
+   "owner": "Member 2",
+   "sp": 2
+  },
+  "B-13.03": {
+   "start": 5.333333333333334,
+   "finish": 5.466666666666668,
+   "critical": false,
+   "owner": "Member 4",
+   "sp": 1
+  },
+  "B-15.01": {
+   "start": 5.066666666666667,
+   "finish": 5.333333333333334,
+   "critical": true,
+   "owner": "Member 3",
+   "sp": 2
+  },
+  "B-15.02": {
+   "start": 5.333333333333334,
+   "finish": 5.6000000000000005,
+   "critical": true,
+   "owner": "Member 2",
+   "sp": 2
+  },
+  "B-15.03": {
+   "start": 5.6000000000000005,
+   "finish": 5.733333333333334,
+   "critical": false,
+   "owner": "Member 4",
+   "sp": 1
+  },
+  "B-16.01": {
+   "start": 5.333333333333334,
+   "finish": 5.6000000000000005,
+   "critical": false,
+   "owner": "Member 3",
+   "sp": 2
+  },
+  "B-16.02": {
+   "start": 6.2666666666666675,
+   "finish": 6.533333333333334,
+   "critical": false,
+   "owner": "Member 2",
+   "sp": 2
+  },
+  "B-16.03": {
+   "start": 6.666666666666668,
+   "finish": 6.800000000000002,
+   "critical": true,
+   "owner": "Member 4",
+   "sp": 1
+  },
+  "B-17.01": {
+   "start": 5.733333333333334,
+   "finish": 6.000000000000001,
+   "critical": false,
+   "owner": "Member 1",
+   "sp": 2
+  },
+  "B-17.02": {
+   "start": 4.666666666666667,
+   "finish": 4.800000000000001,
+   "critical": false,
+   "owner": "Member 4",
+   "sp": 1
+  },
+  "B-17.03": {
+   "start": 6.800000000000002,
+   "finish": 7.200000000000002,
+   "critical": true,
+   "owner": "Member 4",
+   "sp": 3
+  },
+  "B-17.04": {
+   "start": 7.200000000000002,
+   "finish": 7.333333333333336,
+   "critical": true,
+   "owner": "Member 1",
+   "sp": 1
+  },
+  "B-18.01": {
+   "start": 6.000000000000001,
+   "finish": 6.2666666666666675,
+   "critical": false,
+   "owner": "Member 1",
+   "sp": 2
+  },
+  "B-18.02": {
+   "start": 6.2666666666666675,
+   "finish": 6.533333333333334,
+   "critical": false,
+   "owner": "Member 1",
+   "sp": 2
+  },
+  "B-18.03": {
+   "start": 7.333333333333336,
+   "finish": 7.4666666666666694,
+   "critical": true,
+   "owner": "Member 1",
+   "sp": 1
+  }
+ },
+ "links": [
+  {
+   "a": "B-02",
+   "b": "B-03",
+   "p": "B-02.02",
+   "k": "B-03.01",
+   "slack": 0.0,
+   "critical": false,
+   "removable": false
+  },
+  {
+   "a": "B-01",
+   "b": "B-03",
+   "p": "B-01.02",
+   "k": "B-03.03",
+   "slack": 0.40000000000000013,
+   "critical": false,
+   "removable": false
+  },
+  {
+   "a": "B-02",
+   "b": "B-04",
+   "p": "B-02.03",
+   "k": "B-04.04",
+   "slack": 0.3999999999999999,
+   "critical": false,
+   "removable": false
+  },
+  {
+   "a": "B-01",
+   "b": "B-04",
+   "p": "B-01.02",
+   "k": "B-04.02",
+   "slack": 0.0,
+   "critical": false,
+   "removable": false
+  },
+  {
+   "a": "B-03",
+   "b": "B-04",
+   "p": "B-03.04",
+   "k": "B-04.03",
+   "slack": 0.0,
+   "critical": false,
+   "removable": false
+  },
+  {
+   "a": "B-02",
+   "b": "B-05",
+   "p": "B-02.02",
+   "k": "B-05.01",
+   "slack": 0.0,
+   "critical": true,
+   "removable": false
+  },
+  {
+   "a": "B-04",
+   "b": "B-05",
+   "p": "B-04.02",
+   "k": "B-05.02",
+   "slack": 0.3999999999999999,
+   "critical": false,
+   "removable": false
+  },
+  {
+   "a": "B-03",
+   "b": "B-05",
+   "p": "B-03.04",
+   "k": "B-05.03",
+   "slack": 0.2666666666666666,
+   "critical": false,
+   "removable": false
+  },
+  {
+   "a": "B-02",
+   "b": "B-06",
+   "p": "B-02.02",
+   "k": "B-06.02",
+   "slack": 0.40000000000000013,
+   "critical": false,
+   "removable": false
+  },
+  {
+   "a": "B-05",
+   "b": "B-06",
+   "p": "B-05.01",
+   "k": "B-06.03",
+   "slack": 0.6666666666666665,
+   "critical": false,
+   "removable": false
+  },
+  {
+   "a": "B-01",
+   "b": "B-06",
+   "p": "B-01.02",
+   "k": "B-06.04",
+   "slack": 1.5999999999999999,
+   "critical": false,
+   "removable": false
+  },
+  {
+   "a": "B-04",
+   "b": "B-06",
+   "p": "B-04.03",
+   "k": "B-06.05",
+   "slack": 0.6666666666666665,
+   "critical": false,
+   "removable": false
+  },
+  {
+   "a": "B-05",
+   "b": "B-07",
+   "p": "B-05.03",
+   "k": "B-07.04",
+   "slack": 0.7999999999999998,
+   "critical": false,
+   "removable": false
+  },
+  {
+   "a": "B-01",
+   "b": "B-07",
+   "p": "B-01.02",
+   "k": "B-07.02",
+   "slack": 1.2,
+   "critical": false,
+   "removable": false
+  },
+  {
+   "a": "B-02",
+   "b": "B-08",
+   "p": "B-02.02",
+   "k": "B-08.02",
+   "slack": 1.4666666666666666,
+   "critical": false,
+   "removable": false
+  },
+  {
+   "a": "B-07",
+   "b": "B-08",
+   "p": "B-07.04",
+   "k": "B-08.03",
+   "slack": 0.0,
+   "critical": true,
+   "removable": false
+  },
+  {
+   "a": "B-03",
+   "b": "B-08",
+   "p": "B-03.04",
+   "k": "B-08.04",
+   "slack": 1.733333333333333,
+   "critical": false,
+   "removable": false
+  },
+  {
+   "a": "B-01",
+   "b": "B-09",
+   "p": "B-01.03",
+   "k": "B-09.01",
+   "slack": 0.0,
+   "critical": false,
+   "removable": false
+  },
+  {
+   "a": "B-03",
+   "b": "B-09",
+   "p": "B-03.05",
+   "k": "B-09.02",
+   "slack": 0.5333333333333332,
+   "critical": false,
+   "removable": false
+  },
+  {
+   "a": "B-04",
+   "b": "B-09",
+   "p": "B-04.04",
+   "k": "B-09.02",
+   "slack": 1.0666666666666664,
+   "critical": false,
+   "removable": false
+  },
+  {
+   "a": "B-05",
+   "b": "B-09",
+   "p": "B-05.04",
+   "k": "B-09.02",
+   "slack": 0.2666666666666666,
+   "critical": false,
+   "removable": false
+  },
+  {
+   "a": "B-06",
+   "b": "B-09",
+   "p": "B-06.06",
+   "k": "B-09.02",
+   "slack": 0.3999999999999999,
+   "critical": false,
+   "removable": false
+  },
+  {
+   "a": "B-07",
+   "b": "B-09",
+   "p": "B-07.05",
+   "k": "B-09.02",
+   "slack": 0.0,
+   "critical": true,
+   "removable": false
+  },
+  {
+   "a": "B-08",
+   "b": "B-09",
+   "p": "B-08.04",
+   "k": "B-09.02",
+   "slack": 0.0,
+   "critical": true,
+   "removable": false
+  },
+  {
+   "a": "B-08",
+   "b": "B-10",
+   "p": "B-08.01",
+   "k": "B-10.01",
+   "slack": 0.0,
+   "critical": false,
+   "removable": false
+  },
+  {
+   "a": "B-09",
+   "b": "B-10",
+   "p": "B-09.04",
+   "k": "B-10.02",
+   "slack": 0.0,
+   "critical": false,
+   "removable": false
+  },
+  {
+   "a": "B-12",
+   "b": "B-10",
+   "p": "B-12.02",
+   "k": "B-10.03",
+   "slack": 0.40000000000000036,
+   "critical": false,
+   "removable": false
+  },
+  {
+   "a": "B-10",
+   "b": "B-11",
+   "p": "B-10.02",
+   "k": "B-11.01",
+   "slack": 0.0,
+   "critical": false,
+   "removable": false
+  },
+  {
+   "a": "B-08",
+   "b": "B-12",
+   "p": "B-08.02",
+   "k": "B-12.01",
+   "slack": 0.0,
+   "critical": false,
+   "removable": false
+  },
+  {
+   "a": "B-09",
+   "b": "B-12",
+   "p": "B-09.04",
+   "k": "B-12.02",
+   "slack": 0.0,
+   "critical": false,
+   "removable": false
+  },
+  {
+   "a": "B-09",
+   "b": "B-13",
+   "p": "B-09.04",
+   "k": "B-13.01",
+   "slack": 0.0,
+   "critical": true,
+   "removable": false
+  },
+  {
+   "a": "B-09",
+   "b": "B-15",
+   "p": "B-09.04",
+   "k": "B-15.01",
+   "slack": 0.2666666666666666,
+   "critical": false,
+   "removable": false
+  },
+  {
+   "a": "B-09",
+   "b": "B-16",
+   "p": "B-09.04",
+   "k": "B-16.01",
+   "slack": 0.5333333333333332,
+   "critical": false,
+   "removable": false
+  },
+  {
+   "a": "B-11",
+   "b": "B-17",
+   "p": "B-11.03",
+   "k": "B-17.03",
+   "slack": 0.13333333333333375,
+   "critical": false,
+   "removable": false
+  },
+  {
+   "a": "B-09",
+   "b": "B-17",
+   "p": "B-09.03",
+   "k": "B-17.02",
+   "slack": 0.0,
+   "critical": false,
+   "removable": false
+  },
+  {
+   "a": "B-12",
+   "b": "B-17",
+   "p": "B-12.02",
+   "k": "B-17.03",
+   "slack": 1.7333333333333343,
+   "critical": false,
+   "removable": false
+  },
+  {
+   "a": "B-13",
+   "b": "B-17",
+   "p": "B-13.03",
+   "k": "B-17.03",
+   "slack": 1.333333333333334,
+   "critical": false,
+   "removable": true
+  },
+  {
+   "a": "B-15",
+   "b": "B-17",
+   "p": "B-15.03",
+   "k": "B-17.03",
+   "slack": 1.0666666666666673,
+   "critical": false,
+   "removable": true
+  },
+  {
+   "a": "B-16",
+   "b": "B-17",
+   "p": "B-16.03",
+   "k": "B-17.03",
+   "slack": 0.0,
+   "critical": true,
+   "removable": true
+  },
+  {
+   "a": "B-10",
+   "b": "B-18",
+   "p": "B-10.03",
+   "k": "B-18.01",
+   "slack": 0.2666666666666666,
+   "critical": false,
+   "removable": false
+  },
+  {
+   "a": "B-17",
+   "b": "B-18",
+   "p": "B-17.04",
+   "k": "B-18.03",
+   "slack": 0.0,
+   "critical": true,
+   "removable": false
+  }
+ ],
+ "stretch": [
+  "B-14"
+ ],
+ "stretch_name": {
+  "B-14": "Deadline reminders"
+ },
+ "break_even": {
+  "mvp": 2.085937499998181,
+  "final": 2.173828124998181,
+  "final_must": 2.232421874998181
+ },
+ "import_wp": {
+  "id": "B-06",
+  "sp": 16,
+  "n": 6
+ },
+ "validation": [
+  [
+   "Every predecessor is an existing child task",
+   "PASS",
+   "0 unknown"
+  ],
+  [
+   "Every task starts after all its predecessors finish",
+   "PASS",
+   "0 violations"
+  ],
+  [
+   "One task at a time per member (no over-allocation)",
+   "PASS",
+   "0 overlaps"
+  ],
+  [
+   "No member above 100% in any week",
+   "PASS",
+   "peak 15.0 h of 15"
+  ],
+  [
+   "Highest member average utilisation \u2264 85%",
+   "PASS",
+   "68%"
+  ],
+  [
+   "MVP released by end of W5",
+   "PASS",
+   "week 4.8"
+  ],
+  [
+   "MVP buffer \u2265 0.5 week",
+   "WARNING",
+   "0.2 wk - thin: MVP holds up to 2.09 h/SP (CP-B, fallback DEC-22)"
+  ],
+  [
+   "Final delivery by end of W8",
+   "PASS",
+   "week 7.47"
+  ],
+  [
+   "Project buffer \u2265 0.5 week",
+   "PASS",
+   "0.53 wk"
+  ],
+  [
+   "Milestones on track",
+   "PASS",
+   "all on track"
+  ],
+  [
+   "Every Must/Should requirement has an acceptance test",
+   "PASS",
+   "all covered"
+  ],
+  [
+   "Every test refers to an existing requirement",
+   "PASS",
+   "ok"
+  ],
+  [
+   "Every in-scope requirement has a work package",
+   "PASS",
+   "all covered"
+  ],
+  [
+   "Every PRD \u00a78 MVP item maps to an FRD MVP requirement",
+   "PASS",
+   "8 items"
+  ],
+  [
+   "Every KPI has a measurement route or is marked Future",
+   "PASS",
+   "7 KPIs"
+  ],
+  [
+   "No TBD owners",
+   "PASS",
+   "0 TBD"
+  ],
+  [
+   "MVP gate tests = tests of MVP requirements (+ privacy NFR-04)",
+   "PASS",
+   "18 tests (AT-01-AT-18)"
+  ],
+  [
+   "Descoping Should features never delays the final delivery",
+   "PASS",
+   "Must-only final week 7.2 \u2264 committed 7.47"
+  ],
+  [
+   "Stretch package (reminders, B-14) - information",
+   "INFO",
+   "with B-14 the final is week 8 (buffer 0 wk) - decide at CP-E (DEC-18)"
+  ],
+  [
+   "03_Backlog SP = sum of 03_Backlog_Detailed SP",
+   "PASS",
+   "157 SP (both generated from the same data)"
+  ]
+ ]
+}

@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "courses": [
+    {
+      "externalId": "c1",
+      "name": "",
+      "sections": [ { "externalId": "s1", "name": "Week 1" } ],
+      "assignments": [
+        { "externalId": "a1", "title": "No such section", "section": "s9" },
+        { "externalId": "a1", "title": "Duplicate id", "deadline": "2027-02-30" },
+        { "externalId": "a3", "deadline": "tomorrow" }
+      ]
+    }
+  ]
+}
