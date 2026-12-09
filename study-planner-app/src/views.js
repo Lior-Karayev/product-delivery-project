@@ -528,10 +528,11 @@ ${summary ? html`<div class="card success" role="status" data-testid="import-sum
   <details class="paste-json" data-paste${preview ? "" : raw(" open")}>
     <summary>Paste the JSON instead</summary>
     <div class="field"><label for="import_json">File content</label>
-      <p class="hint" id="import_hint">Paste the content of the exported file. <a href="/import/sample.json" download>Download a sample file</a>.</p>
+      <p class="hint" id="import_hint">Paste the content of the exported file.</p>
       <textarea id="import_json" name="json" rows="10" spellcheck="false" aria-describedby="import_hint">${source}</textarea></div>
     <button type="submit" class="button">Preview import</button>
   </details>
+  <p class="hint sample-link">No export yet? <a href="/import/sample.json" download>Download a sample file</a>.</p>
 </form>
 ${preview ? previewDialog({ preview, source, csrf }) : ""}
 </div>`;
