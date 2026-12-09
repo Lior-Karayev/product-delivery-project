@@ -1,6 +1,6 @@
 # Documentation Audit & Reconciliation — Study Planner (Lesson 5)
 
-**Version:** 2 (reconciliation) · **Date:** 2026-12-03 · **Planning baseline:** v3 · **Product baseline:** `KPIS & PRD.docx` (PRD v1.0, unchanged)
+**Version:** 2 (reconciliation) · **Date:** 2026-12-03 · **Planning baseline:** v3 · **Product baseline:** `KPIS & PRD.docx` (PRD v1.1: simulated-auth correction, see §7)
 **Previous audit:** [`_previous_audit_v1/DOCUMENTATION_AUDIT.md`](_previous_audit_v1/DOCUMENTATION_AUDIT.md) (findings D-01–D-32) and [`_previous_audit_v1/PROJECT_QUESTIONS.md`](_previous_audit_v1/PROJECT_QUESTIONS.md) (Q-01–Q-29, superseded)
 **Open product questions:** [`MVP_QUESTIONS.md`](MVP_QUESTIONS.md) (8 questions, Hebrew)
 
@@ -46,7 +46,7 @@ All numbers below are planning estimates, not measured results.
 
 | File | What it is | Produced by |
 |---|---|---|
-| `KPIS & PRD.docx` | PRD v1.0: product goals, KPI-01–07, FR-01–07, NFRs, MVP scope. **Primary baseline**, not edited | external (team) |
+| `KPIS & PRD.docx` | PRD v1.1: product goals, KPI-01–07, FR-01–07, NFRs, MVP scope. **Primary baseline**. v1.1 amends only FR-01 and the §8 auth items (§7) | external (team); v1.1 amendment by python-docx |
 | `01_FRD.xlsx` | FRD (22 FRs with PRD parent, MoSCoW, release, KPIs), NFR, KPIs, PRD MVP scope map | `_planning_generation/build_planning.py` |
 | `02_Acceptance_Matrix.xlsx` | AT-01–AT-25 with gate (MVP / Final / Should / Pilot) | same |
 | `03_Backlog_Detailed.xlsx` | 67 child tasks (discipline, DoD, SP, owner, predecessors, tests) + work-package sheet with SUMIF formulas | same |
@@ -58,7 +58,7 @@ All numbers below are planning estimates, not measured results.
 | `study-planner-lesson-5.pptx` / `.pdf` | 5-slide, 6-minute deck; numbers read from `planning_summary.json` | `_presentation_generation/build_deck.js` |
 | `Study_Planner_Presentation_Script.md`, `…_Plan.md` | Script (speaker notes source) and plan | by hand |
 | `Presenter_1_HE` … `Presenter_4_HE` (`.md` + `.pdf`) | Hebrew presenter guides | `_presentation_generation/make_presenter_guides.py` |
-| `MVP_QUESTIONS.md` | 8 open MVP product decisions with defaults (Hebrew) | by hand |
+| `MVP_QUESTIONS.md` | 8 MVP product decisions, now **decided** (PM: option A; Q3 replaced by simulated auth) | by hand |
 | `DOCUMENTATION_AUDIT.md` | This file | by hand |
 
 Rebuild everything with `bash _presentation_generation/build_all.sh`. It runs the planning generator first, and every later step reads `_planning_generation/planning_summary.json`.
@@ -72,6 +72,7 @@ Rebuild everything with `bash _presentation_generation/build_all.sh`. It runs th
 | `_previous_presentation_10min/` | 12-slide, 10-minute deck |
 | `_previous_presentation_6min_v2/` | 6-minute deck, script, plan and guides on baseline v2, with their generator scripts |
 | `_previous_audit_v1/` | First audit (D-01–D-32) and the 29-question questionnaire (marked superseded) |
+| `_previous_prd_v1.0/` | PRD v1.0 before the simulated-auth amendment |
 
 ---
 
@@ -158,7 +159,7 @@ The MVP warning is real and is kept visible, not hidden. A 0.2-week buffer is th
 
 ---
 
-## 5. Remaining MVP-dependent items
+## 5. MVP-dependent items (decided — see §7)
 
 Each item below is planned on the recommended default. A different answer changes only the listed files and the affected tests.
 
@@ -215,3 +216,32 @@ Other open points, none of which block the plan:
 | Q-27 | Completed vs submitted | FR-03.3 / FR-03.4, **MVP Q4** |
 | Q-28 | FRD items without PRD source; "progress" | DEC-07; FR-04.4 renamed |
 | Q-29 | NFRs | DEC-04, AT-18, AT-24, AT-25 |
+
+---
+
+## 7. PM decisions and scope correction (issue #3, 2026-12-03)
+
+**Decisions:**
+
+- **DEC-22:** the PM approved option A for all eight questions in `MVP_QUESTIONS.md`. The defaults in §5 are now decisions, not assumptions: A-06–A-09, A-12 and the Q8 fallback.
+- **Q8 rule:** sections are the first deferral candidate if the MVP is at risk. They are never cut silently: the reason is documented and the plan updated.
+- **DEC-23, simulated authentication (overrides Q3):**
+  - No real registration, credentials, e-mail delivery, auth provider, public sign-up or real account provisioning.
+  - The MVP uses demo accounts with synthetic names.
+  - Recovery is a one-time link shown in an on-screen simulated outbox.
+  - Separation of each demo user's data is still enforced and tested.
+  - This is **not production security**.
+
+**What changed:**
+
+| Artifact | Change |
+|---|---|
+| `KPIS & PRD.docx` | v1.1: revision note, FR-01 text and two §8 items (v1.0 archived in `_previous_prd_v1.0/`); DEC-17 updated |
+| FRD | FR-01.1 *Simulated registration*, FR-01.2 *Simulated sign-in and sign-out*, FR-01.3 *Simulated access recovery*; NFR-03/NFR-04 checks reworded |
+| Acceptance Matrix | AT-01–AT-05 rewritten for simulated auth (same IDs, same MVP gate AT-01–AT-18); AT-18 wording |
+| Backlog | B-03.01–B-03.05 renamed with new DoD. **Estimates unchanged**: the freed effort is held as MVP contingency (DEC-23) |
+| Constraints & Resources | A-04, A-11, C-08 and R-06 (no auth provider or e-mail service), A-06–A-12 sources marked PM-approved, DEC-22–DEC-24 added |
+| Gantt, Dependency Map, Roadmap, deck | Regenerated. The schedule, counts and validation are unchanged (MVP week 4.8, final week 7.47) |
+| Implementation | `study-planner-app/`: the MVP itself, with its README, architecture (DEC-24) and acceptance results |
+
+**Follow-up for the final release.** FR-03.5 (reminders, Should/stretch) is written as *e-mail* reminders. That needs a real e-mail address, which conflicts with DEC-23. If reminders are ever built in this project, they should be in-app only. This does not affect the MVP.

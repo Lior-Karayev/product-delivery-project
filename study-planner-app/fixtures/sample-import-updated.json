@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "source": "study-planner-browser-extension",
+  "exportedAt": "2027-03-05T08:00:00+02:00",
+  "courses": [
+    {
+      "externalId": "kin-pdm-301",
+      "name": "Product Delivery and Management",
+      "code": "PDM-301",
+      "sections": [
+        { "externalId": "pdm-w1", "name": "Week 1" },
+        { "externalId": "pdm-hw", "name": "Homework" },
+        { "externalId": "pdm-w2", "name": "Week 2" }
+      ],
+      "assignments": [
+        { "externalId": "pdm-a1", "title": "Read chapter 2: product discovery", "deadline": "2027-03-08", "section": "pdm-w1" },
+        { "externalId": "pdm-a2", "title": "Homework 1: write a PRD outline", "deadline": "2027-03-15T23:59:00+02:00", "section": "pdm-hw",
+          "notes": "Use the course template." },
+        { "externalId": "pdm-a3", "title": "Prepare questions for the guest lecture", "deadline": null },
+        { "externalId": "pdm-a4", "title": "Read chapter 3: roadmaps", "deadline": "2027-03-15", "section": "pdm-w2" }
+      ]
+    },
+    {
+      "externalId": "kin-ds-210",
+      "name": "Data Structures",
+      "code": "DS-210",
+      "sections": [ { "externalId": "ds-labs", "name": "Labs" } ],
+      "assignments": [
+        { "externalId": "ds-l1", "title": "Lab 1: linked lists", "deadline": "2027-03-10T12:00", "section": "ds-labs" },
+        { "externalId": "ds-q1", "title": "Quiz 1 preparation", "deadline": "2027-03-12" }
+      ]
+    }
+  ]
+}

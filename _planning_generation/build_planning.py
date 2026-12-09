@@ -405,7 +405,7 @@ def build_constraints():
           [list(c) for c in B.CONSTRAINTS] + [list(r) for r in B.RESOURCES], [7, 18, 60, 70])
     page(ws)
     ws2 = wb.create_sheet("Assumptions")
-    title(ws2, "Study Planner | Planning assumptions", "Each assumption needs confirmation; the ones linked to MVP_QUESTIONS.md are product decisions.", 3)
+    title(ws2, "Study Planner | Planning assumptions", "Assumptions linked to MVP_QUESTIONS.md were approved by the PM (issue #3, DEC-22); A-11 follows the simulated-auth correction (DEC-23).", 3)
     table(ws2, 4, ["ID", "Assumption", "Rationale / source"], [list(a) for a in B.ASSUMPTIONS], [7, 80, 70])
     page(ws2)
     ws3 = wb.create_sheet("Decisions")
@@ -616,7 +616,7 @@ def build_gantt():
           rows, [3, 5, 28, 11, 11, 11, 70, 20, 10],
           lambda i, j, v: (OK_F if v == "On track" else FAIL_F) if j == 8 else None)
     cps = [("CP-A", "End W1", "Wireframes (B-01.02) and JSON schema v1 (B-06.01) done - unblocks front-end and import work"),
-           ("CP-B", "End W2", f"Velocity check: compare actual hours per SP with A-02 ({B.HOURS_PER_SP}). Above {BE_MVP:.2f} h/SP the MVP misses W5: apply the MVP fallback (MVP_QUESTIONS Q8)"),
+           ("CP-B", "End W2", f"Velocity check: compare actual hours per SP with A-02 ({B.HOURS_PER_SP}). Above {BE_MVP:.2f} h/SP the MVP misses W5: apply the MVP fallback (DEC-22: sections first, documented, never silently)"),
            ("CP-C", "M3", "All MVP feature QA done; MVP integration (B-09.02) starts"),
            ("CP-D", "M4", "MVP gate (DEC-05); pilot starts on the released MVP"),
            ("CP-E", "End W6", "Decide Should scope: reminders (stretch) only if the project buffer is ≥ 1 week; otherwise descoping order DEC-06"),
@@ -705,7 +705,7 @@ def build_gantt():
     title(ws, "Study Planner | Change log v2 → v3", f"Baseline v3 of {B.BASELINE_DATE}. v2 files are in _previous_baseline_v2/.", 3)
     summary = [
         ("Product baseline", "FRD v2 (12 FRs) defined scope", f"PRD v1.0 is primary; FRD = {COUNTS['fr_total']} child requirements under PRD FR-01-FR-07 + {COUNTS['nfr']} NFRs (DEC-01)"),
-        ("MVP scope", "FR-01-FR-08", f"PRD §8: {COUNTS['fr_must_mvp']} Must/MVP requirements incl. password reset, sections, JSON import, analytics (DEC-02)"),
+        ("MVP scope", "FR-01-FR-08", f"PRD §8: {COUNTS['fr_must_mvp']} Must/MVP requirements incl. simulated access recovery, sections, JSON import, analytics (DEC-02)"),
         ("Acceptance", "15 tests, 11 mandatory", f"{COUNTS['at_total']} tests; {COUNTS['at_mvp']} mandatory for the MVP; gate terms defined (DEC-05)"),
         ("Backlog", "18 WP / 66 tasks / 158 SP", f"{COUNTS['wp_total']} WP / {COUNTS['tasks_total']} tasks / {COUNTS['sp_total']} SP ({COUNTS['sp_committed']} committed; B-14 stretch)"),
         ("Effort", "1.5 h/SP (break-even), 219 h", f"{B.HOURS_PER_SP} h/SP (A-02), {COUNTS['hours_committed']:.0f} h committed"),
@@ -756,7 +756,7 @@ def validation_rows():
     add(f"Highest member average utilisation ≤ {B.TARGET_UTILISATION:.0%}", avg <= B.TARGET_UTILISATION, f"{avg:.0%}")
     add(f"MVP released by end of W{B.MVP_WEEK}", KD["M4"] <= B.MVP_WEEK, f"week {wk(KD['M4'])}")
     add("MVP buffer ≥ 0.5 week", KD["mvp_buffer"] >= 0.5,
-        f"{wk(KD['mvp_buffer'])} wk - thin: MVP holds up to {BE_MVP:.2f} h/SP (CP-B, MVP_QUESTIONS Q8)", warn=True)
+        f"{wk(KD['mvp_buffer'])} wk - thin: MVP holds up to {BE_MVP:.2f} h/SP (CP-B, fallback DEC-22)", warn=True)
     add(f"Final delivery by end of W{B.FINAL_WEEK}", KD["M7"] <= B.FINAL_WEEK, f"week {wk(KD['M7'])}")
     add("Project buffer ≥ 0.5 week", KD["final_buffer"] >= 0.5 - 1e-9, f"{wk(KD['final_buffer'])} wk", warn=True)
     late = [m[0] for m in MILESTONES if KD[m[3]] > m[2] + 1e-9]
