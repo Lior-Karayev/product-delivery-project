@@ -67,7 +67,6 @@ export function layout({ title, user, csrf, body, msg, path = "", assetVersion =
     <div class="account">
       <span class="avatar" aria-hidden="true">${initials(user.display_name)}</span>
       <span class="account-name">${user.display_name}</span>
-      <span class="badge">simulated</span>
       <form method="post" action="/signout" class="inline">${csrfField(csrf)}<button type="submit" class="link-button">Sign out</button></form>
     </div>` : ""}
   </div>
