@@ -30,7 +30,7 @@ export function createApp(options = {}) {
   app.set("trust proxy", false);
 
   const page = (req, res, title, body, status = 200) =>
-    res.status(status).type("html").send(String(V.layout({ title, user: req.user, csrf: req.csrfToken, body, msg: req.query.msg })));
+    res.status(status).type("html").send(String(V.layout({ title, user: req.user, csrf: req.csrfToken, body, msg: req.query.msg, path: req.path })));
   const fail = (req, res, status, message) => page(req, res, "Error", V.errorPage(status, message), status);
   const notFound = (req, res) => fail(req, res, 404, "This page does not exist, or it belongs to another account.");
 
@@ -187,18 +187,18 @@ export function createApp(options = {}) {
   // ------------------------------------------------------------------ everything below needs a session
   app.use(requireUser);
 
-  app.get("/dashboard", (req, res) => {
-    const uid = req.user.id;
-    const n = now();
-    const courseCount = db.prepare("SELECT COUNT(*) AS n FROM courses WHERE user_id = ?").get(uid).n;
-    page(req, res, "Dashboard", V.dashboardPage({ prioritized: prioritize(assignmentRows(uid), n), now: n, courseCount, csrf: req.csrfToken }));
-  });
-
-  // courses
   const courseList = (uid) => db.prepare(`
       SELECT c.*, COUNT(a.id) AS total_count, COALESCE(SUM(a.status = 'open'), 0) AS open_count
       FROM courses c LEFT JOIN assignments a ON a.course_id = c.id
       WHERE c.user_id = ? GROUP BY c.id ORDER BY c.name COLLATE NOCASE, c.id`).all(uid);
+
+  app.get("/dashboard", (req, res) => {
+    const uid = req.user.id;
+    const n = now();
+    // PRD FR-04: the dashboard shows the user's courses next to the prioritized assignments.
+    const courses = courseList(uid);
+    page(req, res, "Dashboard", V.dashboardPage({ prioritized: prioritize(assignmentRows(uid), n), now: n, courses, csrf: req.csrfToken }));
+  });
 
   app.get("/courses", (req, res) => page(req, res, "Courses", V.coursesPage({ courses: courseList(req.user.id), csrf: req.csrfToken })));
 

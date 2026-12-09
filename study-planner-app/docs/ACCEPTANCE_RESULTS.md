@@ -1,6 +1,7 @@
 # MVP acceptance results
 
 **Run:** 2026-12-03 · Node.js v24.16.0 · Linux · Google Chrome (Playwright `channel: chrome`)
+**Re-run:** 2026-12-09 after the UI design polish: same results (44 + 10 passed, axe clean). The browser suite was run on port 3177 because another local app was using 3100.
 **Baseline:** v3 (`../02_Acceptance_Matrix.xlsx`). AT-01–AT-05 were reworded for simulated authentication (DEC-23); the IDs are unchanged.
 
 | Suite | Command | Result |

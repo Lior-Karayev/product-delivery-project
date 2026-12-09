@@ -71,6 +71,11 @@ function dayNumber(local) {
   return Date.UTC(+local.slice(0, 4), +local.slice(5, 7) - 1, +local.slice(8, 10)) / 86400000;
 }
 
+/** Whole calendar days from `now` to `deadline` (negative when the day has passed). */
+export function daysUntil(deadline, now) {
+  return dayNumber(deadline) - dayNumber(now);
+}
+
 /** Short relative label for an open deadline, e.g. 'Overdue by 2 days', 'Due today', 'Due in 3 days'. */
 export function relativeLabel(deadline, now) {
   if (!deadline) return "No deadline";
