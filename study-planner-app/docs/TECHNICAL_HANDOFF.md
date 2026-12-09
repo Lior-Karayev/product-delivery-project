@@ -85,7 +85,7 @@ request
 | `GET /assignments/:id/edit`, `POST /assignments/:id` | Edit assignment | Sets `user_edited = 1` |
 | `POST /assignments/:id/delete` | Delete assignment | |
 | `POST /assignments/:id/complete` and `/reopen` | Change status | `return_to` must be on an allow-list |
-| `GET/POST /import`, `GET /import/sample.json` | JSON import | Request body in the `json` field (the textarea) |
+| `GET/POST /import`, `POST /import/preview`, `GET /import/sample.json` | JSON import | Request body in the `json` field. The preview is a dry run (`applyImport(..., { dryRun: true })`, rolled back) that renders the review pop-up; its **Import** button posts the same JSON to `/import`, plus one `exclude` field per item the user excluded (`c:<course>`, `s:<course>:<section>`, `a:<course>:<assignment>`, positions in the file), which `excludeItems()` removes before `applyImport()` |
 
 ---
 
@@ -98,7 +98,7 @@ request
 | `src/app.js` | Routes, validation, ownership checks, event calls | You add a feature or page |
 | `src/auth.js` | Sessions, CSRF, `requireUser`, security headers | You replace simulated auth (§7) |
 | `src/db.js`, `src/schema.sql` | Opens SQLite, applies the schema, seeds demo accounts, `transaction()` | You change the data model (§5) |
-| `src/importer.js` | `validateImport()` (pure), `applyImport()` (one transaction) | The import format or merge rules change |
+| `src/importer.js` | `validateImport()` (pure), `applyImport()` (one transaction; returns counts and per-item statuses; `dryRun` rolls back) | The import format or merge rules change |
 | `src/priority.js` | `classify()`, `prioritize()` | The dashboard order changes |
 | `src/analytics.js` | Event catalogue, `track()`, pseudonymous `actorId()` | You add an event or a KPI |
 | `src/time.js` | Deadline parsing, formatting, `localNow()` | Time-zone or deadline rules change |
@@ -246,6 +246,7 @@ To make authentication real later (this needs a new PM decision that reverses DE
 ## 10. Operations notes
 
 - **Backup:** copy `data/study-planner.db` while the app is stopped, or use `sqlite3 .backup` (the database runs in WAL mode, which also writes `-wal` and `-shm` files).
+- **Browser caching:** static files are cached for 1 hour, so their URLs carry a content hash (`?v=…`, computed at start-up in `app.js`). Restart the server after changing `public/` and browsers load the new files at once.
 - **Logs:** set `LOG_REQUESTS=true` for one line per request. Unexpected errors are written to stderr; users see a generic 500 page.
 - **Time zone:** `APP_TIMEZONE` changes how deadlines are shown and how they are compared with "now". Existing stored deadlines are not converted. Set it once, before real data exists.
 - **Limits:** import 1 MB; 200 courses / 2,000 assignments per file. The dashboard renders 200 assignments in about 6 ms locally. No pagination yet; add it if a user has more than about 1,000 assignments.

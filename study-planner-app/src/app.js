@@ -10,7 +10,7 @@ import {
   startSession, endSession, endAllSessions, randomToken, sha256,
 } from "./auth.js";
 import { track, trackActivationIfFirst } from "./analytics.js";
-import { validateImport, applyImport } from "./importer.js";
+import { validateImport, applyImport, excludeItems, parseExcludes } from "./importer.js";
 import { prioritize } from "./priority.js";
 import { localNow, deadlineFromForm } from "./time.js";
 import * as V from "./views.js";
@@ -29,15 +29,17 @@ export function createApp(options = {}) {
   app.disable("x-powered-by");
   app.set("trust proxy", false);
 
+  // Static files are cached by browsers; a content hash in their URLs makes every change load at once.
+  const assetVersion = sha256(["app.js", "styles.css"].map((f) => fs.readFileSync(path.join(cfg.root, "public", f))).join("")).slice(0, 10);
   const page = (req, res, title, body, status = 200) =>
-    res.status(status).type("html").send(String(V.layout({ title, user: req.user, csrf: req.csrfToken, body, msg: req.query.msg, path: req.path })));
+    res.status(status).type("html").send(String(V.layout({ title, user: req.user, csrf: req.csrfToken, body, msg: req.query.msg, path: req.path, assetVersion })));
   const fail = (req, res, status, message) => page(req, res, "Error", V.errorPage(status, message), status);
   const notFound = (req, res) => fail(req, res, 404, "This page does not exist, or it belongs to another account.");
 
   if (cfg.logRequests) app.use((req, res, next) => { console.log(req.method, req.path); next(); });
   app.use(securityHeaders);
   app.use("/static", express.static(path.join(cfg.root, "public"), { maxAge: "1h", index: false }));
-  app.use(express.urlencoded({ extended: false, limit: "1100kb", parameterLimit: 50 }));
+  app.use(express.urlencoded({ extended: false, limit: "1100kb", parameterLimit: 5000 }));
   app.use(sessionMiddleware(db, cfg));
   app.use(csrfProtection(fail));
 
@@ -102,7 +104,7 @@ export function createApp(options = {}) {
 
   // ------------------------------------------------------------------ public pages
   app.get("/", (req, res) => res.redirect(303, req.user ? "/dashboard" : "/signin"));
-  app.get("/privacy", (req, res) => page(req, res, "Privacy notice", V.privacyPage()));
+  app.get("/privacy", (req, res) => page(req, res, "Privacy Policy", V.privacyPage()));
   app.get("/healthz", (req, res) => res.type("text").send("ok"));
 
   // ------------------------------------------------------------------ simulated authentication (DEC-23)
@@ -137,7 +139,7 @@ export function createApp(options = {}) {
     else if (n.includes("@")) errors.push("Use a made-up display name, not an e-mail address.");
     else if (n.length < 2 || n.length > 40) errors.push("The display name must be 2–40 characters.");
     else if (!NAME_RE.test(n)) errors.push("Use letters, digits, spaces and . ' - only.");
-    if (!values.accept_privacy) errors.push("Confirm that you have read the privacy notice.");
+    if (!values.accept_privacy) errors.push("Accept the Privacy Policy to create an account.");
     if (errors.length) return page(req, res, "Create a simulated account", V.registerPage({ csrf: req.csrfToken, values, errors }), 422);
     const t = iso();
     const r = db.prepare("INSERT INTO users (display_name, kind, privacy_accepted_at, created_at) VALUES (?, 'simulated', ?, ?)").run(n, t, t);
@@ -380,12 +382,26 @@ export function createApp(options = {}) {
   app.get("/import/sample.json", (req, res) => {
     res.type("application/json").set("Content-Disposition", 'attachment; filename="study-planner-sample.json"').send(fs.readFileSync(SAMPLE));
   });
+  // Preview (dry run): validates the file and shows what an import would do, without writing anything.
+  app.post("/import/preview", (req, res) => {
+    const uid = req.user.id;
+    const source = str(req.body.json);
+    const result = validateImport(source, { timeZone: cfg.timeZone });
+    if (!result.ok) return page(req, res, "Import", V.importPage({ csrf: req.csrfToken, errors: result.errors, source }), 422);
+    const preview = applyImport(db, uid, result.data, { dryRun: true });
+    page(req, res, "Import", V.importPage({ csrf: req.csrfToken, preview, source }));
+  });
   app.post("/import", (req, res) => {
     const uid = req.user.id;
     const source = str(req.body.json);
     const result = validateImport(source, { timeZone: cfg.timeZone });
     if (!result.ok) return page(req, res, "Import", V.importPage({ csrf: req.csrfToken, errors: result.errors, source }), 422);
-    const summary = applyImport(db, uid, result.data);
+    // Items the user excluded in the preview are left out (they are neither created nor changed).
+    const data = excludeItems(result.data, parseExcludes(req.body.exclude));
+    if (!data.courses.length) {
+      return page(req, res, "Import", V.importPage({ csrf: req.csrfToken, errors: ["You excluded every course, so there was nothing to import."], source }), 422);
+    }
+    const summary = applyImport(db, uid, data);
     track(db, uid, "course_imported", { source: "json", courses: summary.courses.created, sections: summary.sections.created, assignments: summary.assignments.created });
     if (db.prepare("SELECT 1 FROM courses WHERE user_id = ? LIMIT 1").get(uid)) trackActivationIfFirst(db, uid);
     page(req, res, "Import", V.importPage({ csrf: req.csrfToken, summary }));

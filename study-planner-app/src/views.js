@@ -42,7 +42,7 @@ const initials = (name) => String(name).trim().split(/\s+/).slice(0, 2).map((w) 
 const NAV = [["/dashboard", "Dashboard"], ["/courses", "Courses"], ["/import", "Import"]];
 const navCurrent = (path, href) => path === href || (href === "/courses" && /^\/(courses|assignments)\//.test(path || ""));
 
-export function layout({ title, user, csrf, body, msg, path = "" }) {
+export function layout({ title, user, csrf, body, msg, path = "", assetVersion = "" }) {
   const flash = msg && FLASH[msg];
   return html`<!doctype html>
 <html lang="en">
@@ -50,12 +50,11 @@ export function layout({ title, user, csrf, body, msg, path = "" }) {
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${title} · Study Planner</title>
-<link rel="stylesheet" href="/static/styles.css">
-<script src="/static/app.js" defer></script>
+<link rel="stylesheet" href="/static/styles.css?v=${assetVersion}">
+<script src="/static/app.js?v=${assetVersion}" defer></script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
-<div class="demo-banner" role="note"><strong>Demo app.</strong> Sign-in is simulated and uses synthetic accounts only: do not enter real names, e-mail addresses or passwords. This is not production security.</div>
 <header class="site-header">
   <div class="wrap header-row">
     <a class="brand" href="${user ? "/dashboard" : "/signin"}">${ICON.logo}<span>Study Planner</span></a>
@@ -76,7 +75,7 @@ export function layout({ title, user, csrf, body, msg, path = "" }) {
 ${flash ? html`<p class="flash" role="status">${flash}</p>` : ""}
 ${body}
 </main>
-<footer class="site-footer"><div class="wrap"><a href="/privacy">Privacy notice</a> · Academic MVP for the Product Delivery and Management course · Synthetic data only</div></footer>
+<footer class="site-footer"><div class="wrap"><a href="/privacy">Privacy Policy</a> · Academic MVP for the Product Delivery and Management course · Synthetic data only</div></footer>
 </body>
 </html>`;
 }
@@ -95,7 +94,7 @@ export const PRIVACY_TEXT = html`
 <p>Use synthetic data only. Do not enter real names, e-mail addresses, passwords or other personal information.</p>`;
 
 export function privacyPage() {
-  return html`<div class="narrow card prose"><h1>Privacy notice</h1>${PRIVACY_TEXT}<p><a href="/signin">Back to sign-in</a></p></div>`;
+  return html`<div class="narrow card prose"><h1>Privacy Policy</h1>${PRIVACY_TEXT}<p><a href="/signin">Back to sign-in</a></p></div>`;
 }
 
 // ---------------------------------------------------------------- simulated authentication
@@ -132,24 +131,31 @@ export function registerPage({ csrf, values = {}, errors = [] }) {
   return html`<div class="narrow"><h1>Create a simulated account</h1>
 <p class="lead">No e-mail address or password is needed. Choose a made-up display name.</p>
 ${errorSummary(errors)}
-<form method="post" action="/register" class="stack card" novalidate>
+<form method="post" action="/register" class="stack card" id="register-form" novalidate>
   ${csrfField(csrf)}
   <div class="field">
     <label for="display_name">Display name</label>
     <p class="hint" id="display_name_hint">2–40 characters, for example "Demo Student 7". Not an e-mail address.</p>
     <input id="display_name" name="display_name" maxlength="40" autocomplete="off" required aria-describedby="display_name_hint" value="${values.display_name ?? ""}">
   </div>
-  <section class="notice" aria-labelledby="privacy-h">
-    <h2 id="privacy-h">Privacy notice</h2>
-    ${PRIVACY_TEXT}
-  </section>
   <div class="field checkbox">
     <input type="checkbox" id="accept_privacy" name="accept_privacy" value="yes" ${values.accept_privacy ? "checked" : ""}>
-    <label for="accept_privacy">I have read the privacy notice</label>
+    <label for="accept_privacy">I accept the <a href="/privacy" class="policy-link" target="_blank" rel="noopener" data-dialog="privacy-dialog">Privacy Policy</a></label>
   </div>
-  <button type="submit" class="button">Create simulated account</button>
+  <div class="submit-row">
+    <button type="submit" class="button" aria-describedby="register_ready_hint">Create simulated account</button>
+    <p class="hint" id="register_ready_hint" hidden>To continue, enter a display name (2–40 characters, not an e-mail address) and accept the Privacy Policy.</p>
+  </div>
 </form>
-<p><a href="/signin">Back to sign-in</a></p></div>`;
+<p><a href="/signin">Back to sign-in</a></p></div>
+<dialog id="privacy-dialog" class="policy-dialog" aria-labelledby="privacy-dialog-h">
+  <h2 id="privacy-dialog-h">Privacy Policy</h2>
+  <div class="prose">${PRIVACY_TEXT}</div>
+  <form method="dialog" class="actions">
+    <button type="submit" value="accept" class="button">Accept and close</button>
+    <button type="submit" value="close" class="button secondary">Close</button>
+  </form>
+</dialog>`;
 }
 
 export function recoverPage({ accounts, csrf, error }) {
@@ -404,29 +410,111 @@ export function assignmentFormValues(a) {
 // ---------------------------------------------------------------- import
 const LABELS = { created: "added", updated: "updated from the file", unchanged: "already up to date", kept: "kept with your edits", notRestored: "not restored (you deleted them)" };
 
-export function importPage({ csrf, errors = [], summary = null, source = "" }) {
-  return html`<div class="narrow wide"><h1>Import courses (JSON)</h1>
-<p class="lead">Import the JSON file exported by the Study Planner browser extension (schema version 1). Importing the same file again does not create duplicates and keeps your edits.</p>
+const PREVIEW_STATUS = {
+  created: "New", updated: "Will be updated", unchanged: "Up to date",
+  kept: "Keeps your edits", notRestored: "Skipped: you deleted it",
+};
+const statusBadge = (status) => html`<span class="st st-${status}">${PREVIEW_STATUS[status]}</span>`;
+const plural = (n, word) => `${n} ${word}${n === 1 ? "" : "s"}`;
+const CHEVRON = svg(`<path d="m9 6 6 6-6 6"/>`, "icon chev");
+
+// Exclude toggle: a checkbox in the Import form (works without JavaScript); CSS restyles the item when checked.
+const excludeToggle = (key, what) => html`<label class="ex-toggle">
+  <input type="checkbox" name="exclude" value="${key}" class="visually-hidden">
+  <span class="ex-when-in" aria-hidden="true">Exclude</span><span class="ex-when-out" aria-hidden="true">Include</span>
+  <span class="visually-hidden">Exclude ${what}</span></label>`;
+const excludedBadge = html`<span class="st st-excluded">Excluded</span>`;
+
+function previewCourse(c, ci, open) {
+  const groups = [...c.sections.map((s, si) => ({ name: s.name, status: s.status, si, items: [] })), { name: null, items: [] }];
+  c.assignments.forEach((a, ai) => (groups.find((g) => g.name && g.name === a.section) || groups[groups.length - 1]).items.push({ ...a, ai }));
+  const canToggle = (status) => status !== "notRestored";
+  return html`<div class="preview-course pc-${c.status}">
+  <details${open ? raw(" open") : ""}>
+  <summary>
+    ${CHEVRON}<span class="pc-title"><span class="pc-name">${c.name}</span>
+      <span class="pc-sub">${c.code ? html`${c.code} · ` : ""}${plural(c.sections.length, "section")} · ${plural(c.assignments.length, "assignment")}</span></span>
+    ${statusBadge(c.status)}${excludedBadge}
+  </summary>
+  ${c.status === "notRestored" ? html`<p class="pc-note">You deleted this course after an earlier import, so it is not imported again.</p>` : html`
+  <div class="pc-body">${groups.filter((g) => g.name || g.items.length).map((g) => html`
+    <section class="pc-section${g.status ? html` ps-${g.status}` : ""}" aria-label="${g.name ?? "Not in a section"}">
+      <h4><span class="ps-name">${g.name ?? (c.sections.length ? "Not in a section" : "Assignments")}</span>
+        ${g.status ? html`<span class="ps-tools">${statusBadge(g.status)}${excludedBadge}${canToggle(g.status) ? excludeToggle(`s:${ci}:${g.si}`, `section ${g.name}`) : ""}</span>` : ""}</h4>
+      ${g.items.length ? html`<ul class="pc-items">${g.items.map((a) => html`<li class="pa-${a.status}">
+        <span class="pc-item-title">${a.title}</span>
+        <span class="pc-item-meta"><span class="pc-date">${ICON.calendar}${a.deadline ? html`<time datetime="${a.deadline}">${formatDeadline(a.deadline)}</time>` : "No deadline"}</span>${statusBadge(a.status)}${excludedBadge}${canToggle(a.status) ? excludeToggle(`a:${ci}:${a.ai}`, `assignment ${a.title}`) : ""}</span>
+      </li>`)}</ul>` : html`<p class="pc-empty">No assignments in this section.</p>`}
+    </section>`)}</div>`}
+  </details>
+  ${canToggle(c.status) ? excludeToggle(`c:${ci}`, `course ${c.name}`) : ""}
+</div>`;
+}
+
+function previewDialog({ preview, source, csrf }) {
+  const total = (k) => Object.values(preview[k]).reduce((x, y) => x + y, 0);
+  const all = ["courses", "sections", "assignments"];
+  const sum = (status) => all.reduce((n, k) => n + preview[k][status], 0);
+  const changes = ["created", "updated", "kept", "unchanged", "notRestored"].filter((st) => sum(st) > 0);
+  const nothingNew = sum("created") + sum("updated") === 0;
+  return html`<dialog id="import-preview" class="preview-dialog" aria-labelledby="preview-h" aria-describedby="preview-desc" open>
+<form method="post" action="/import" class="preview-form">
+  ${csrfField(csrf)}<input type="hidden" name="json" value="${source}">
+  <header class="preview-head">
+    <span class="ph-icon" aria-hidden="true">${ICON.list}</span>
+    <div class="ph-text">
+      <h2 id="preview-h" tabindex="-1" autofocus>Review your import</h2>
+      <p id="preview-desc" class="ph-totals">${plural(total("courses"), "course")} · ${plural(total("sections"), "section")} · ${plural(total("assignments"), "assignment")}. Nothing is saved until you choose <strong>Import</strong>.</p>
+      <p class="preview-legend">${changes.map((st) => html`<span class="st st-${st}">${sum(st)} ${PREVIEW_STATUS[st].toLowerCase()}</span>`)}</p>
+      <p class="ph-hint">Use <strong>Exclude</strong> to leave something out. Excluding a course or section also excludes everything in it.</p>
+    </div>
+  </header>
+  ${nothingNew ? html`<p class="preview-notice">This file adds nothing new: your courses are already up to date.</p>` : ""}
+  <div class="preview-body">${preview.items.map((c, i) => previewCourse(c, i, i === 0))}</div>
+  <div class="preview-actions">
+    <p class="ex-count" aria-live="polite"></p>
+    <a class="button secondary" href="/import" data-close-dialog>Cancel</a>
+    <button type="submit" class="button">Import</button>
+  </div>
+</form>
+</dialog>`;
+}
+
+export function importPage({ csrf, errors = [], summary = null, preview = null, source = "" }) {
+  return html`<div class="import-page">
+<div class="import-intro"><h1>Import courses (JSON)</h1>
+<p class="lead">Import the JSON file exported by the Study Planner browser extension (schema version 1). Importing the same file again does not create duplicates and keeps your edits.</p></div>
 <ol class="steps" aria-label="How import works">
-  <li><span class="step-n" aria-hidden="true">1</span><span>Export your courses with the browser extension</span></li>
-  <li><span class="step-n" aria-hidden="true">2</span><span>Choose the file, or paste its content</span></li>
-  <li><span class="step-n" aria-hidden="true">3</span><span>Check the summary, then open the dashboard</span></li>
+  <li><span class="step-n" aria-hidden="true">1</span><span>Export from the browser extension</span></li>
+  <li><span class="step-n" aria-hidden="true">2</span><span>Drop or choose the file and review it</span></li>
+  <li><span class="step-n" aria-hidden="true">3</span><span>Select Import</span></li>
 </ol>
 ${errors.length ? html`<div class="error-summary" role="alert" tabindex="-1"><h2>The file was not imported</h2><p>Nothing in your account was changed.</p><ul>${errors.map((e) => html`<li>${e}</li>`)}</ul></div>` : ""}
 ${summary ? html`<div class="card success" role="status" data-testid="import-summary"><h2>Import finished</h2>
   <ul>${["courses", "sections", "assignments"].map((k) => html`<li><strong>${k[0].toUpperCase() + k.slice(1)}:</strong> ${Object.entries(summary[k]).filter(([, n]) => n > 0).map(([key, n], i) => html`${i ? ", " : ""}<span data-count="${k}-${key}">${n}</span> ${LABELS[key]}`)}${Object.values(summary[k]).every((n) => n === 0) ? "none in the file" : ""}</li>`)}</ul>
   <p><a class="button" href="/dashboard">Go to the dashboard</a></p></div>` : ""}
-<form method="post" action="/import" class="stack card" novalidate>
+<form method="post" action="/import/preview" class="card import-card" id="import-form" novalidate>
   ${csrfField(csrf)}
-  <div class="field js-only dropzone" hidden>
-    <label for="import_file">JSON file</label>
-    <input type="file" id="import_file" accept="application/json,.json" data-target="import_json">
+  <div class="dropzone js-only" data-dropzone hidden>
+    <input type="file" id="import_file" class="visually-hidden" accept="application/json,.json" data-target="import_json" data-autosubmit>
+    <label for="import_file" class="dz-target">
+      <span class="dz-icon" aria-hidden="true">${ICON.upload}</span>
+      <span class="dz-title">Drop your JSON file here</span>
+      <span class="dz-or" aria-hidden="true">or</span>
+      <span class="button secondary dz-button">Choose a JSON file</span>
+    </label>
+    <p class="dz-status" aria-live="polite">You will see a preview before anything is imported.</p>
   </div>
-  <div class="field"><label for="import_json">File content</label>
-    <p class="hint" id="import_hint">Choose a file above, or paste the JSON here. <a href="/import/sample.json" download>Download a sample file</a>.</p>
-    <textarea id="import_json" name="json" rows="10" spellcheck="false" aria-describedby="import_hint">${source}</textarea></div>
-  <button type="submit" class="button">Import</button>
-</form></div>`;
+  <details class="paste-json" data-paste${preview ? "" : raw(" open")}>
+    <summary>Paste the JSON instead</summary>
+    <div class="field"><label for="import_json">File content</label>
+      <p class="hint" id="import_hint">Paste the content of the exported file. <a href="/import/sample.json" download>Download a sample file</a>.</p>
+      <textarea id="import_json" name="json" rows="10" spellcheck="false" aria-describedby="import_hint">${source}</textarea></div>
+    <button type="submit" class="button">Preview import</button>
+  </details>
+</form>
+${preview ? previewDialog({ preview, source, csrf }) : ""}
+</div>`;
 }
 
 export function errorPage(status, message) {
