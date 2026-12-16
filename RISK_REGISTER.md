@@ -1,7 +1,7 @@
 # Risk Register: Study Planner
 
-**Course:** Product Delivery and Management · **Version:** 0.2 · **Date:** 2026-12-16
-**Status:** initial assessment of the full product vision. Every score, owner and response is **proposed** and awaits the PM's decision.
+**Course:** Product Delivery and Management · **Version:** 1.0 · **Date:** 2026-12-16
+**Status:** complete provisional assessment. The PM approved the mitigation strategies for all 15 risks as **provisional project management decisions**. This is not approval of any legal, privacy, contractual or financial commitment. PD-09 stays open.
 **Product basis:** [`PRD_ADDENDUM_VISION_EXPANSION.md`](PRD_ADDENDUM_VISION_EXPANSION.md) version 2.0
 
 ## Contents
@@ -28,7 +28,7 @@ This register assesses Study Planner as a product to be developed, sold and oper
 - **The most harmful AI errors look convincing.** Wrong data (R-02), a wrong priority (R-01), false content (R-03) and a wrong label on a student (R-04) all appear reasonable to the user.
 - **Good usage numbers can hide failure.** Students may use and like the product yet learn less (R-13), and the most active users may cost more than they pay (R-07).
 
-If the proposed responses work as expected, we estimate 0 critical, 2 high (R-06, R-14), 12 medium and 1 low.
+If the approved responses work as expected, we estimate 0 critical, 2 high (R-06, R-14), 12 medium and 1 low.
 
 ## 2. Methodology
 
@@ -36,9 +36,10 @@ If the proposed responses work as expected, we estimate 0 critical, 2 high (R-06
 
 - **Horizon:** from the start of development of the expanded product to the end of its first two academic years in commercial use. This is an assumption for scoring, not a schedule.
 - **Condition:** each risk is scored as if the related function is built and offered.
-- **Before mitigation:** scores include the principles already confirmed in the PRD addendum, such as user override and private conversations, but not the measures proposed in §6.
+- **Before mitigation:** scores include the principles already confirmed in the PRD addendum, such as user override and private conversations, but not the measures in §6.
 - **Evidence:** scores are expert judgement, not statistics. Each assessment names its evidence. No pilot, market research or user data exists for the expanded product.
-- **Owners** are proposed *operating roles* for the future product. They are not assignments of academic team members.
+- **Owners** are provisional *operating roles* for the future product. They are not assignments of academic team members.
+- **Residual scores** are estimates that assume the measures are carried out and work. They are not results.
 - A future feature is not a risk by itself. Each entry names an uncertain event.
 
 | Probability | | Meaning within the horizon |
@@ -70,22 +71,22 @@ The impact score is the **highest** level that realistically applies.
 
 ## 3. Risk register
 
-Sorted by score. Select an ID for the full assessment. All owners are proposed and every response is **pending**.
+Sorted by score. Select an ID for the full assessment. Owners are operating roles. Every response is **provisionally approved**.
 
-| ID | Risk | Category | P | I | Score | Severity | Proposed owner | Strategy | Proposed solution | Residual |
+| ID | Risk | Category | P | I | Score | Severity | Responsible role | Strategy | Solution | Residual |
 |---|---|---|---|---|---|---|---|---|---|---|
-| [R-15](#r-15-we-build-four-products-before-one-works) | We build four products before one works | Product strategy and feasibility | 4 | 5 | **20** | 🔴 Critical | Product Manager | Avoid | One segment and one complete journey first; evidence gates | 8 🟡 |
+| [R-15](#r-15-we-build-four-products-before-one-works) | We build four products before one works | Product strategy and feasibility | 4 | 5 | **20** | 🔴 Critical | Product Manager | Avoid | Students first; one complete journey; evidence gates | 8 🟡 |
 | [R-02](#r-02-plans-are-built-on-wrong-academic-data) | Plans are built on wrong academic data | Data quality | 4 | 4 | **16** | 🟠 High | Data and Integrations Lead | Mitigate | Confirm high-impact dates and weights; show source and age | 8 🟡 |
-| [R-04](#r-04-a-student-is-wrongly-identified-as-struggling) | A student is wrongly identified as struggling | AI inference and ethics | 4 | 4 | **16** | 🟠 High | Learning Science Lead | Mitigate | Evidence threshold; the student sees and can dispute it first | 8 🟡 |
-| [R-05](#r-05-students-hide-from-the-assistant-their-lecturers-can-learn-from) | Students hide from the assistant their lecturers can learn from | Trust and consent | 4 | 4 | **16** | 🟠 High | Product Manager, with Privacy Lead | Mitigate | Separate recording from sharing; preview what is disclosed | 9 🟡 |
+| [R-04](#r-04-a-student-is-wrongly-identified-as-struggling) | A student is wrongly identified as struggling | AI inference and ethics | 4 | 4 | **16** | 🟠 High | Learning Science Lead | Mitigate | Several observations; student can dispute; lecturers see verified facts first | 6 🟡 |
+| [R-05](#r-05-students-hide-difficulties-they-fear-lecturers-will-see) | Students hide difficulties they fear lecturers will see | Trust and consent | 4 | 4 | **16** | 🟠 High | Product Manager | Mitigate | Conversations and scores stay private; lecturers get class-level insights | 9 🟡 |
 | [R-14](#r-14-users-try-it-but-do-not-stay-or-pay) | Users try it but do not stay or pay | Market and retention | 4 | 4 | **16** | 🟠 High | Product Manager | Mitigate | Prove the living plan; test payment early; season-based offer | 12 🟠 |
 | [R-06](#r-06-private-learning-information-reaches-the-wrong-person) | Private learning information reaches the wrong person | Privacy and security | 3 | 5 | **15** | 🟠 High | Security and Privacy Lead | Mitigate | Separate conversations technically; test each role; keep less | 10 🟠 |
 | [R-01](#r-01-the-ai-prioritizes-the-wrong-work) | The AI prioritizes the wrong work | AI reliability: prioritization | 3 | 4 | **12** | 🟠 High | AI Product Lead | Mitigate | Let the AI rank; check its plan against facts; explain and allow override | 6 🟡 |
-| [R-07](#r-07-ai-usage-costs-more-than-customers-pay) | AI usage costs more than customers pay | Financial sustainability | 3 | 4 | **12** | 🟠 High | Finance and Business Lead | Mitigate | Measure cost per action; pool limits; overuse terms in contracts | 6 🟡 |
+| [R-07](#r-07-ai-usage-costs-more-than-customers-pay) | AI usage costs more than customers pay | Financial sustainability | 3 | 4 | **12** | 🟠 High | Finance and Business Lead | Mitigate | Allowance and packages; right model for each task; institutional limits | 6 🟡 |
 | [R-12](#r-12-lecturers-see-a-homework-machine-not-a-tutor) | Lecturers see a homework machine, not a tutor | Academic integrity and reputation | 3 | 4 | **12** | 🟠 High | Learning Science Lead | Mitigate | Tutor mode for graded work; a limit lecturers can set | 6 🟡 |
 | [R-13](#r-13-students-feel-prepared-but-have-learned-less) | Students feel prepared but have learned less | Educational effectiveness | 3 | 4 | **12** | 🟠 High | Learning Science Lead | Mitigate | Hints first; test without AI; measure real learning gain | 8 🟡 |
-| [R-03](#r-03-the-ai-teaches-something-false-with-a-convincing-source) | The AI teaches something false, with a convincing source | AI reliability: educational content | 4 | 3 | **12** | 🟠 High | Learning Content Lead | Mitigate | Ground answers in approved sources; verify every reference | 6 🟡 |
-| [R-09](#r-09-institutions-show-interest-but-do-not-buy) | Institutions show interest but do not buy | Institutional adoption | 4 | 3 | **12** | 🟠 High | Institutional Partnerships Lead | Mitigate | Find a budget owner; sell one clear outcome; include paid trials | 9 🟡 |
+| [R-03](#r-03-the-ai-teaches-something-false-with-a-convincing-source) | The AI teaches something false, with a convincing source | AI reliability: educational content | 4 | 3 | **12** | 🟠 High | Learning Content Lead | Mitigate | Approved sources; every reference verified; checks match the stakes | 6 🟡 |
+| [R-09](#r-09-institutions-show-interest-but-do-not-buy) | Institutions show interest but do not buy | Institutional adoption | 4 | 3 | **12** | 🟠 High | Institutional Partnerships Lead | Mitigate | Find the budget owner; sell AI access and class insights | 9 🟡 |
 | [R-08](#r-08-ai-help-disappears-in-exam-week) | AI help disappears in exam week | Service continuity and usage design | 3 | 3 | **9** | 🟡 Medium | Operations Lead | Mitigate | Protect replanning; warn early; keep a useful product without AI | 4 🟢 |
 | [R-10](#r-10-the-extension-costs-us-the-official-moodle-partnership) | The extension costs us the official Moodle partnership | Integration and partnership | 3 | 3 | **9** | 🟡 Medium | Data and Integrations Lead | Mitigate | Clear extension rules; ask early; offer a move to the API | 6 🟡 |
 | [R-11](#r-11-content-owners-object-to-our-use-of-their-material) | Content owners object to our use of their material | Intellectual property | 3 | 3 | **9** | 🟡 Medium | Legal and IP Adviser | Mitigate | Private by default; record rights; remove quickly | 6 🟡 |
@@ -123,7 +124,7 @@ The AI weighs deadlines, assessment weights, proficiency and personal goals. It 
 | Impact | **4 Major.** It harms the central promise and possibly a course result. Visible deadlines and user control limit the damage. |
 | Score | **12** 🟠 High |
 | Evidence | Judgement; no evaluation exists |
-| Proposed owner | AI Product Lead |
+| Responsible role | AI Product Lead (provisional operating role) |
 | Monitoring indicators | • Overrides are frequent or cluster around one course type (KPI-08)<br>• Rankings change sharply after a small change in input<br>• High-weight exams have too few planned hours |
 
 ### R-02 Plans are built on wrong academic data
@@ -143,7 +144,7 @@ Exam dates, weights and credits come from Moodle, files, syllabi and users. A sy
 | Impact | **4 Major.** A wrong exam date can cost a student a course, and one such case can damage trust widely. |
 | Score | **16** 🟠 High |
 | Evidence | Formats and change frequency are assumptions (A-22) to test |
-| Proposed owner | Data and Integrations Lead |
+| Responsible role | Data and Integrations Lead (provisional operating role) |
 | Monitoring indicators | • User corrections per imported course increase (KPI-15)<br>• Two sources disagree about the same exam<br>• Data has not been refreshed for several weeks |
 
 ### R-03 The AI teaches something false, with a convincing source
@@ -163,7 +164,7 @@ Explanations, lessons and practice exams are generated. They may contain an erro
 | Impact | **3 Moderate.** Most cases affect one topic and can be corrected. The impact would be higher if an institution had approved the content. |
 | Score | **12** 🟠 High |
 | Evidence | Known behaviour of language models; the rate for our use is not measured |
-| Proposed owner | Learning Content Lead |
+| Responsible role | Learning Content Lead (provisional operating role) |
 | Monitoring indicators | • Users report errors, or references fail to open<br>• Reviewers reject sampled lessons or answer keys<br>• The assistant contradicts official course material |
 
 ### R-04 A student is wrongly identified as struggling
@@ -183,10 +184,10 @@ The product infers difficulties from practice and behaviour. Someone who studies
 | Impact | **4 Major.** The harm is personal and hard to reverse once another person has formed an opinion. |
 | Score | **16** 🟠 High |
 | Evidence | Research on similar systems; none on ours |
-| Proposed owner | Learning Science Lead |
+| Responsible role | Learning Science Lead (provisional operating role) |
 | Monitoring indicators | • Students dispute many identified difficulties<br>• Flags are more common in one group, for example second-language students<br>• Lecturers act on a flag without talking to the student |
 
-### R-05 Students hide from the assistant their lecturers can learn from
+### R-05 Students hide difficulties they fear lecturers will see
 
 The institution pays partly for insight; the student needs a private place to admit what they do not understand. If students believe a weakness may reach the person who grades them, they may hide it or avoid the product. Then the insight is worthless too. If students can refuse, the institution may receive too little to justify its licence.
 
@@ -203,7 +204,7 @@ The institution pays partly for insight; the student needs a private place to ad
 | Impact | **4 Major.** It can weaken the student product and the institutional offer at the same time. |
 | Score | **16** 🟠 High |
 | Evidence | Legal guidance on consent under a power gap; student reaction is an assumption (A-24) |
-| Proposed owner | Product Manager, with Privacy Lead |
+| Responsible role | Product Manager (provisional operating role) |
 | Monitoring indicators | • Students of licensed institutions use the assistant less than individual subscribers<br>• Many refuse sharing, or withdraw permission after the first lecturer contact<br>• Institutions ask for conversations or practice scores |
 
 ### R-06 Private learning information reaches the wrong person
@@ -223,7 +224,7 @@ The product holds conversations, mistakes, goals and inferred weaknesses next to
 | Impact | **5 Critical.** Disclosure cannot be undone, and many people could be affected at once. |
 | Score | **15** 🟠 High |
 | Evidence | Judgement; a security review has not been done |
-| Proposed owner | Security and Privacy Lead |
+| Responsible role | Security and Privacy Lead (provisional operating role) |
 | Monitoring indicators | • A role test fails, or a new report has no isolation test<br>• Conversation text appears in logs or analytics<br>• A report covers a very small group |
 
 ### R-07 AI usage costs more than customers pay
@@ -243,7 +244,7 @@ Income is fixed per month or per licence, but every AI action costs money. Gener
 | Impact | **4 Major.** A loss on every active customer cannot be sustained, and a contract can lock it in. |
 | Score | **12** 🟠 High |
 | Evidence | Industry reports describe heavy users making flat-price AI plans unprofitable; no data on ours |
-| Proposed owner | Finance and Business Lead |
+| Responsible role | Finance and Business Lead (provisional operating role) |
 | Monitoring indicators | • Contribution margin per plan is negative (KPI-14)<br>• A small share of users creates most of the cost<br>• Exam-week cost is far above the average week |
 
 ### R-08 AI help disappears in exam week
@@ -263,7 +264,7 @@ Demand is highest exactly when students can least afford a failure. The allowanc
 | Impact | **3 Moderate.** An important function is lost for a short time. Deadlines, the last plan and course material can remain available. |
 | Score | **9** 🟡 Medium |
 | Evidence | Judgement; allowance rules are open |
-| Proposed owner | Operations Lead |
+| Responsible role | Operations Lead (provisional operating role) |
 | Monitoring indicators | • Many users reach 80% of the allowance before exams<br>• Provider errors or delays rise<br>• Support requests about limits increase |
 
 ### R-09 Institutions show interest but do not buy
@@ -283,7 +284,7 @@ Lecturers may like the product while nobody has the budget, or the legal team, I
 | Impact | **3 Moderate.** One segment is lost or delayed, while individual subscriptions can continue. |
 | Score | **12** 🟠 High |
 | Evidence | No institution has been interviewed; Moodle's AI tools are documented |
-| Proposed owner | Institutional Partnerships Lead |
+| Responsible role | Institutional Partnerships Lead (provisional operating role) |
 | Monitoring indicators | • No budget owner is named after the second meeting<br>• Requests for custom features come before any commitment<br>• The institution is already enabling Moodle's AI tools |
 
 ### R-10 The extension costs us the official Moodle partnership
@@ -303,7 +304,7 @@ The extension solves today's access problem, but the institution may see it as c
 | Impact | **3 Moderate.** One import method or one institution is affected; files and manual entry remain. |
 | Score | **9** 🟡 Medium |
 | Evidence | No institution has been asked; the legal position is unknown |
-| Proposed owner | Data and Integrations Lead |
+| Responsible role | Data and Integrations Lead (provisional operating role) |
 | Monitoring indicators | • IT asks how the extension works, or publishes a rule against it<br>• Import failures rise after a Moodle update<br>• Official integration talks stop |
 
 ### R-11 Content owners object to our use of their material
@@ -323,7 +324,7 @@ Students will upload lecturer slides, book chapters and past exams. The AI creat
 | Impact | **3 Moderate.** The notebook or some materials may be limited, but planning does not depend on them. |
 | Score | **9** 🟡 Medium |
 | Evidence | Not legally assessed for Israel or other markets |
-| Proposed owner | Legal and IP Adviser |
+| Responsible role | Legal and IP Adviser (provisional operating role) |
 | Monitoring indicators | • The same file is uploaded by many users<br>• A removal request arrives<br>• Generated questions closely match a past exam |
 
 ### R-12 Lecturers see a homework machine, not a tutor
@@ -343,7 +344,7 @@ The assistant knows the student's assignments, materials and deadlines, which al
 | Impact | **4 Major.** A ban would damage the institutional segment and the student brand together. |
 | Score | **12** 🟠 High |
 | Evidence | Judgement; institutional AI policies differ and were not surveyed |
-| Proposed owner | Learning Science Lead |
+| Responsible role | Learning Science Lead (provisional operating role) |
 | Monitoring indicators | • Many requests ask for complete answers to recognized assignments<br>• Use peaks just before deadlines and then stops<br>• A department publishes a rule that names AI tools |
 
 ### R-13 Students feel prepared but have learned less
@@ -363,7 +364,7 @@ Good explanations and successful practice feel like progress. If the AI does the
 | Impact | **4 Major.** The core promise would be false, and the usual usage metrics would hide it. |
 | Score | **12** 🟠 High |
 | Evidence | In a randomized study of nearly 1,000 school students, an unguarded AI tutor lowered later exam results by 17% against the control group; a guarded version did not. One school, mathematics only |
-| Proposed owner | Learning Science Lead |
+| Responsible role | Learning Science Lead (provisional operating role) |
 | Monitoring indicators | • Practice results rise while results without AI do not (KPI-16)<br>• Users ask for the answer before trying<br>• Real exam results are far below the predicted level |
 
 ### R-14 Users try it but do not stay or pay
@@ -383,7 +384,7 @@ A free general AI assistant can already explain topics, build a syllabus and wri
 | Impact | **4 Major.** Without paying or returning users, the business cannot continue on individual sales. |
 | Score | **16** 🟠 High |
 | Evidence | No willingness-to-pay or retention data (A-17, A-18, A-19) |
-| Proposed owner | Product Manager |
+| Responsible role | Product Manager (provisional operating role) |
 | Monitoring indicators | • Few users return in the fourth week (KPI-02)<br>• Plans are ignored or rescheduled repeatedly (KPI-09)<br>• Users copy results to a general AI assistant, or cancel after exams (KPI-13) |
 
 ### R-15 We build four products before one works
@@ -403,14 +404,30 @@ The vision contains a planner, a tutor, a course generator and an institutional 
 | Impact | **5 Critical.** It can end the product, and it makes most other risks worse at the same time. |
 | Score | **20** 🔴 Critical |
 | Evidence | Judgement from the size of the confirmed scope: 6 requirement groups, more than 50 requirements |
-| Proposed owner | Product Manager |
+| Responsible role | Product Manager (provisional operating role) |
 | Monitoring indicators | • Work is open in three or more requirement groups at once<br>• Features are completed without usage evidence<br>• Institutional requests change the priorities of the student product |
 
 ## 6. Mitigation strategies
 
-**Status labels:** *Proposed*, *Approved*, *Rejected*, *Pending PM decision*. Nothing below is approved, except where a decided PD is named.
+**Status labels**
+
+- **PM-confirmed:** the PM decided this response specifically (R-02, R-04, R-05, R-15).
+- **Approved, delegated:** the PM approved the recommended strategy and delegated its details.
+- Both are provisional. *Needs validation* lists what no internal decision can settle.
+
+### Conflicts between responses, and how they were resolved
+
+| Conflict | Decision | Reason |
+|---|---|---|
+| Checking sources (R-03) costs more AI usage (R-07) | Check depth follows the stakes | Errors in assessments do more harm than errors in casual conversation |
+| Usage limits (R-07) can stop help in exam weeks (R-08) | Basic replanning does not use the content allowance | An outdated plan harms the student, and replanning should be a small cost; to be confirmed by measurement |
+| Hints first (R-12, R-13) may annoy users (R-14) | Guided help for graded work, full solutions for ungraded practice | Protects learning without refusing help |
+| Growth through the extension (R-14) may harm partnerships (R-10) | Pause the extension where the institution objects | A partnership is worth more than one import method |
+| Free AI attracts users (R-14) but costs money (R-07) | Not decided; a small, capped trial may be tested first (PD-10) | It is a financial commitment without data |
 
 ### R-01 response: Mitigate
+
+**Decision:** AI ranks. Safeguards check the plan for verified near deadlines, high-weight exams and prerequisites with no planned time, and flag the gap. The user decides.
 
 - **Preventive measures:**
   - Let the AI rank, and check each plan for verified near deadlines, high-weight exams and prerequisites that have no planned time.
@@ -422,9 +439,12 @@ The vision contains a planner, a tutor, a course generator and an institutional 
   - *Rules rank and AI only explains.* Easier to test, but removes the value of the product; already rejected (PD-05).
   - *The AI ranks with no checks.* Most flexible, but obvious errors reach students.
 - **Related decisions:** PD-05 (principle decided), PD-26
-- **Decision status:** Pending PM decision
+- **Needs validation:** Judgement of realistic cases by students and lecturers.
+- **Decision status:** Approved, delegated (provisional)
 
 ### R-02 response: Mitigate
+
+**Decision:** A short confirmation step for exam dates, major deadlines and weights. Show source and update time, highlight conflicts, and do not ask again about unchanged data.
 
 - **Preventive measures:**
   - Ask the student to confirm a short list of high-impact items: exam dates, major deadlines, weights.
@@ -436,23 +456,29 @@ The vision contains a planner, a tutor, a course generator and an institutional 
   - *Use only structured API data.* More reliable, but loses weights and credits, which personalization needs.
   - *Ask students to enter everything.* Accurate if done, but too much work and likely to reduce adoption.
 - **Related decisions:** PD-24
-- **Decision status:** Pending PM decision
+- **Needs validation:** Extraction accuracy on real syllabi from several departments.
+- **Decision status:** PM-confirmed (provisional)
 
 ### R-03 response: Mitigate
+
+**Decision:** Ground answers in approved sources and verify every reference. Check depth depends on the stakes: assessments, answer keys and cited facts get the full check, casual conversation a lighter one.
 
 - **Preventive measures:**
   - Prefer the course's authorized material; label content that comes from elsewhere.
   - Check that each referenced passage exists and supports the statement, or remove the reference.
   - Solve generated practice questions a second time independently before showing them.
-  - Say "I could not find a reliable source" when that is true.
+  - Say "I could not find a reliable source" when that is true, instead of guessing.
 - **Contingency plan:** Withdraw the affected content, tell the users who received it, and limit the topic to verified material.
 - **Alternatives and trade-offs:**
   - *Use only lecturer-approved material.* High reliability, but cannot serve independent learners.
   - *Have experts review all content.* Best quality, but too slow and expensive for personalized content.
 - **Related decisions:** PD-22, PD-27
-- **Decision status:** Pending PM decision
+- **Needs validation:** Error rate measured by subject experts, in each supported language.
+- **Decision status:** Approved, delegated (provisional)
 
 ### R-04 response: Mitigate
+
+**Decision:** Several observations before any finding, a confidence indicator, and a right to review and dispute. Lecturers first see only verified academic facts and safe aggregates. Individual AI insights wait until accuracy, fairness and disclosure rules are validated.
 
 - **Preventive measures:**
   - Require several separate observations, and show the evidence and the confidence.
@@ -462,29 +488,36 @@ The vision contains a planner, a tutor, a course generator and an institutional 
   - Let insights start a conversation, never a grade or sanction.
 - **Contingency plan:** Stop individual insights, correct the record for everyone who received it, and review the decisions that were based on it.
 - **Alternatives and trade-offs:**
-  - *Show difficulties only to the student.* Removes most of the harm, but reduces the value for institutions.
-  - *Use verified facts only, such as missing submissions.* Far more reliable, but detects problems later.
+  - *Show difficulties only to the student, permanently.* Removes most harm, but gives up early support by lecturers.
+  - *Give lecturers individual AI insights from the start.* Earlier help, but unproven accuracy and fairness; rejected for the first version.
 - **Related decisions:** PD-17
-- **Decision status:** Pending PM decision
+- **Needs validation:** Accuracy and fairness study; disclosure rules (PD-09).
+- **Decision status:** PM-confirmed (provisional)
 
 ### R-05 response: Mitigate
 
+**Decision:** Institutional value rests on AI access and aggregated class insights. Conversations and practice scores stay private. Four permissions stay separate: record, process, aggregate, disclose.
+
 - **Preventive measures:**
-  - Keep permission to record and permission to disclose separate, with neither assumed.
-  - Show the student exactly what the lecturer would see before anything is shared.
-  - Promise in the contract and on screen that conversations and scores are never shared.
-  - Test each possible answer to PD-09 with students and lecturers before selling individual insights.
-  - Design the institutional offer so that it has value from AI access and aggregates alone.
+  - Keep four permissions separate: record, process, aggregate and disclose. One never implies another.
+  - Show the student what stays private and what contributes to class results.
+  - State in the contract and on screen that conversations and practice scores are never shared.
+  - Suppress small groups and limit filters that could single out a student (PD-18).
+  - Delay publication of class results so that they cannot be linked to one student's recent practice.
+  - Interview students and lecturers about each possible answer to PD-09.
 - **Contingency plan:** Suspend individual sharing, keep aggregates, and tell students plainly what was and was not shared.
 - **Alternatives and trade-offs:**
-  - *Students choose for each difficulty.* Strongest trust, but incomplete insight; students in need may refuse.
-  - *Sharing by default with a right to refuse.* More data, but weaker consent and more suspicion.
-  - *Sharing as a condition of the institutional licence.* Most complete, but highest legal and trust risk.
-  - *Aggregates only.* Simple and safe, but removes a confirmed capability.
+  - *Aggregates and AI access only, permanently.* Simplest and safest, but gives up the intended individual insights.
+  - *Student chooses for each difficulty.* Strong trust, but incomplete insight. Depends on PD-09.
+  - *Shared by default with a right to refuse.* More data, but weaker consent. Depends on PD-09.
+  - *Sharing as a licence condition.* Most complete, but the highest legal and trust risk. Depends on PD-09.
 - **Related decisions:** PD-09 (intentionally unresolved), PD-16
-- **Decision status:** Pending PM decision
+- **Needs validation:** PD-09, with the team and course instructor; legal advice on consent; student interviews.
+- **Decision status:** PM-confirmed (provisional)
 
 ### R-06 response: Mitigate
+
+**Decision:** Conversations are stored with no technical path to institutional views. Every role is tested for what it must not see. Small groups are suppressed. An independent security test comes before the first institution.
 
 - **Preventive measures:**
   - Store conversations apart from institutional data, with no technical path to the dashboards.
@@ -498,9 +531,12 @@ The vision contains a planner, a tutor, a course generator and an institutional 
   - *Store no conversations.* Least to lose, but the assistant cannot remember or improve.
   - *Separate installation for each institution.* Strong isolation, but much higher cost.
 - **Related decisions:** PD-15, PD-18, PD-19, PD-20
-- **Decision status:** Pending PM decision
+- **Needs validation:** Independent security test; legal advice on duties and retention (PD-15).
+- **Decision status:** Approved, delegated (provisional)
 
 ### R-07 response: Mitigate
+
+**Decision:** Renewable allowance plus usage packages, a suitable model for each task, and a usage limit in every institutional licence. No price is set until cost per action is measured.
 
 - **Preventive measures:**
   - Measure the cost of each AI action in a prototype before setting any price.
@@ -513,9 +549,12 @@ The vision contains a planner, a tutor, a course generator and an institutional 
   - *Pure pay-per-use.* Protects the margin, but students avoid using help when they need it.
   - *Institution brings its own AI contract.* Moves the cost away, but only suits large institutions and complicates quality control.
 - **Related decisions:** PD-04, PD-11, PD-12, PD-13
-- **Decision status:** Pending PM decision
+- **Needs validation:** Measured cost per action; willingness to pay; contract terms (PD-04, PD-11–PD-13). **No financial commitment is approved.**
+- **Decision status:** Approved, delegated (provisional)
 
 ### R-08 response: Mitigate
+
+**Decision:** Basic replanning does not use the content allowance. Warn before exam weeks. Without AI, deadlines, the last valid plan and manual editing still work.
 
 - **Preventive measures:**
   - Do not let basic replanning use the same allowance as content generation (PD-14).
@@ -527,9 +566,12 @@ The vision contains a planner, a tutor, a course generator and an institutional 
   - *Allowance that follows the semester, not the month.* Fits real demand, but makes billing and cost control harder.
   - *Unlimited use in exam weeks.* Popular, but creates the cost problem in R-07.
 - **Related decisions:** PD-12, PD-14
-- **Decision status:** Pending PM decision
+- **Needs validation:** Provider limits under peak load.
+- **Decision status:** Approved, delegated (provisional)
 
 ### R-09 response: Mitigate
+
+**Decision:** Hold institutional talks in parallel, with no custom development without payment. Lead with AI access and aggregated insights. Agree in advance what turns a trial into a contract.
 
 - **Preventive measures:**
   - Interview budget owners, not only lecturers, about a problem they already pay for.
@@ -542,9 +584,12 @@ The vision contains a planner, a tutor, a course generator and an institutional 
   - *Make institutions the first customer.* Larger contracts and official data, but the product depends on slow decisions.
   - *Grow through students first, then approach the institution.* Shows demand, but the institution may object to unofficial use (R-10).
 - **Related decisions:** PD-02, PD-13
-- **Decision status:** Pending PM decision
+- **Needs validation:** Interviews with budget owners.
+- **Decision status:** Approved, delegated (provisional)
 
 ### R-10 response: Mitigate
+
+**Decision:** The student starts every import, and only data the student can see is read. If an institution objects, the extension is paused there and file or manual import is offered (PD-25).
 
 - **Preventive measures:**
   - Collect only what the student can already see, after the student starts the import, and never passwords.
@@ -557,9 +602,12 @@ The vision contains a planner, a tutor, a course generator and an institutional 
   - *Official integration only.* Best relationship, but no product until an agreement exists.
   - *Extension only.* Independent, but fragile and weak for institutional sales.
 - **Related decisions:** PD-25
-- **Decision status:** Pending PM decision
+- **Needs validation:** The institution's policy and legal position.
+- **Decision status:** Approved, delegated (provisional)
 
 ### R-11 response: Mitigate
+
+**Decision:** Uploads are private to the user and never reused for others. Lecturers state what may be processed. A removal process exists at launch.
 
 - **Preventive measures:**
   - Keep uploads private to the user, and never reuse them for others.
@@ -572,9 +620,12 @@ The vision contains a planner, a tutor, a course generator and an institutional 
   - *No uploads.* Removes most of the risk, but also much personalization.
   - *License content from publishers.* Clear rights, but expensive and slow.
 - **Related decisions:** PD-22, PD-23
-- **Decision status:** Pending PM decision
+- **Needs validation:** Intellectual-property advice (PD-22).
+- **Decision status:** Approved, delegated (provisional)
 
 ### R-12 response: Mitigate
+
+**Decision:** Guided help for graded work: questions, hints and similar examples. Full answers are allowed for ungraded practice. Lecturers can set a stricter limit.
 
 - **Preventive measures:**
   - Recognize graded assignments, and guide with questions, hints and similar examples instead of a full answer.
@@ -586,9 +637,12 @@ The vision contains a planner, a tutor, a course generator and an institutional 
   - *Answer everything.* Most attractive to some students, but closes the institutional market.
   - *Refuse all help with assignments.* Safe for lecturers, but less useful, and students will use another AI.
 - **Related decisions:** PD-21
-- **Decision status:** Pending PM decision
+- **Needs validation:** Review against institutions' AI policies.
+- **Decision status:** Approved, delegated (provisional)
 
 ### R-13 response: Mitigate
+
+**Decision:** Attempt first, then hints, then the solution. Regular practice without AI. No public claim of better results before a controlled comparison.
 
 - **Preventive measures:**
   - Ask for an attempt first, then give hints, then the full solution.
@@ -600,9 +654,12 @@ The vision contains a planner, a tutor, a course generator and an institutional 
   - *Let users choose direct answers freely.* Pleasant and quick, but encourages dependence.
   - *Make guidance strict for everyone.* Better for learning, but some users will leave for a general AI.
 - **Related decisions:** Claims policy; to be discussed
-- **Decision status:** Pending PM decision
+- **Needs validation:** A controlled comparison with our own users.
+- **Decision status:** Approved, delegated (provisional)
 
 ### R-14 response: Mitigate
+
+**Decision:** Focus on what a general AI assistant cannot easily do: live academic data, the real week and continuous adjustment. Offer a smaller plan when one slips. Test payment before building more.
 
 - **Preventive measures:**
   - Focus on what a chatbot cannot do easily: live academic data, the real week, and continuous adjustment.
@@ -615,9 +672,12 @@ The vision contains a planner, a tutor, a course generator and an institutional 
   - *Put some AI in the free plan.* Shows the value before payment, but adds cost (R-07).
   - *Sell only to institutions.* Avoids consumer churn, but increases dependence on R-09.
 - **Related decisions:** PD-02, PD-10, PD-11, PD-26
-- **Decision status:** Pending PM decision
+- **Needs validation:** Retention and willingness to pay.
+- **Decision status:** Approved, delegated (provisional)
 
 ### R-15 response: Avoid
+
+**Decision:** Start with academic students and one journey: import, plan, adapt. Expand only on demonstrated demand, retention, technical readiness and willingness to pay. Institutional talks may run in parallel.
 
 - **Preventive measures:**
   - Choose one first segment and one complete journey, for example import, plan, adjust.
@@ -630,29 +690,30 @@ The vision contains a planner, a tutor, a course generator and an institutional 
   - *Start with independent learners.* No Moodle or permissions needed, but the strongest free competition.
   - *Develop all in parallel.* Broadest story, but needs a much larger team and budget.
 - **Related decisions:** PD-02
-- **Decision status:** Pending PM decision
+- **Needs validation:** Evidence for each gate.
+- **Decision status:** PM-confirmed (provisional)
 
 ## 7. Residual risk
 
-Estimates if the proposed responses are approved and work.
+Estimates if the approved responses are carried out and work.
 
-| ID | Risk | Before | P | I | After | Severity | Reason |
-|---|---|---|---|---|---|---|---|
-| R-14 | Users try it but do not stay or pay | 16 | 3 | 4 | **12** | 🟠 High | Early tests show sooner what people want. They cannot create demand, so this stays high. |
-| R-06 | Private learning information reaches the wrong person | 15 | 2 | 5 | **10** | 🟠 High | Controls reduce probability. The impact of exposure stays critical. |
-| R-05 | Students hide from the assistant their lecturers can learn from | 16 | 3 | 3 | **9** | 🟡 Medium | Clear separation helps, but the conflict of interests does not disappear. |
-| R-09 | Institutions show interest but do not buy | 12 | 3 | 3 | **9** | 🟡 Medium | Better qualification saves effort, but the decision stays with the institution. |
-| R-02 | Plans are built on wrong academic data | 16 | 2 | 4 | **8** | 🟡 Medium | Confirmation catches most critical errors. Late changes by lecturers can still be missed, and the harm would be the same. |
-| R-04 | A student is wrongly identified as struggling | 16 | 2 | 4 | **8** | 🟡 Medium | Better evidence and student review make errors rarer. An error that reaches a lecturer would still be serious. |
-| R-13 | Students feel prepared but have learned less | 12 | 2 | 4 | **8** | 🟡 Medium | Guided design has helped elsewhere. Our own effect stays uncertain until it is measured. |
-| R-15 | We build four products before one works | 20 | 2 | 4 | **8** | 🟡 Medium | A clear order removes most of the cause. Pressure to widen the scope will return. |
-| R-01 | The AI prioritizes the wrong work | 12 | 2 | 3 | **6** | 🟡 Medium | Checks stop the clear errors. Differences of judgement remain, but the user can see and change them. |
-| R-03 | The AI teaches something false, with a convincing source | 12 | 3 | 2 | **6** | 🟡 Medium | Grounding and checks reduce serious errors. Small ones will remain, and the source lets users check them. |
-| R-07 | AI usage costs more than customers pay | 12 | 2 | 3 | **6** | 🟡 Medium | Limits and measurement cap the loss. Provider prices and usage can still change. |
-| R-10 | The extension costs us the official Moodle partnership | 9 | 3 | 2 | **6** | 🟡 Medium | Open rules lower the conflict. Platform changes still happen, but import can be replaced. |
-| R-11 | Content owners object to our use of their material | 9 | 2 | 3 | **6** | 🟡 Medium | Private use and quick removal limit claims, but user behaviour cannot be fully controlled. |
-| R-12 | Lecturers see a homework machine, not a tutor | 12 | 2 | 3 | **6** | 🟡 Medium | Guided help lowers the conflict. Determined users can still misuse any AI tool. |
-| R-08 | AI help disappears in exam week | 9 | 2 | 2 | **4** | 🟢 Low | Planning stays available; tutoring may still be limited for a short time. |
+| ID | Risk | Before | P | I | After | Severity | Why probability changes | Why impact changes |
+|---|---|---|---|---|---|---|---|---|
+| R-14 | Users try it but do not stay or pay | 16 | 3 | 4 | **12** | 🟠 High | 4 → 3: early tests remove features nobody wants. | Stays 4: without paying or returning users the business still fails. |
+| R-06 | Private learning information reaches the wrong person | 15 | 2 | 5 | **10** | 🟠 High | 3 → 2: the main routes to exposure are closed and tested. | Stays 5: exposure cannot be undone. |
+| R-05 | Students hide difficulties they fear lecturers will see | 16 | 3 | 3 | **9** | 🟡 Medium | 4 → 3: students can see what stays private, but PD-09 is open and trust must be earned. | 4 → 3: if students still hold back, the institutional offer keeps its value. |
+| R-09 | Institutions show interest but do not buy | 12 | 3 | 3 | **9** | 🟡 Medium | 4 → 3: meeting the budget owner early removes weak leads. | Stays 3: the segment is still lost if no institution buys. |
+| R-02 | Plans are built on wrong academic data | 16 | 2 | 4 | **8** | 🟡 Medium | 4 → 2: the values that matter most are checked by the person who can verify them. | Stays 4: a wrong exam date that slips through does the same harm. |
+| R-13 | Students feel prepared but have learned less | 12 | 2 | 4 | **8** | 🟡 Medium | 3 → 2: the same design idea avoided the harm in published research. | Stays 4: if learning is weak, the core promise still fails. |
+| R-15 | We build four products before one works | 20 | 2 | 4 | **8** | 🟡 Medium | 4 → 2: the order and the gates are now decided. | 5 → 4: one focused product survives a delay better than four unfinished ones. |
+| R-01 | The AI prioritizes the wrong work | 12 | 2 | 3 | **6** | 🟡 Medium | 3 → 2: checks catch the clear mistakes before the student sees them. | 4 → 3: reasons and override let the student correct a poor plan early. |
+| R-03 | The AI teaches something false, with a convincing source | 12 | 3 | 2 | **6** | 🟡 Medium | 4 → 3: serious errors become rarer, but small ones will still occur over many answers. | 3 → 2: a working source lets the learner find and correct most errors. |
+| R-04 | A student is wrongly identified as struggling | 16 | 2 | 3 | **6** | 🟡 Medium | 4 → 2: more evidence and student review remove many false findings. | 4 → 3: in the first version an error reaches the student, not a lecturer. **Score again before individual AI insights are introduced.** |
+| R-07 | AI usage costs more than customers pay | 12 | 2 | 3 | **6** | 🟡 Medium | 3 → 2: limits and packages tie usage to income. | 4 → 3: a contract limit caps the loss on any one customer. |
+| R-10 | The extension costs us the official Moodle partnership | 9 | 3 | 2 | **6** | 🟡 Medium | Stays 3: platform changes and institutional decisions are outside our control. | 3 → 2: import can be replaced by another method. |
+| R-11 | Content owners object to our use of their material | 9 | 2 | 3 | **6** | 🟡 Medium | 3 → 2: private use gives owners less reason to object. | Stays 3: a valid claim could still limit the notebook. |
+| R-12 | Lecturers see a homework machine, not a tutor | 12 | 2 | 3 | **6** | 🟡 Medium | 3 → 2: the default supports learning, so a ban is harder to justify. | 4 → 3: a lecturer can restrict one assignment instead of banning the product. |
+| R-08 | AI help disappears in exam week | 9 | 2 | 2 | **4** | 🟢 Low | 3 → 2: planning is protected and a second provider is tested. | 3 → 2: what can still fail is tutoring, for a short time. |
 
 ### Matrix after mitigation
 
@@ -661,7 +722,7 @@ Estimates if the proposed responses are approved and work.
 | **5 Very likely** | 🟡 5 | 🟠 10 | 🟠 15 | 🔴 20 | 🔴 25 |
 | **4 Likely** | 🟢 4 | 🟡 8 | 🟠 12 | 🟠 16 | 🔴 20 |
 | **3 Possible** | 🟢 3 | 🟡 6<br>**R-03<br>R-10** | 🟡 9<br>**R-05<br>R-09** | 🟠 12<br>**R-14** | 🟠 15 |
-| **2 Unlikely** | 🟢 2 | 🟢 4<br>**R-08** | 🟡 6<br>**R-01<br>R-07<br>R-11<br>R-12** | 🟡 8<br>**R-02<br>R-04<br>R-13<br>R-15** | 🟠 10<br>**R-06** |
+| **2 Unlikely** | 🟢 2 | 🟢 4<br>**R-08** | 🟡 6<br>**R-01<br>R-04<br>R-07<br>R-11<br>R-12** | 🟡 8<br>**R-02<br>R-13<br>R-15** | 🟠 10<br>**R-06** |
 | **1 Very unlikely** | 🟢 1 | 🟢 2 | 🟢 3 | 🟢 4 | 🟡 5 |
 
 ## 8. Dependencies between risks
@@ -691,33 +752,44 @@ Estimates if the proposed responses are approved and work.
 
 ## 9. Open decisions
 
-Full list: PRD addendum §18. These affect the risk responses most.
+**PD-09 is intentionally unresolved:** *Can students refuse to share AI-derived learning analytics or identified difficulties with their lecturers?* It is for the academic team and the course instructor. No score or response here assumes an answer.
 
-| Decision | Risks | Position |
+### Decided provisionally
+
+| Decision | Outcome | Risks |
 |---|---|---|
-| **PD-09 Can students refuse to share AI-derived difficulties with lecturers?** | R-05, R-04, R-09 | **Intentionally unresolved.** For the team and the course instructor. The register does not assume an answer |
-| PD-02 Order of the segments | R-15, R-14, R-09 | Recommendation: students first |
-| PD-05 Design of AI safeguards | R-01 | Principle decided: AI ranks, safeguards validate |
-| PD-10 Free plan and AI | R-14, R-07 | Open |
-| PD-12, PD-13 Allowance and institutional limits | R-07, R-08 | Measure cost first |
-| PD-14 What still works without allowance | R-08 | Recommendation: planning stays available |
-| PD-17 Detail and dispute of difficulties | R-04, R-05 | Recommendation: the student sees it first |
-| PD-19 Signs of distress in private conversations | R-05, R-06 | Open; needs professional advice |
-| PD-21 Learning help or graded work | R-12, R-13 | Recommendation: guided help |
-| PD-25 Extension where the institution objects | R-10 | Open |
+| PD-02 Segment order | Academic students first; expansion through evidence gates | R-15 |
+| PD-14 Without allowance | Basic replanning stays available | R-08 |
+| PD-17 Dispute of findings | The student reviews first and can dispute. The level of detail shared stays with PD-09 | R-04 |
+| PD-21 Graded work | Guided help by default; lecturers can be stricter | R-12 |
+| PD-24 Conflicting data | Show the conflict; the student confirms high-impact items | R-02 |
+| PD-25 Objecting institution | Pause the extension there | R-10 |
+| PD-26 Automatic changes | Small changes inside AI-planned blocks apply with undo; larger ones are proposed. Manual blocks are never moved | R-01, R-14 |
+
+### Needs external validation or a later commitment
+
+| Topic | Who can settle it | Risks |
+|---|---|---|
+| Lawful basis, consent, retention, minors (PD-09, PD-15, PD-16, PD-20) | Legal and privacy advisers, institutions | R-05, R-06 |
+| Minimum group size (PD-18) | Privacy adviser, after a re-identification test | R-05, R-06 |
+| Budget, prices, allowance and contract limits (PD-04, PD-10–PD-13) | PM, after cost is measured | R-07, R-14 |
+| Rights to process course material (PD-22) | Legal and IP adviser | R-11 |
+| Signs of distress in private chats (PD-19) | Student-support professionals | R-05, R-06 |
+| Accuracy and fairness of identified difficulties | Independent evaluation | R-04 |
 
 ## 10. Presentation candidates
 
-**Preliminary.** The four risks will be selected after the discussions.
+The PM selected **three** risks for the detailed presentation. All 15 appear in its matrix and appendix.
 
-| Candidate | Score | Dimension | Why it is interesting |
+| Risk | Score | Why it was selected | Key management decision |
 |---|---|---|---|
-| R-05 Students hide from the assistant | 16 | Trust and ethics | A real conflict between two customers; linked to the open question for the instructor |
-| R-15 Four products before one works | 20 | Strategy and project management | Highest score; the solution is the courage to postpone |
-| R-07 AI costs more than customers pay | 12 | Finance | Success can increase the loss |
-| R-13 Students feel prepared but learn less | 12 | Educational quality | Surprising, with research evidence |
+| **R-03** AI teaches something false | 12 → 6 | Easy to understand, and central to an AI learning product | How much checking is enough, given its cost |
+| **R-05** Students hide difficulties | 16 → 9 | A real conflict between two customers; not a purely technical problem | Build institutional value on class insights, not on individual exposure |
+| **R-07** AI costs more than customers pay | 12 → 6 | Success itself can cause the loss | Tie usage to income before setting a price |
 
-**Backups:** R-02 (plans built on wrong academic data) and R-12 (a homework machine, not a tutor).
+Together they cover quality, trust and money, and they affect each other: more checking raises cost, and stronger privacy limits what can be sold.
+
+**Backups:** R-15 (four products before one works) and R-02 (wrong academic data).
 
 ## Sources
 
@@ -736,6 +808,7 @@ These sources were read through search summaries. Check the originals before quo
 |---|---|---|
 | 0.1 | 2026-12-16 | First register, focused on the academic implementation |
 | 0.2 | 2026-12-16 | New assessment of the full product. All scores, owners and responses reset. **Risk IDs were reassigned**; use the table below |
+| 1.0 | 2026-12-16 | Mitigations approved as provisional decisions. Conflicts between responses resolved. Residual impact of R-04 lowered from 4 to 3, because lecturers do not receive individual AI insights in the first version. Reasons added for every score change |
 
 | Version 0.1 | Result in 0.2 |
 |---|---|

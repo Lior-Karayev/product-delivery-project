@@ -1,7 +1,7 @@
 # PRD Addendum: Product Vision Expansion
 
 **Product:** Study Planner · **Course:** Product Delivery and Management
-**Version:** 2.0 · **Date:** 2026-12-16
+**Version:** 2.1 · **Date:** 2026-12-16
 **Status:** product direction confirmed by the PM. Not scheduled, and not approved for implementation.
 **Extends:** `KPIS & PRD.docx` (PRD v1.1) and `01_FRD.xlsx` (baseline v3), both unchanged
 **Risks:** [`RISK_REGISTER.md`](RISK_REGISTER.md)
@@ -66,7 +66,7 @@ The PRD's guiding principle still applies (§10): measure how well the product h
 | **Payer** | The student or the institution | The learner | The institution |
 | **Main alternatives** | Moodle, calendars, general AI assistants | General AI assistants, online course platforms | The LMS they have, including Moodle's own AI tools |
 
-The three segments are strategic. They do not need to be served at the same time; the order is open (PD-02).
+The three segments are strategic. They will not be served at the same time: academic students come first (PD-02).
 
 **What must make the product different from a general AI assistant:** it combines real academic data, the learner's history and the learner's actual week, and it keeps the plan up to date. Generating text is not enough of a difference.
 
@@ -132,7 +132,7 @@ Identifiers from version 1.0 are kept. New parents start at FR-13 because FRD v2
 | FR-13.2 | The AI generates a personalized weekly learning schedule | Confirmed |
 | FR-13.3 | Answer "What should I study right now?" with an action that fits the time available, and the reason | Confirmed |
 | FR-13.4 | Users define weekly availability: work shifts, lectures, commitments, unavailable periods and study periods. They can correct time and difficulty estimates | Confirmed |
-| FR-13.5 | Reconsider the schedule when tasks stay unfinished or priorities change. Whether changes apply at once or wait for acceptance is undecided (PD-26) | Confirmed |
+| FR-13.5 | Reconsider the schedule when tasks stay unfinished or priorities change. Small changes apply with undo; larger ones are proposed (PD-26) | Confirmed |
 | FR-13.6 | Show progress against the plan. Completion is never shown as submission (PRD §7) | Confirmed |
 | FR-13.7 | Optional personal goals: desired grades, preferred courses, courses needing attention, prerequisites for future courses, personal objectives | Confirmed |
 | FR-13.8 | Users can override any recommendation and edit the schedule by hand. The AI respects unavailable periods and manual decisions | Confirmed |
@@ -153,7 +153,7 @@ Identifiers from version 1.0 are kept. New parents start at FR-13 because FRD v2
 | FR-14.7 | Identify possible strengths, knowledge gaps and difficulties, and recommend how to improve. Show them as inferences, not facts | Confirmed |
 | FR-14.8 | Tell the student when a possible learning difficulty is identified | Confirmed |
 | FR-14.9 | Ask for explicit permission before recording a difficulty found in a private conversation. This is not permission to disclose it | Confirmed |
-| FR-14.10 | Let the student correct, dispute or delete an identified difficulty | Proposed (PD-17) |
+| FR-14.10 | Let the student review and dispute an identified difficulty; require several observations and show a confidence indicator | Confirmed (PD-17) |
 
 ### FR-15 Academic data and content
 
@@ -164,7 +164,8 @@ Identifiers from version 1.0 are kept. New parents start at FR-13 because FRD v2
 | FR-15.3 | Structured file import and manual entry. FR-02.1 and FR-02.3 are implemented for courses, sections and assignments | Confirmed; partly implemented |
 | FR-15.4 | Extract academic details from syllabi: credits, hours, assessments, weights and dates | Confirmed |
 | FR-15.5 | Label each item as structured, extracted, inferred or user-provided, with its source and date | Confirmed |
-| FR-15.6 | Handle missing, outdated, contradictory and wrongly extracted information (§9) | Confirmed; precedence rules open (PD-24) |
+| FR-15.6 | Handle missing, outdated, contradictory and wrongly extracted information (§9) | Confirmed (PD-24) |
+| FR-15.10 | Short confirmation step for high-impact imported items: exam dates, major deadlines, weights. Unchanged data is not confirmed again | Confirmed (PD-24) |
 | FR-15.7 | Users upload documents, presentations, notes and summaries | Confirmed |
 | FR-15.8 | Personal digital notebook that keeps student material separate from official lecturer material | **Proposed design**, needs refinement (PD-23) |
 | FR-15.9 | Use external educational sources, with references | Confirmed; source policy open (PD-22) |
@@ -190,10 +191,10 @@ Identifiers from version 1.0 are kept. New parents start at FR-13 because FRD v2
 | FR-17.1 | Lecturers provide or mark authorized course material, without duplicating work done in Moodle | Confirmed |
 | FR-17.2 | Course and institutional management capabilities | Confirmed; details to be defined |
 | FR-17.3 | Analysis of combined workload across courses | Future |
-| FR-17.4 | Class-level analytics: common difficulties, topics needing explanation, aggregated performance, common gaps, submission trends | Confirmed; minimum group size open (PD-18) |
-| FR-17.5 | Individual insights for lecturers: subject-specific difficulties, relevant performance indicators and opportunities for support, under a transparency, authorization and privacy framework | Confirmed as intent; **sharing rule undecided (PD-09)** |
+| FR-17.4 | Class-level analytics: common difficulties, topics needing explanation, aggregated performance, common gaps, submission trends | Confirmed as a **core institutional capability**; minimum group size open (PD-18) |
+| FR-17.5 | Individual insights for lecturers: subject-specific difficulties, relevant performance indicators and opportunities for support, under a transparency, authorization and privacy framework | **Later stage.** Only after accuracy, fairness and disclosure requirements are validated; **sharing rule undecided (PD-09)** |
 | FR-17.6 | Institution accounts, roles, permissions and licences | Confirmed |
-| FR-17.7 | Show missing submissions from verified academic data only, never from self-reported completion | Confirmed; data rule proposed |
+| FR-17.7 | Show missing submissions from verified academic data only, never from self-reported completion | Confirmed; available in the first lecturer version |
 | FR-17.8 | Private AI conversations never appear in lecturer or institution views | Confirmed |
 | FR-17.9 | Individual practice scores are not automatically shown to lecturers | Confirmed |
 
@@ -206,7 +207,7 @@ Identifiers from version 1.0 are kept. New parents start at FR-13 because FRD v2
 | FR-18.3 | Additional usage packages | Confirmed; details open (PD-12) |
 | FR-18.4 | Access through an institutional licence | Confirmed; limits open (PD-13) |
 | FR-18.5 | Show the remaining allowance and the cost of large actions before they run | Proposed |
-| FR-18.6 | Keep deadlines, the last plan and manual editing available when the allowance is used up | Proposed (PD-14) |
+| FR-18.6 | Keep deadlines, the last plan and manual editing available when the allowance is used up | Confirmed (PD-14) |
 
 ## 8. Non-functional requirements
 
@@ -222,7 +223,7 @@ NFR-01–NFR-06 remain. No thresholds are set here because none have been measur
 | NFR-12 | AI quality | Evaluation sets for planning, extraction, content and difficulty detection, run before each model or prompt change | Proposed |
 | NFR-13 | Source traceability | Each reference opens the passage it supports; broken or unsupported references are not shown | Proposed |
 | NFR-14 | Confidentiality of conversations | Conversations are technically separated from analytics, not only hidden on screen | Proposed |
-| NFR-15 | Permission records | Permission to record and permission to disclose are stored separately, dated and can be reviewed | Separation confirmed; mechanism proposed |
+| NFR-15 | Permission records | Permissions to record, process, aggregate and disclose are stored separately, dated and can be reviewed | Separation confirmed; mechanism proposed |
 | NFR-16 | Language | AI quality is checked in each supported language. The languages are undecided (PD-27) | Proposed |
 
 ## 9. Data sources and information quality
@@ -266,7 +267,7 @@ NFR-01–NFR-06 remain. No thresholds are set here because none have been measur
 
 **How AI judgement and safeguards work together (principle, not architecture).** Rules answer questions that have a correct answer: is this time free, is this deadline real, did the user lock this block? The AI answers questions of judgement: is a low-credit prerequisite worth more attention this week than a heavy assignment? Rules may reject or flag an AI plan, but they do not replace its ranking. The user has the final word. This keeps the value of AI prioritization while limiting harmful mistakes.
 
-**Academic integrity.** Explaining a topic and writing a graded assignment for the student are different things. Where the boundary lies is undecided (PD-21).
+**Academic integrity.** Explaining a topic and writing a graded assignment for the student are different things. For graded work the assistant guides with questions, hints and similar examples; for ungraded practice it may give full solutions. A lecturer can set a stricter limit (PD-21).
 
 ## 11. Personalization
 
@@ -296,12 +297,16 @@ Six categories of information must stay separate in the product:
 | Student-authorized information | Student's choice | Yes | Within the permission given | Within the permission given |
 | Aggregated analytics | Combined data | — | Yes, above a minimum group size | Yes, above a minimum group size |
 
-**A hidden link to consider.** A shared difficulty can reveal what is meant to stay private. If a lecturer sees "difficulty with recursion" the day after a practice exam, the practice result is effectively disclosed. The sharing rule must cover what can be deduced, not only what is displayed (PD-17).
+**Sequence for lecturers (confirmed).** The first version shows verified academic facts, such as missing submissions, and aggregated class insights. Individual AI-derived insights come later, only after validation. The institutional offer must be valuable through AI access and aggregated insights alone.
+
+**Aggregates can also identify.** Small groups, narrow filters and fresh results can point to one student. Small groups are suppressed, filters are limited, and results are not published immediately (PD-18).
+
+**A hidden link to consider.** A shared difficulty can reveal what is meant to stay private. If a lecturer sees "difficulty with recursion" the day after a practice exam, the practice result is effectively disclosed. The sharing rule must cover what can be deduced, not only what is displayed (PD-09).
 
 ## 13. Privacy
 
 - **Purpose.** Information collected to help a student learn is not automatically available to evaluate that student.
-- **Two separate permissions.** Permission to record a difficulty is not permission to disclose it (FR-14.9).
+- **Four separate permissions.** Permission to *record* information, to *process* it, to include it in an *aggregate*, and to *disclose* it about an individual are different. One never implies another (FR-14.9, NFR-15).
 - **Consent may not be enough by itself.** In February 2026 Israel's Privacy Protection Authority published a position on consent that asks for active steps to ensure free and informed consent where there is a power gap between the parties ([Pearl Cohen summary](https://www.pearlcohen.com/israeli-privacy-regulator-issues-position-paper-on-valid-consent/)). A student and an institution may be such a case. Amendment 13 to the Privacy Protection Law has been in force since August 2025 ([Library of Congress](https://www.loc.gov/item/global-legal-monitor/2025-11-17/israel-amendment-to-privacy-protection-law-goes-into-effect/)). Qualified legal advice is needed; this document is not legal advice.
 - **An example from practice.** The UK [Jisc code of practice](https://www.jisc.ac.uk/guides/code-of-practice-for-learning-analytics) says students will normally be asked for consent to personal interventions based on learning analytics, with exceptions that must be stated and justified.
 - **Data leaving the product.** AI providers process student content. Provider terms, location and retention must be reviewed first.
@@ -384,6 +389,20 @@ KPI-16 is measured without AI help because results achieved with AI help can hid
 | PD-05 | The AI actively evaluates and recommends priorities. **The earlier recommendation that rules rank and AI only explains was rejected.** Safeguards validate the result; their design is open | 2026-12-16 |
 | PD-07 | Several ingestion methods are supported. Official integration is a strategic objective that reduces dependence on the extension | 2026-12-16 |
 
+### Decided provisionally
+
+The PM confirmed PD-02 and the FR-17 sequence, and delegated the other operational questions as provisional project management decisions on 2026-12-16. They can change when evidence is available. They are not legal, privacy, contractual or financial commitments.
+
+| ID | Decision | Basis |
+|---|---|---|
+| PD-02 | Academic students first, with academic data import, intelligent planning and adaptive rescheduling. Expansion depends on demonstrated demand, retention, technical readiness and willingness to pay. Institutional discussions may run in parallel | PM-confirmed |
+| PD-14 | Basic replanning does not use the content allowance. Deadlines, the last valid plan and manual editing always work | Delegated |
+| PD-17 | The student sees a finding first and can dispute it. Several observations and a confidence indicator are required. What may be shared, and in what detail, stays with PD-09 | PM-confirmed |
+| PD-21 | Guided help for graded work; full solutions for ungraded practice; lecturers can set a stricter limit | Delegated |
+| PD-24 | Show conflicts; the student confirms high-impact items. Unchanged data is not confirmed again | PM-confirmed |
+| PD-25 | Pause the extension at an institution that objects, and offer file or manual import | Delegated |
+| PD-26 | Small changes inside AI-planned blocks apply with undo; larger changes are proposed. Manual blocks and unavailable periods are never moved | Delegated |
+
 PD-06, which recommended aggregates only for institutions, is **replaced**: individual insights are intended (FR-17.5), and the sharing rule moves to PD-09.
 
 ### Intentionally unresolved
@@ -396,7 +415,6 @@ PD-06, which recommended aggregates only for institutions, is **replaced**: indi
 
 | ID | Question | Why it matters |
 |---|---|---|
-| PD-02 | In which order are the segments served? | Focus and cost (R-15) |
 | PD-03 | How will the product be piloted with real users? | Evidence for every later decision |
 | PD-04 | Which AI provider and what budget? | R-07, R-08 |
 | PD-08 | Reminder channel: in-app, e-mail or push? | Retention; the baseline asks for e-mail, which simulated sign-in cannot support |
@@ -404,19 +422,13 @@ PD-06, which recommended aggregates only for institutions, is **replaced**: indi
 | PD-11 | Subscription price | R-07, R-14 |
 | PD-12 | How is usage measured? Allowance size, package price, expiry, rollover, expensive operations | R-07, R-08 |
 | PD-13 | Institutional limits: per student or shared pool? Who pays for overuse? | R-07 |
-| PD-14 | What still works when the allowance is used up? Does automatic replanning use it? | R-08 |
 | PD-15 | How long are conversations, practice results and difficulties kept? What happens when a licence or degree ends? | R-06 |
 | PD-16 | Who owns the account and data when a person has both personal and institutional access? | R-05, R-06 |
-| PD-17 | Difficulty sharing: level of detail, confidence, right to dispute, and what can be deduced from it | R-04, R-05 |
 | PD-18 | Minimum group size for class analytics | R-06 |
 | PD-19 | What should the assistant do if a student mentions distress or danger in a private conversation? | Conflicts with complete confidentiality |
 | PD-20 | Minimum age, and the rule for minors | Independent registration is open to anyone |
-| PD-21 | Where is the line between learning help and doing graded work? Can a lecturer set it? | R-12 |
 | PD-22 | Which materials and external sources may be processed, and who confirms the rights? | R-11 |
 | PD-23 | Notebook design: separation, sharing and export | FR-15.8 |
-| PD-24 | Which source wins when data conflicts? | R-02 |
-| PD-25 | Is the extension used at an institution that has not approved it, or has objected? | R-10 |
-| PD-26 | Are schedule changes applied automatically or proposed? | R-01, R-14 |
 | PD-27 | Which languages are supported first? | R-03 |
 
 ## 19. Traceability
@@ -436,3 +448,4 @@ PD-06, which recommended aggregates only for institutions, is **replaced**: indi
 |---|---|---|
 | 1.0 | 2026-12-16 | First addendum |
 | 2.0 | 2026-12-16 | Rebuilt on the PM's full product vision: business model (FR-18), AI-led prioritization, adaptive scheduling, learning assistant, data quality model, independent learning, lecturer insights, privacy categories, PD-09–PD-27. Stage plan and delivery-capacity analysis removed |
+| 2.1 | 2026-12-16 | Provisional decisions PD-02, PD-14, PD-17, PD-21, PD-24, PD-25 and PD-26. Confirmation step (FR-15.10), sequence for lecturer insights, four permissions. PD-09 unchanged and open |
