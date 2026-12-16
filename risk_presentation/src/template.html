@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Study Planner: Project Risk Management</title>
+<style>/*{{CSS}}*/</style>
+</head>
+<body>
+<main id="stage" aria-label="Presentation">
+
+<!-- 1 · Opening -->
+<section class="slide opening" data-steps="0" aria-label="Study Planner, Project Risk Management">
+  <img src="{{IMAGE}}" alt="A student planning the week at a desk, with a calendar and a university connected by a dotted path">
+  <div class="title">
+    <h1>Study<br>Planner</h1>
+    <p>Project Risk Management</p>
+  </div>
+  <ul class="vision">
+    <li>
+      <svg viewBox="0 0 64 64" aria-hidden="true"><rect x="6" y="12" width="44" height="42" rx="7" fill="#F7EFDF"/><path d="M6 24h44" stroke="#C9BFA8" stroke-width="2"/><rect x="12" y="29" width="13" height="8" rx="3" fill="#4DA78F"/><rect x="31" y="29" width="13" height="8" rx="3" fill="#F2B84B"/><rect x="12" y="42" width="13" height="7" rx="3" fill="#E0794D"/><path d="M53 2l2.8 7.2L63 12l-7.2 2.8L53 22l-2.8-7.2L43 12l7.2-2.8z" fill="#F2B84B"/></svg>
+      <span>AI-powered adaptive learning and planning</span>
+    </li>
+    <li>
+      <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M10 54C10 34 54 46 54 26S26 22 26 10" fill="none" stroke="#F2D98F" stroke-width="3" stroke-dasharray="5 5" stroke-linecap="round"/><circle cx="10" cy="54" r="7" fill="#4DA78F"/><circle cx="53" cy="29" r="7" fill="#E0794D"/><path d="M18 4h18l-5 6 5 6H18z" fill="#F2B84B"/></svg>
+      <span>Personalized AI-generated courses</span>
+    </li>
+    <li>
+      <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 6L6 22h52z" fill="#E0794D"/><rect x="8" y="22" width="48" height="5" fill="#F7EFDF"/><g fill="#F7EFDF"><rect x="12" y="38" width="7" height="14"/><rect x="23" y="33" width="7" height="19"/><rect x="34" y="29" width="7" height="23"/><rect x="45" y="36" width="7" height="16"/></g><rect x="6" y="52" width="52" height="6" rx="2" fill="#4DA78F"/></svg>
+      <span>Institutional integration and learning analytics</span>
+    </li>
+  </ul>
+</section>
+
+<!-- 2 · R-03 -->
+<section class="slide wrong" data-steps="2" aria-label="R-03, AI-generated educational misinformation">
+  <header>
+    <p class="rid">R-03</p>
+    <h2>What if the AI teaches the wrong answer?</h2>
+    <p class="lede">It sounds right and cites a source. Students learn it, fail on it, and lose trust.</p>
+  </header>
+  <div class="response" data-in="2">
+    <h3>Our response</h3>
+    <ul>
+      <li>Answer from approved sources</li>
+      <li>Verify every reference before showing it</li>
+      <li>Check practice exams most strictly</li>
+    </ul>
+  </div>
+
+  <div class="desk">
+    <article class="sheet answer">
+      <p class="who">Student</p>
+      <p class="q">How fast is a hash table lookup?</p>
+      <p class="who ai">AI assistant</p>
+      <div class="claims">
+        <p class="claim bad" data-out="2">A lookup is <em>always O(1)</em>, even in the worst case.</p>
+        <p class="claim good" data-in="2">A lookup is <em>O(1) on average</em>, and <em>O(n) in the worst case</em>.</p>
+      </div>
+      <p class="cite"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h7a3 3 0 0 1 2 1 3 3 0 0 1 2-1h7v15h-7a3 3 0 0 0-2 1 3 3 0 0 0-2-1H3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>Course reader, page 112</p>
+      <p class="verdict no" data-in="1" data-out="2"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#C8442F"/><path d="M10 10l12 12M22 10L10 22" stroke="#fff" stroke-width="3.5" stroke-linecap="round"/></svg>The source does not say this</p>
+      <p class="verdict yes" data-in="2"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#1F8A73"/><path d="M9 16.5l5 5L23.500 11" fill="none" stroke="#fff" stroke-width="3.500" stroke-linecap="round" stroke-linejoin="round"/></svg>Checked against page 112</p>
+    </article>
+    <article class="sheet reader" data-in="1">
+      <p class="pg">112</p>
+      <h4>5.3 Hash tables</h4>
+      <i></i><i></i><i class="s"></i>
+      <p class="passage">Lookup takes O(1) time on average. If many keys collide, it can take O(n).</p>
+      <i></i><i></i><i></i><i class="s"></i>
+    </article>
+    <svg class="thread" viewBox="0 0 1040 760" aria-hidden="true"><path pathLength="1" d="M398 512C560 520 540 330 634 330"/></svg>
+  </div>
+  <p class="illus">Invented example for illustration</p>
+  <div class="record" data-risk="R-03"></div>
+</section>
+
+<!-- 3 · R-05 -->
+<section class="slide trust" data-steps="2" aria-label="R-05, student trust and institutional analytics">
+  <header>
+    <p class="rid">R-05</p>
+    <h2>Would you ask for help if your lecturer could see it?</h2>
+  </header>
+  <svg class="scene" viewBox="0 0 1728 560" role="img" aria-label="A class of thirty students. Individual difficulties stay private, and only class-level topics reach the lecturer.">
+    <g data-out="2"><path class="cone" d="M1180 160L478 50A82 82 0 0 0 478 238L1180 180z"/></g>
+    <g id="people"></g>
+    <g class="watch" data-out="2">
+      <path d="M1110 170C1180 70 1400 70 1470 170C1400 270 1180 270 1110 170z" fill="#F7EFDF"/>
+      <circle cx="1262" cy="170" r="64" fill="#2FB39A"/><circle cx="1248" cy="170" r="31" fill="#0E1C35"/><circle cx="1238" cy="157" r="9" fill="#fff"/>
+    </g>
+    <g class="wall" data-in="2">
+      <path d="M790 0V548" stroke="#F2B84B" stroke-width="4" stroke-dasharray="2 13" stroke-linecap="round"/>
+      <circle cx="790" cy="274" r="36" fill="#F2B84B"/><rect x="775" y="270" width="30" height="23" rx="4" fill="#0E1C35"/><path d="M781 270v-7a9 9 0 0 1 18 0v7" fill="none" stroke="#0E1C35" stroke-width="5"/>
+    </g>
+    <g id="dots"></g>
+  </svg>
+  <div class="response" data-in="2"><h3>Our response</h3><p>Share what the class needs, not who needs it.</p><small>Recording, processing, aggregating and disclosing stay four separate permissions.</small></div>
+  <div class="bubble">
+    <p data-out="1">“I still don’t get recursion.”</p>
+    <p data-in="1" data-out="2">“I’m fine, thanks.”</p>
+    <p data-in="2">“I still don’t<br>get recursion.”</p>
+  </div>
+  <p class="watchlabel" data-out="1">The institution wants insight.<br>The student needs a safe place.</p>
+  <ol class="chain" data-in="1" data-out="2">
+    <li>Students hide difficulties</li><li>The data gets worse</li><li>Help comes too late</li>
+  </ol>
+  <p class="side left" data-in="2"><b>Stays private</b>AI conversations and practice scores</p>
+  <p class="side right" data-in="2"><b>Lecturer sees</b>Class topics, without names</p>
+  <div class="topics" data-in="2">
+    <p style="top:0">Recursion</p><p style="top:98px">Pointers</p><p style="top:196px">Complexity</p>
+    <p style="top:292px" class="hid">One more topic is hidden: the group is too small</p>
+  </div>
+  <p class="open" data-in="2"><b>Still open, PD-09</b>Can students refuse to share identified difficulties? For the team and our instructor to decide.</p>
+  <p class="illus">Hypothetical class data</p>
+  <div class="record" data-risk="R-05"></div>
+</section>
+
+<!-- 4 · R-07 -->
+<section class="slide cost" data-steps="2" aria-label="R-07, AI operating costs and financial sustainability">
+  <header>
+    <p class="rid">R-07</p>
+    <h2>What if our most active users cost us money?</h2>
+  </header>
+  <div class="story">
+    <p data-out="1">A subscription brings a <b class="rev">fixed amount</b>. Every AI answer adds <b class="cst">cost</b>.</p>
+    <p data-in="1" data-out="2">In exam weeks everyone studies at once, and <b class="cst">cost passes income</b>.</p>
+    <div class="term" data-out="2"><div id="weeks"></div><p><span>AI use, week by week</span><span>Exams</span></p></div>
+    <div class="response" data-in="2">
+      <h3>Our response</h3>
+      <ul>
+        <li>Renewable allowance, then paid packages</li>
+        <li>A suitable model for each task</li>
+        <li>Usage limits in institutional licences</li>
+      </ul>
+      <p class="link">Checking sources (R-03) also costs money, so checks match the stakes.</p>
+    </div>
+  </div>
+  <svg id="chart" viewBox="0 0 1120 620" role="img" aria-label="Illustrative chart: income is flat while AI cost rises with usage and passes income in exam weeks. With allowances, packages and suitable models, income stays above cost."></svg>
+  <p class="illus">Illustrative model: no real prices or measured costs</p>
+  <div class="record" data-risk="R-07"></div>
+</section>
+
+<!-- 5 · Matrix and summary -->
+<section class="slide summary" data-steps="2" aria-label="Risk table and probability-impact matrix">
+  <div class="view" data-out="1">
+    <h2>Three risks, three owners, three responses</h2>
+    <table id="three"></table>
+    <p class="foot">Score = probability × impact, each from 1 to 5. Residual scores are our estimates. Responsible parties are product roles.</p>
+  </div>
+  <div class="view" data-in="1">
+    <h2 class="swap"><span data-in="1" data-out="2">All 15 risks before our response</span><span data-in="2">All 15 risks after our response</span></h2>
+    <div id="matrix"></div>
+    <p class="key"><i></i>The three risks we presented</p>
+    <aside>
+      <p class="state"><span data-in="1" data-out="2">Initial exposure</span><span data-in="2">Estimated residual risk</span></p>
+      <div id="counts"></div>
+      <ul id="moves"></ul>
+      <p class="takeaway" data-in="2">Quality, trust and cost pull against each other, so we manage them together.</p>
+    </aside>
+  </div>
+</section>
+
+<!-- Appendix -->
+<section class="slide appendix" data-steps="0" data-appendix aria-label="Appendix, risk register, part 1"><h2>Risk register <small>R-01 to R-08</small><span class="bands"></span></h2><table data-rows="0,8"></table></section>
+<section class="slide appendix" data-steps="0" data-appendix aria-label="Appendix, risk register, part 2"><h2>Risk register <small>R-09 to R-15</small><span class="bands"></span></h2><table data-rows="8,15"></table></section>
+
+<nav aria-label="Slides">
+  <div id="progress"></div>
+  <div class="tools">
+    <button id="prev" aria-label="Previous (left arrow)"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <button id="next" aria-label="Next (right arrow or space)"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+    <button id="app" aria-label="Full risk register, appendix (A)">Full register</button>
+    <button id="full" aria-label="Fullscreen (F)"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
+  </div>
+</nav>
+</main>
+<script>const RISKS = /*{{DATA}}*/[];</script>
+<script>/*{{JS}}*/</script>
+</body>
+</html>

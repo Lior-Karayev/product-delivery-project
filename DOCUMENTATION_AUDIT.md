@@ -250,12 +250,13 @@ Other open points, none of which block the plan:
 
 ## 8. Vision expansion and risk register (2026-12-16)
 
-Baseline v3, the PRD v1.1 and all submitted presentations are **unchanged**. Two documents were added:
+Baseline v3, the PRD v1.1 and all submitted presentations are **unchanged**. Two documents and a presentation were added:
 
 | File | What it is | Status |
 |---|---|---|
-| [`PRD_ADDENDUM_VISION_EXPANSION.md`](PRD_ADDENDUM_VISION_EXPANSION.md) | Version 2.0: product vision, business model, FR-13–FR-18, NFR-07–NFR-16, KPI-08–KPI-17, data and privacy model, decisions PD-01–PD-27 | Direction confirmed (PD-01, PD-05, PD-07); other decisions open. Not scheduled |
-| [`RISK_REGISTER.md`](RISK_REGISTER.md) | Version 0.2: 15 product risks with 5×5 matrix, responses, residual risk and risk dependencies | Initial assessment, pending discussion |
+| [`PRD_ADDENDUM_VISION_EXPANSION.md`](PRD_ADDENDUM_VISION_EXPANSION.md) | Version 2.1: product vision, business model, FR-13–FR-18, NFR-07–NFR-16, KPI-08–KPI-17, data and privacy model, decisions PD-01–PD-27 | Direction confirmed; some decisions provisional, PD-09 intentionally open. Not scheduled |
+| [`RISK_REGISTER.md`](RISK_REGISTER.md) | Version 1.0: 15 product risks with 5×5 matrix, responses, residual risk and risk dependencies | Mitigations provisionally approved by the PM |
+| [`risk_presentation/`](risk_presentation/README.md) | Interactive risk management presentation, speaker notes and PDF backup | Uses the values of the risk register |
 
 **Found during the review, not changed** (they need a decision or a regeneration of the baseline):
 
