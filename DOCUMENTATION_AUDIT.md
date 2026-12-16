@@ -245,3 +245,26 @@ Other open points, none of which block the plan:
 | Implementation | `study-planner-app/`: the MVP itself, with its README, architecture (DEC-24) and acceptance results |
 
 **Follow-up for the final release.** FR-03.5 (reminders, Should/stretch) is written as *e-mail* reminders. That needs a real e-mail address, which conflicts with DEC-23. If reminders are ever built in this project, they should be in-app only. This does not affect the MVP.
+
+---
+
+## 8. Vision expansion and risk register (2026-12-16)
+
+Baseline v3, the PRD v1.1 and all submitted presentations are **unchanged**. Two documents were added:
+
+| File | What it is | Status |
+|---|---|---|
+| [`PRD_ADDENDUM_VISION_EXPANSION.md`](PRD_ADDENDUM_VISION_EXPANSION.md) | Version 2.0: product vision, business model, FR-13–FR-18, NFR-07–NFR-16, KPI-08–KPI-17, data and privacy model, decisions PD-01–PD-27 | Direction confirmed (PD-01, PD-05, PD-07); other decisions open. Not scheduled |
+| [`RISK_REGISTER.md`](RISK_REGISTER.md) | Version 0.2: 15 product risks with 5×5 matrix, responses, residual risk and risk dependencies | Initial assessment, pending discussion |
+
+**Found during the review, not changed** (they need a decision or a regeneration of the baseline):
+
+| ID | Finding | Where | Suggested action |
+|---|---|---|---|
+| D-33 | AT-01–AT-18 show "Not Tested" and the MVP work packages "Not Started", although the MVP is implemented and its tests pass | `02_Acceptance_Matrix.xlsx`, `03_Backlog*.xlsx`, Gantt | Update the status in `baseline.py` and regenerate, if the files should show progress and not only the plan |
+| D-34 | The FRD subtitle still says it refines PRD v1.0 | `01_FRD.xlsx`, `baseline.py` | Change to v1.1 at the next regeneration |
+| D-35 | Test counts differ: 44 + 10 in the handoff, 47 + 22 in the latest results | `TECHNICAL_HANDOFF.md`, `ACCEPTANCE_RESULTS.md` | Update the handoff |
+| D-36 | Reminders are specified as e-mail, against DEC-23 | FR-03.5, AT-21 | PD-08 |
+| D-37 | The pilot needs real, lasting use; DEC-23 and the free hosting plan do not allow it | B-10, PT-1, PT-2 | PD-03 |
+| D-38 | `R-01`–`R-08` mean resources in the constraints workbook and risks in the risk register | `04_Constraints_and_Resources.xlsx` | Keep both; the register explains the difference |
+| D-39 | The stakeholder analysis and business model presented earlier are not in the repository | — | Add the originals if they exist; the addendum §4 and §5 do not replace them |
