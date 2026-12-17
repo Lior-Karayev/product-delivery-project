@@ -1,5 +1,7 @@
 # Planning generation (baseline v3)
 
+> Baseline v4 (one expanded MVP) has its own generators in [`v4/`](v4/README.md). The files below stay as they are for baseline v3.
+
 All current planning documents are generated from one data file, so they cannot disagree with each other.
 
 | File | Role |
