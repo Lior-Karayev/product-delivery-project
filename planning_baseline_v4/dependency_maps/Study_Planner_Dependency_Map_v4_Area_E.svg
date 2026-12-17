@@ -1,0 +1,379 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2780" height="1496" viewBox="0 0 2780 1496" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif"><defs><pattern id="hatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="10" height="10" fill="#FBE5D6"/><line x1="0" y1="0" x2="0" y2="10" stroke="#E08A3C" stroke-width="3" stroke-opacity="0.5"/></pattern><pattern id="wait" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><rect width="8" height="8" fill="#E3ECF6"/><line x1="0" y1="0" x2="0" y2="8" stroke="#2F6DA8" stroke-width="2" stroke-opacity="0.45"/></pattern><marker id="acritical" markerWidth="11" markerHeight="11" viewBox="0 0 10 10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L10,5 L0,10 z" fill="#C00000"/></marker><marker id="aMandatory" markerWidth="9" markerHeight="9" viewBox="0 0 10 10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L10,5 L0,10 z" fill="#8A94A6"/></marker><marker id="aExternal" markerWidth="9" markerHeight="9" viewBox="0 0 10 10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L10,5 L0,10 z" fill="#2F6DA8"/></marker><marker id="aDecision" markerWidth="9" markerHeight="9" viewBox="0 0 10 10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L10,5 L0,10 z" fill="#B8860B"/></marker><marker id="aOptional" markerWidth="9" markerHeight="9" viewBox="0 0 10 10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L10,5 L0,10 z" fill="#7B5EA7"/></marker><marker id="aConditional" markerWidth="9" markerHeight="9" viewBox="0 0 10 10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L10,5 L0,10 z" fill="#7B5EA7"/></marker></defs><rect width="2780" height="1496" fill="#FFFFFF"/><text x="24.0" y="44.0" font-size="30" fill="#B0619A" font-weight="bold" text-anchor="start" >Study Planner | Area E: Personalized learning</text>
+<text x="24.0" y="74.0" font-size="17" fill="#5B6473" font-weight="normal" text-anchor="start" >Baseline v4 · 5 work packages · 32 tasks · 143 SP · 286 h · weeks 8.6-31.4 of 59.5. Left to right = logical order, not time scale. A red box without a red arrow waits for the same member, not for a task.</text>
+<path d="M24,103 L66,103" fill="none" stroke="#C00000" stroke-width="3.0" stroke-opacity="1.0"  marker-end="url(#acritical)"/>
+<text x="76.0" y="108.0" font-size="15" fill="#1F2A3C" font-weight="normal" text-anchor="start" >Critical sequence</text>
+<path d="M221.0625,103 L263.0625,103" fill="none" stroke="#8A94A6" stroke-width="1.6" stroke-opacity="1.0"  marker-end="url(#aMandatory)"/>
+<text x="273.1" y="108.0" font-size="15" fill="#1F2A3C" font-weight="normal" text-anchor="start" >Mandatory</text>
+<path d="M373.953125,103 L415.953125,103" fill="none" stroke="#2F6DA8" stroke-width="2.0" stroke-opacity="1.0" stroke-dasharray="9 4" marker-end="url(#aExternal)"/>
+<text x="426.0" y="108.0" font-size="15" fill="#1F2A3C" font-weight="normal" text-anchor="start" >External</text>
+<path d="M510.984375,103 L552.984375,103" fill="none" stroke="#B8860B" stroke-width="2.0" stroke-opacity="1.0" stroke-dasharray="3 4" marker-end="url(#aDecision)"/>
+<text x="563.0" y="108.0" font-size="15" fill="#1F2A3C" font-weight="normal" text-anchor="start" >Decision</text>
+<path d="M650.5,103 L692.5,103" fill="none" stroke="#7B5EA7" stroke-width="1.8" stroke-opacity="1.0" stroke-dasharray="7 5" marker-end="url(#aConditional)"/>
+<text x="702.5" y="108.0" font-size="15" fill="#1F2A3C" font-weight="normal" text-anchor="start" >Optional / conditional</text>
+<polygon points="881.6,94.0 897.6,94.0 906.6,103.0 897.6,112.0 881.6,112.0 872.6,103.0" fill="#FFF4CC" stroke="#B8860B" stroke-width="2" />
+<text x="916.6" y="108.0" font-size="15" fill="#1F2A3C" font-weight="normal" text-anchor="start" >Gate</text>
+<rect x="979.1" y="94.0" width="34.0" height="18.0" rx="0" fill="url(#wait)" stroke="#2F6DA8" stroke-width="1" />
+<text x="1023.1" y="108.0" font-size="15" fill="#1F2A3C" font-weight="normal" text-anchor="start" >External wait</text>
+<rect x="190.0" y="132.0" width="2574.0" height="264.0" rx="6" fill="#FAF1F7" stroke="none" stroke-width="0" />
+<rect x="20.0" y="132.0" width="162.0" height="264.0" rx="6" fill="#B0619A" stroke="none" stroke-width="0" />
+<text x="32.0" y="158.0" font-size="17" fill="#FFFFFF" font-weight="bold" text-anchor="start" >WP-21</text>
+<text x="32.0" y="180.0" font-size="15" fill="#FFFFFF" font-weight="bold" text-anchor="start" >Sources, citations</text>
+<text x="32.0" y="199.0" font-size="15" fill="#FFFFFF" font-weight="bold" text-anchor="start" >and verification</text>
+<text x="32.0" y="222.0" font-size="13" fill="#FFFFFF" font-weight="normal" text-anchor="start" >26 SP · W25-W29</text>
+<rect x="190.0" y="402.0" width="2574.0" height="264.0" rx="6" fill="#FAF1F7" stroke="none" stroke-width="0" />
+<rect x="20.0" y="402.0" width="162.0" height="264.0" rx="6" fill="#B0619A" stroke="none" stroke-width="0" />
+<text x="32.0" y="428.0" font-size="17" fill="#FFFFFF" font-weight="bold" text-anchor="start" >WP-22</text>
+<text x="32.0" y="450.0" font-size="15" fill="#FFFFFF" font-weight="bold" text-anchor="start" >Contextual AI</text>
+<text x="32.0" y="469.0" font-size="15" fill="#FFFFFF" font-weight="bold" text-anchor="start" >assistant</text>
+<text x="32.0" y="492.0" font-size="13" fill="#FFFFFF" font-weight="normal" text-anchor="start" >35 SP · W21-W32</text>
+<rect x="190.0" y="672.0" width="2574.0" height="264.0" rx="6" fill="#FAF1F7" stroke="none" stroke-width="0" />
+<rect x="20.0" y="672.0" width="162.0" height="264.0" rx="6" fill="#B0619A" stroke="none" stroke-width="0" />
+<text x="32.0" y="698.0" font-size="17" fill="#FFFFFF" font-weight="bold" text-anchor="start" >WP-23</text>
+<text x="32.0" y="720.0" font-size="15" fill="#FFFFFF" font-weight="bold" text-anchor="start" >Practice and</text>
+<text x="32.0" y="739.0" font-size="15" fill="#FFFFFF" font-weight="bold" text-anchor="start" >diagnostics</text>
+<text x="32.0" y="762.0" font-size="13" fill="#FFFFFF" font-weight="normal" text-anchor="start" >39 SP · W22-W32</text>
+<rect x="190.0" y="942.0" width="2574.0" height="138.0" rx="6" fill="#FAF1F7" stroke="none" stroke-width="0" />
+<rect x="20.0" y="942.0" width="162.0" height="138.0" rx="6" fill="#B0619A" stroke="none" stroke-width="0" />
+<text x="32.0" y="968.0" font-size="17" fill="#FFFFFF" font-weight="bold" text-anchor="start" >WP-24</text>
+<text x="32.0" y="990.0" font-size="15" fill="#FFFFFF" font-weight="bold" text-anchor="start" >Strengths and</text>
+<text x="32.0" y="1009.0" font-size="15" fill="#FFFFFF" font-weight="bold" text-anchor="start" >learning difficulties</text>
+<text x="32.0" y="1032.0" font-size="13" fill="#FFFFFF" font-weight="normal" text-anchor="start" >26 SP · W23-W31</text>
+<rect x="190.0" y="1086.0" width="2574.0" height="264.0" rx="6" fill="#FAF1F7" stroke="none" stroke-width="0" />
+<rect x="20.0" y="1086.0" width="162.0" height="264.0" rx="6" fill="#B0619A" stroke="none" stroke-width="0" />
+<text x="32.0" y="1112.0" font-size="17" fill="#FFFFFF" font-weight="bold" text-anchor="start" >WP-25</text>
+<text x="32.0" y="1134.0" font-size="15" fill="#FFFFFF" font-weight="bold" text-anchor="start" >Digital notebook</text>
+<text x="32.0" y="1157.0" font-size="13" fill="#FFFFFF" font-weight="normal" text-anchor="start" >17 SP · W9-W27</text>
+<rect x="190.0" y="1356.0" width="2574.0" height="118.0" rx="6" fill="#F5F6F8" stroke="none" stroke-width="0" />
+<rect x="20.0" y="1356.0" width="162.0" height="118.0" rx="6" fill="#5B6473" stroke="none" stroke-width="0" />
+<text x="32.0" y="1382.0" font-size="15" fill="#FFFFFF" font-weight="bold" text-anchor="start" >Decision gates and</text>
+<text x="32.0" y="1401.0" font-size="15" fill="#FFFFFF" font-weight="bold" text-anchor="start" >external waits</text>
+<path d="M880.0,174.0 C917.0,174.0 917.0,190.0 954.0,190.0" fill="none" stroke="#8A94A6" stroke-width="1.6" stroke-opacity="0.9"  marker-end="url(#aMandatory)"/>
+<path d="M506.0,186.0 C543.0,186.0 543.0,310.0 580.0,310.0" fill="none" stroke="#8A94A6" stroke-width="1.6" stroke-opacity="0.9"  marker-end="url(#aMandatory)"/>
+<path d="M506.0,1398.0 C543.0,1398.0 543.0,342.0 580.0,342.0" fill="none" stroke="#B8860B" stroke-width="2.0" stroke-opacity="0.9" stroke-dasharray="3 4" marker-end="url(#aDecision)"/>
+<path d="M880.0,186.0 C917.0,186.0 917.0,316.0 954.0,316.0" fill="none" stroke="#8A94A6" stroke-width="1.6" stroke-opacity="0.9"  marker-end="url(#aMandatory)"/>
+<path d="M1254.0,174.0 C1291.0,174.0 1291.0,178.7 1328.0,178.7" fill="none" stroke="#8A94A6" stroke-width="1.6" stroke-opacity="0.9"  marker-end="url(#aMandatory)"/>
+<path d="M880.0,300.0 C914.0,300.0 902.0,137.0 930.0,137.0 L1288.0,137.0 C1310.0,137.0 1296.0,200.0 1328.0,200.0" fill="none" stroke="#8A94A6" stroke-width="1.6" stroke-opacity="0.9"  marker-end="url(#aMandatory)"/>
+<path d="M1254.0,300.0 C1291.0,300.0 1291.0,221.3 1328.0,221.3" fill="none" stroke="#8A94A6" stroke-width="1.6" stroke-opacity="0.9"  marker-end="url(#aMandatory)"/>
+<path d="M880.0,198.0 C917.0,198.0 917.0,454.0 954.0,454.0" fill="none" stroke="#8A94A6" stroke-width="1.6" stroke-opacity="0.9"  marker-end="url(#aMandatory)"/>
+<path d="M506.0,444.0 C540.0,444.0 528.0,407.0 556.0,407.0 L914.0,407.0 C936.0,407.0 922.0,486.0 954.0,486.0" fill="none" stroke="#8A94A6" stroke-width="1.6" stroke-opacity="0.9"  marker-end="url(#aMandatory)"/>
+<path d="M1254.0,444.0 C1291.0,444.0 1291.0,460.0 1328.0,460.0" fill="none" stroke="#8A94A6" stroke-width="1.6" stroke-opacity="0.9"  marker-end="url(#aMandatory)"/>
+<path d="M1254.0,1398.0 C1291.0,1398.0 1291.0,612.0 1328.0,612.0" fill="none" stroke="#B8860B" stroke-width="2.0" stroke-opacity="0.9" stroke-dasharray="3 4" marker-end="url(#aDecision)"/>
+<path d="M506.0,456.0 C543.0,456.0 543.0,460.0 580.0,460.0" fill="none" stroke="#8A94A6" stroke-width="1.6" stroke-opacity="0.9"  marker-end="url(#aMandatory)"/>
+<path d="M1254.0,186.0 C1288.0,186.0 1276.0,407.0 1304.0,407.0 L1662.0,407.0 C1684.0,407.0 1670.0,454.0 1702.0,454.0" fill="none" stroke="#8A94A6" stroke-width="1.6" stroke-opacity="0.9"  marker-end="url(#aMandatory)"/>
+<path d="M1628.0,444.0 C1665.0,444.0 1665.0,486.0 1702.0,486.0" fill="none" stroke="#8A94A6" stroke-width="1.6" stroke-opacity="0.9"  marker-end="url(#aMandatory)"/>
+<path d="M880.0,444.0 C914.0,444.0 902.0,407.0 930.0,407.0 L2036.0,407.0 C2058.0,407.0 2044.0,448.7 2076.0,448.7" fill="none" stroke="#8A94A6" stroke-width="1.6" stroke-opacity="0.9"  marker-end="url(#aMandatory)"/>
+<path d="M2002.0,444.0 C2039.0,444.0 2039.0,470.0 2076.0,470.0" fill="none" stroke="#8A94A6" stroke-width="1.6" stroke-opacity="0.9"  marker-end="url(#aMandatory)"/>
+<path d="M1628.0,570.0 C1662.0,570.0 1650.0,407.0 1678.0,407.0 L2036.0,407.0 C2058.0,407.0 2044.0,491.3 2076.0,491.3" fill="none" stroke="#8A94A6" stroke-width="1.6" stroke-opacity="0.9"  marker-end="url(#aMandatory)"/>
+<path d="M1254.0,714.0 C1291.0,714.0 1291.0,730.0 1328.0,730.0" fill="none" stroke="#8A94A6" stroke-width="1.6" stroke-opacity="0.9"  marker-end="url(#aMandatory)"/>
+<path d="M506.0,726.0 C540.0,726.0 528.0,803.0 556.0,803.0 L1288.0,803.0 C1310.0,803.0 1296.0,882.0 1328.0,882.0" fill="none" stroke="#8A94A6" stroke-width="1.6" stroke-opacity="0.9"  marker-end="url(#aMandatory)"/>
+<path d="M1628.0,726.0 C1665.0,726.0 1665.0,850.0 1702.0,850.0" fill="none" stroke="#8A94A6" stroke-width="1.6" stroke-opacity="0.9"  marker-end="url(#aMandatory)"/>
+<path d="M506.0,738.0 C540.0,738.0 528.0,803.0 556.0,803.0 L1662.0,803.0 C1684.0,803.0 1670.0,882.0 1702.0,882.0" fill="none" stroke="#8A94A6" stroke-width="1.6" stroke-opacity="0.9"  marker-end="url(#aMandatory)"/>
+<path d="M506.0,714.0 C543.0,714.0 543.0,730.0 580.0,730.0" fill="none" stroke="#8A94A6" stroke-width="1.6" stroke-opacity="0.9"  marker-end="url(#aMandatory)"/>
+<path d="M1628.0,714.0 C1665.0,714.0 1665.0,730.0 1702.0,730.0" fill="none" stroke="#8A94A6" stroke-width="1.6" stroke-opacity="0.9"  marker-end="url(#aMandatory)"/>
+<path d="M880.0,714.0 C914.0,714.0 902.0,677.0 930.0,677.0 L2036.0,677.0 C2058.0,677.0 2044.0,716.0 2076.0,716.0" fill="none" stroke="#8A94A6" stroke-width="1.6" stroke-opacity="0.9"  marker-end="url(#aMandatory)"/>
+<path d="M2002.0,714.0 C2039.0,714.0 2039.0,732.0 2076.0,732.0" fill="none" stroke="#8A94A6" stroke-width="1.6" stroke-opacity="0.9"  marker-end="url(#aMandatory)"/>
+<path d="M1628.0,840.0 C1662.0,840.0 1650.0,677.0 1678.0,677.0 L2036.0,677.0 C2058.0,677.0 2044.0,748.0 2076.0,748.0" fill="none" stroke="#8A94A6" stroke-width="1.6" stroke-opacity="0.9"  marker-end="url(#aMandatory)"/>
+<path d="M2002.0,840.0 C2039.0,840.0 2039.0,764.0 2076.0,764.0" fill="none" stroke="#8A94A6" stroke-width="1.6" stroke-opacity="0.9"  marker-end="url(#aMandatory)"/>
+<path d="M506.0,750.0 C543.0,750.0 543.0,1000.0 580.0,1000.0" fill="none" stroke="#8A94A6" stroke-width="1.6" stroke-opacity="0.9"  marker-end="url(#aMandatory)"/>
+<path d="M1628.0,852.0 C1665.0,852.0 1665.0,994.0 1702.0,994.0" fill="none" stroke="#8A94A6" stroke-width="1.6" stroke-opacity="0.9"  marker-end="url(#aMandatory)"/>
+<path d="M880.0,984.0 C914.0,984.0 902.0,947.0 930.0,947.0 L1662.0,947.0 C1684.0,947.0 1670.0,1026.0 1702.0,1026.0" fill="none" stroke="#8A94A6" stroke-width="1.6" stroke-opacity="0.9"  marker-end="url(#aMandatory)"/>
+<path d="M880.0,996.0 C917.0,996.0 917.0,1000.0 954.0,1000.0" fill="none" stroke="#8A94A6" stroke-width="1.6" stroke-opacity="0.9"  marker-end="url(#aMandatory)"/>
+<path d="M1254.0,984.0 C1291.0,984.0 1291.0,1000.0 1328.0,1000.0" fill="none" stroke="#8A94A6" stroke-width="1.6" stroke-opacity="0.9"  marker-end="url(#aMandatory)"/>
+<path d="M2002.0,984.0 C2039.0,984.0 2039.0,1000.0 2076.0,1000.0" fill="none" stroke="#8A94A6" stroke-width="1.6" stroke-opacity="0.9"  marker-end="url(#aMandatory)"/>
+<path d="M1628.0,984.0 C1662.0,984.0 1650.0,947.0 1678.0,947.0 L2410.0,947.0 C2432.0,947.0 2418.0,994.0 2450.0,994.0" fill="none" stroke="#8A94A6" stroke-width="1.6" stroke-opacity="0.9"  marker-end="url(#aMandatory)"/>
+<path d="M2376.0,984.0 C2413.0,984.0 2413.0,1026.0 2450.0,1026.0" fill="none" stroke="#8A94A6" stroke-width="1.6" stroke-opacity="0.9"  marker-end="url(#aMandatory)"/>
+<path d="M880.0,1398.0 C917.0,1398.0 917.0,1138.0 954.0,1138.0" fill="none" stroke="#B8860B" stroke-width="2.0" stroke-opacity="0.9" stroke-dasharray="3 4" marker-end="url(#aDecision)"/>
+<path d="M506.0,1410.0 C540.0,1410.0 528.0,1091.0 556.0,1091.0 L914.0,1091.0 C936.0,1091.0 922.0,1170.0 954.0,1170.0" fill="none" stroke="#B8860B" stroke-width="2.0" stroke-opacity="0.9" stroke-dasharray="3 4" marker-end="url(#aDecision)"/>
+<path d="M1254.0,1128.0 C1291.0,1128.0 1291.0,1144.0 1328.0,1144.0" fill="none" stroke="#8A94A6" stroke-width="1.6" stroke-opacity="0.9"  marker-end="url(#aMandatory)"/>
+<path d="M880.0,222.0 C914.0,222.0 902.0,1217.0 930.0,1217.0 L1288.0,1217.0 C1310.0,1217.0 1296.0,1264.0 1328.0,1264.0" fill="none" stroke="#8A94A6" stroke-width="1.6" stroke-opacity="0.9"  marker-end="url(#aMandatory)"/>
+<path d="M1254.0,1140.0 C1291.0,1140.0 1291.0,1296.0 1328.0,1296.0" fill="none" stroke="#8A94A6" stroke-width="1.6" stroke-opacity="0.9"  marker-end="url(#aMandatory)"/>
+<path d="M1628.0,1128.0 C1665.0,1128.0 1665.0,1138.0 1702.0,1138.0" fill="none" stroke="#8A94A6" stroke-width="1.6" stroke-opacity="0.9"  marker-end="url(#aMandatory)"/>
+<path d="M1628.0,1254.0 C1665.0,1254.0 1665.0,1170.0 1702.0,1170.0" fill="none" stroke="#8A94A6" stroke-width="1.6" stroke-opacity="0.9"  marker-end="url(#aMandatory)"/>
+<path d="M506.0,1128.0 C543.0,1128.0 543.0,1404.0 580.0,1404.0" fill="none" stroke="#8A94A6" stroke-width="1.6" stroke-opacity="0.9"  marker-end="url(#aMandatory)"/>
+<path d="M2376.0,714.0 C2413.0,714.0 2413.0,1403.0 2450.0,1403.0" fill="none" stroke="#8A94A6" stroke-width="1.6" stroke-opacity="0.9"  marker-end="url(#aMandatory)"/>
+<path d="M2376.0,996.0 C2413.0,996.0 2413.0,1425.0 2450.0,1425.0" fill="none" stroke="#8A94A6" stroke-width="1.6" stroke-opacity="0.9"  marker-end="url(#aMandatory)"/>
+<path d="M506.0,174.0 C543.0,174.0 543.0,190.0 580.0,190.0" fill="none" stroke="#C00000" stroke-width="3.0" stroke-opacity="1"  marker-end="url(#acritical)"/>
+<path d="M1254.0,456.0 C1291.0,456.0 1291.0,580.0 1328.0,580.0" fill="none" stroke="#C00000" stroke-width="3.0" stroke-opacity="1"  marker-end="url(#acritical)"/>
+<path d="M880.0,210.0 C917.0,210.0 917.0,730.0 954.0,730.0" fill="none" stroke="#C00000" stroke-width="3.0" stroke-opacity="1"  marker-end="url(#acritical)"/>
+<path d="M1254.0,726.0 C1291.0,726.0 1291.0,850.0 1328.0,850.0" fill="none" stroke="#C00000" stroke-width="3.0" stroke-opacity="1"  marker-end="url(#acritical)"/>
+<rect x="206.0" y="144.0" width="300.0" height="112.0" rx="5" fill="#FFFFFF" stroke="#C00000" stroke-width="3" />
+<rect x="208.0" y="146.0" width="296.0" height="20.0" rx="3" fill="#FBE9E9" stroke="none" stroke-width="0" />
+<text x="215.0" y="161.0" font-size="14" fill="#C00000" font-weight="bold" text-anchor="start" >21.01</text>
+<text x="497.0" y="161.0" font-size="12.5" fill="#1F2A3C" font-weight="normal" text-anchor="end" >M3 · 5 SP · 10 h · W25-W26</text>
+<text x="215.0" y="183.0" font-size="14" fill="#1F2A3C" font-weight="bold" text-anchor="start" >Private search index for each user</text>
+<line x1="214.0" y1="212.0" x2="498.0" y2="212.0" stroke="#E4E8EF" stroke-width="1" />
+<text x="215.0" y="228.0" font-size="12" fill="#1F3864" font-weight="normal" text-anchor="start" >needs from other areas: 05.04, 13.03, 15.02</text>
+<text x="215.0" y="244.0" font-size="12" fill="#5B6473" font-weight="normal" text-anchor="start" >feeds other areas: none</text>
+<rect x="580.0" y="144.0" width="300.0" height="112.0" rx="5" fill="#FFFFFF" stroke="#C00000" stroke-width="3" />
+<rect x="582.0" y="146.0" width="296.0" height="20.0" rx="3" fill="#FBE9E9" stroke="none" stroke-width="0" />
+<text x="589.0" y="161.0" font-size="14" fill="#C00000" font-weight="bold" text-anchor="start" >21.02</text>
+<text x="871.0" y="161.0" font-size="12.5" fill="#1F2A3C" font-weight="normal" text-anchor="end" >M3 · 5 SP · 10 h · W26</text>
+<text x="589.0" y="183.0" font-size="14" fill="#1F2A3C" font-weight="bold" text-anchor="start" >Answers with passage-level sources</text>
+<line x1="588.0" y1="212.0" x2="872.0" y2="212.0" stroke="#E4E8EF" stroke-width="1" />
+<text x="589.0" y="228.0" font-size="12" fill="#5B6473" font-weight="normal" text-anchor="start" >needs from other areas: none</text>
+<text x="589.0" y="244.0" font-size="12" fill="#5B6473" font-weight="normal" text-anchor="start" >feeds other areas: 26.03</text>
+<rect x="954.0" y="144.0" width="300.0" height="112.0" rx="5" fill="#FFFFFF" stroke="#B0619A" stroke-width="1.8" />
+<rect x="956.0" y="146.0" width="296.0" height="20.0" rx="3" fill="#FAF1F7" stroke="none" stroke-width="0" />
+<text x="963.0" y="161.0" font-size="14" fill="#1F2A3C" font-weight="bold" text-anchor="start" >21.03</text>
+<text x="1245.0" y="161.0" font-size="12.5" fill="#1F2A3C" font-weight="normal" text-anchor="end" >M4 · 5 SP · 10 h · W27-W28</text>
+<text x="963.0" y="183.0" font-size="14" fill="#1F2A3C" font-weight="bold" text-anchor="start" >Check that each source supports the</text>
+<text x="963.0" y="200.0" font-size="14" fill="#1F2A3C" font-weight="bold" text-anchor="start" >claim</text>
+<line x1="962.0" y1="212.0" x2="1246.0" y2="212.0" stroke="#E4E8EF" stroke-width="1" />
+<text x="963.0" y="228.0" font-size="12" fill="#5B6473" font-weight="normal" text-anchor="start" >needs from other areas: none</text>
+<text x="963.0" y="244.0" font-size="12" fill="#5B6473" font-weight="normal" text-anchor="start" >feeds other areas: 27.01</text>
+<rect x="580.0" y="270.0" width="300.0" height="112.0" rx="5" fill="#FFFFFF" stroke="#B0619A" stroke-width="1.8" />
+<rect x="582.0" y="272.0" width="296.0" height="20.0" rx="3" fill="#FAF1F7" stroke="none" stroke-width="0" />
+<text x="589.0" y="287.0" font-size="14" fill="#1F2A3C" font-weight="bold" text-anchor="start" >21.04</text>
+<text x="871.0" y="287.0" font-size="12.5" fill="#1F2A3C" font-weight="normal" text-anchor="end" >M4 · 5 SP · 10 h · W26</text>
+<text x="589.0" y="309.0" font-size="14" fill="#1F2A3C" font-weight="bold" text-anchor="start" >Approved external sources</text>
+<line x1="588.0" y1="338.0" x2="872.0" y2="338.0" stroke="#E4E8EF" stroke-width="1" />
+<text x="589.0" y="354.0" font-size="12" fill="#5B6473" font-weight="normal" text-anchor="start" >needs from other areas: none</text>
+<text x="589.0" y="370.0" font-size="12" fill="#5B6473" font-weight="normal" text-anchor="start" >feeds other areas: none</text>
+<rect x="954.0" y="270.0" width="300.0" height="112.0" rx="5" fill="#FFFFFF" stroke="#C00000" stroke-width="3" />
+<rect x="956.0" y="272.0" width="296.0" height="20.0" rx="3" fill="#FBE9E9" stroke="none" stroke-width="0" />
+<text x="963.0" y="287.0" font-size="14" fill="#C00000" font-weight="bold" text-anchor="start" >21.05</text>
+<text x="1245.0" y="287.0" font-size="12.5" fill="#1F2A3C" font-weight="normal" text-anchor="end" >M4 · 3 SP · 6 h · W28-W29</text>
+<text x="963.0" y="309.0" font-size="14" fill="#1F2A3C" font-weight="bold" text-anchor="start" >Report and withdraw content</text>
+<line x1="962.0" y1="338.0" x2="1246.0" y2="338.0" stroke="#E4E8EF" stroke-width="1" />
+<text x="963.0" y="354.0" font-size="12" fill="#5B6473" font-weight="normal" text-anchor="start" >needs from other areas: none</text>
+<text x="963.0" y="370.0" font-size="12" fill="#5B6473" font-weight="normal" text-anchor="start" >feeds other areas: none</text>
+<rect x="1328.0" y="144.0" width="300.0" height="112.0" rx="5" fill="#FFFFFF" stroke="#B0619A" stroke-width="1.8" />
+<rect x="1330.0" y="146.0" width="296.0" height="20.0" rx="3" fill="#FAF1F7" stroke="none" stroke-width="0" />
+<text x="1337.0" y="161.0" font-size="14" fill="#1F2A3C" font-weight="bold" text-anchor="start" >21.06</text>
+<text x="1619.0" y="161.0" font-size="12.5" fill="#1F2A3C" font-weight="normal" text-anchor="end" >M1 · 3 SP · 6 h · W29</text>
+<text x="1337.0" y="183.0" font-size="14" fill="#1F2A3C" font-weight="bold" text-anchor="start" >Test sources and withdrawal</text>
+<line x1="1336.0" y1="212.0" x2="1620.0" y2="212.0" stroke="#E4E8EF" stroke-width="1" />
+<text x="1337.0" y="228.0" font-size="12" fill="#1F3864" font-weight="normal" text-anchor="start" >needs from other areas: 16.04</text>
+<text x="1337.0" y="244.0" font-size="12" fill="#5B6473" font-weight="normal" text-anchor="start" >feeds other areas: 39.02</text>
+<rect x="206.0" y="414.0" width="300.0" height="112.0" rx="5" fill="#FFFFFF" stroke="#C00000" stroke-width="3" />
+<rect x="208.0" y="416.0" width="296.0" height="20.0" rx="3" fill="#FBE9E9" stroke="none" stroke-width="0" />
+<text x="215.0" y="431.0" font-size="14" fill="#C00000" font-weight="bold" text-anchor="start" >22.01</text>
+<text x="497.0" y="431.0" font-size="12.5" fill="#1F2A3C" font-weight="normal" text-anchor="end" >M4 · 5 SP · 10 h · W21-W22</text>
+<text x="215.0" y="453.0" font-size="14" fill="#1F2A3C" font-weight="bold" text-anchor="start" >Private conversation service</text>
+<line x1="214.0" y1="482.0" x2="498.0" y2="482.0" stroke="#E4E8EF" stroke-width="1" />
+<text x="215.0" y="498.0" font-size="12" fill="#1F3864" font-weight="normal" text-anchor="start" >needs from other areas: 05.04, 07.02, 15.02</text>
+<text x="215.0" y="514.0" font-size="12" fill="#5B6473" font-weight="normal" text-anchor="start" >feeds other areas: 37.07</text>
+<rect x="954.0" y="414.0" width="300.0" height="112.0" rx="5" fill="#FFFFFF" stroke="#C00000" stroke-width="3" />
+<rect x="956.0" y="416.0" width="296.0" height="20.0" rx="3" fill="#FBE9E9" stroke="none" stroke-width="0" />
+<text x="963.0" y="431.0" font-size="14" fill="#C00000" font-weight="bold" text-anchor="start" >22.02</text>
+<text x="1245.0" y="431.0" font-size="12.5" fill="#1F2A3C" font-weight="normal" text-anchor="end" >M4 · 8 SP · 16 h · W29-W30</text>
+<text x="963.0" y="453.0" font-size="14" fill="#1F2A3C" font-weight="bold" text-anchor="start" >Contextual tutor</text>
+<line x1="962.0" y1="482.0" x2="1246.0" y2="482.0" stroke="#E4E8EF" stroke-width="1" />
+<text x="963.0" y="498.0" font-size="12" fill="#1F3864" font-weight="normal" text-anchor="start" >needs from other areas: 15.04, 18.01</text>
+<text x="963.0" y="514.0" font-size="12" fill="#5B6473" font-weight="normal" text-anchor="start" >feeds other areas: 38.02</text>
+<rect x="1328.0" y="414.0" width="300.0" height="112.0" rx="5" fill="#FFFFFF" stroke="#B0619A" stroke-width="1.8" />
+<rect x="1330.0" y="416.0" width="296.0" height="20.0" rx="3" fill="#FAF1F7" stroke="none" stroke-width="0" />
+<text x="1337.0" y="431.0" font-size="14" fill="#1F2A3C" font-weight="bold" text-anchor="start" >22.03</text>
+<text x="1619.0" y="431.0" font-size="12.5" fill="#1F2A3C" font-weight="normal" text-anchor="end" >M4 · 5 SP · 10 h · W30-W31</text>
+<text x="1337.0" y="453.0" font-size="14" fill="#1F2A3C" font-weight="bold" text-anchor="start" >Integrity mode for graded work</text>
+<line x1="1336.0" y1="482.0" x2="1620.0" y2="482.0" stroke="#E4E8EF" stroke-width="1" />
+<text x="1337.0" y="498.0" font-size="12" fill="#5B6473" font-weight="normal" text-anchor="start" >needs from other areas: none</text>
+<text x="1337.0" y="514.0" font-size="12" fill="#5B6473" font-weight="normal" text-anchor="start" >feeds other areas: 34.03</text>
+<rect x="1328.0" y="540.0" width="300.0" height="112.0" rx="5" fill="#FFFFFF" stroke="#C00000" stroke-width="3" />
+<rect x="1330.0" y="542.0" width="296.0" height="20.0" rx="3" fill="#FBE9E9" stroke="none" stroke-width="0" />
+<text x="1337.0" y="557.0" font-size="14" fill="#C00000" font-weight="bold" text-anchor="start" >22.04</text>
+<text x="1619.0" y="557.0" font-size="12.5" fill="#1F2A3C" font-weight="normal" text-anchor="end" >M3 · 3 SP · 6 h · W30-W31</text>
+<text x="1337.0" y="579.0" font-size="14" fill="#1F2A3C" font-weight="bold" text-anchor="start" >Confirmation and distress response</text>
+<line x1="1336.0" y1="608.0" x2="1620.0" y2="608.0" stroke="#E4E8EF" stroke-width="1" />
+<text x="1337.0" y="624.0" font-size="12" fill="#5B6473" font-weight="normal" text-anchor="start" >needs from other areas: none</text>
+<text x="1337.0" y="640.0" font-size="12" fill="#5B6473" font-weight="normal" text-anchor="start" >feeds other areas: none</text>
+<rect x="580.0" y="414.0" width="300.0" height="112.0" rx="5" fill="#FFFFFF" stroke="#B0619A" stroke-width="1.8" />
+<rect x="582.0" y="416.0" width="296.0" height="20.0" rx="3" fill="#FAF1F7" stroke="none" stroke-width="0" />
+<text x="589.0" y="431.0" font-size="14" fill="#1F2A3C" font-weight="bold" text-anchor="start" >22.05</text>
+<text x="871.0" y="431.0" font-size="12.5" fill="#1F2A3C" font-weight="normal" text-anchor="end" >M2 · 8 SP · 16 h · W22-W24</text>
+<text x="589.0" y="453.0" font-size="14" fill="#1F2A3C" font-weight="bold" text-anchor="start" >Conversation screens with sources</text>
+<line x1="588.0" y1="482.0" x2="872.0" y2="482.0" stroke="#E4E8EF" stroke-width="1" />
+<text x="589.0" y="498.0" font-size="12" fill="#1F3864" font-weight="normal" text-anchor="start" >needs from other areas: 03.05</text>
+<text x="589.0" y="514.0" font-size="12" fill="#5B6473" font-weight="normal" text-anchor="start" >feeds other areas: none</text>
+<rect x="1702.0" y="414.0" width="300.0" height="112.0" rx="5" fill="#FFFFFF" stroke="#B0619A" stroke-width="1.8" />
+<rect x="1704.0" y="416.0" width="296.0" height="20.0" rx="3" fill="#FAF1F7" stroke="none" stroke-width="0" />
+<text x="1711.0" y="431.0" font-size="14" fill="#1F2A3C" font-weight="bold" text-anchor="start" >22.06</text>
+<text x="1993.0" y="431.0" font-size="12.5" fill="#1F2A3C" font-weight="normal" text-anchor="end" >M2 · 3 SP · 6 h · W31</text>
+<text x="1711.0" y="453.0" font-size="14" fill="#1F2A3C" font-weight="bold" text-anchor="start" >Evaluate explanations and integrity</text>
+<line x1="1710.0" y1="482.0" x2="1994.0" y2="482.0" stroke="#E4E8EF" stroke-width="1" />
+<text x="1711.0" y="498.0" font-size="12" fill="#1F3864" font-weight="normal" text-anchor="start" >needs from other areas: 16.02, 16.04</text>
+<text x="1711.0" y="514.0" font-size="12" fill="#5B6473" font-weight="normal" text-anchor="start" >feeds other areas: none</text>
+<rect x="2076.0" y="414.0" width="300.0" height="112.0" rx="5" fill="#FFFFFF" stroke="#B0619A" stroke-width="1.8" />
+<rect x="2078.0" y="416.0" width="296.0" height="20.0" rx="3" fill="#FAF1F7" stroke="none" stroke-width="0" />
+<text x="2085.0" y="431.0" font-size="14" fill="#1F2A3C" font-weight="bold" text-anchor="start" >22.07</text>
+<text x="2367.0" y="431.0" font-size="12.5" fill="#1F2A3C" font-weight="normal" text-anchor="end" >M1 · 3 SP · 6 h · W31-W32</text>
+<text x="2085.0" y="453.0" font-size="14" fill="#1F2A3C" font-weight="bold" text-anchor="start" >Test the assistant</text>
+<line x1="2084.0" y1="482.0" x2="2368.0" y2="482.0" stroke="#E4E8EF" stroke-width="1" />
+<text x="2085.0" y="498.0" font-size="12" fill="#5B6473" font-weight="normal" text-anchor="start" >needs from other areas: none</text>
+<text x="2085.0" y="514.0" font-size="12" fill="#5B6473" font-weight="normal" text-anchor="start" >feeds other areas: 02.04</text>
+<rect x="954.0" y="684.0" width="300.0" height="112.0" rx="5" fill="#FFFFFF" stroke="#C00000" stroke-width="3" />
+<rect x="956.0" y="686.0" width="296.0" height="20.0" rx="3" fill="#FBE9E9" stroke="none" stroke-width="0" />
+<text x="963.0" y="701.0" font-size="14" fill="#C00000" font-weight="bold" text-anchor="start" >23.01</text>
+<text x="1245.0" y="701.0" font-size="12.5" fill="#1F2A3C" font-weight="normal" text-anchor="end" >M3 · 8 SP · 16 h · W26-W28</text>
+<text x="963.0" y="723.0" font-size="14" fill="#1F2A3C" font-weight="bold" text-anchor="start" >Generate practice questions</text>
+<line x1="962.0" y1="752.0" x2="1246.0" y2="752.0" stroke="#E4E8EF" stroke-width="1" />
+<text x="963.0" y="768.0" font-size="12" fill="#5B6473" font-weight="normal" text-anchor="start" >needs from other areas: none</text>
+<text x="963.0" y="784.0" font-size="12" fill="#5B6473" font-weight="normal" text-anchor="start" >feeds other areas: none</text>
+<rect x="1328.0" y="684.0" width="300.0" height="112.0" rx="5" fill="#FFFFFF" stroke="#B0619A" stroke-width="1.8" />
+<rect x="1330.0" y="686.0" width="296.0" height="20.0" rx="3" fill="#FAF1F7" stroke="none" stroke-width="0" />
+<text x="1337.0" y="701.0" font-size="14" fill="#1F2A3C" font-weight="bold" text-anchor="start" >23.02</text>
+<text x="1619.0" y="701.0" font-size="12.5" fill="#1F2A3C" font-weight="normal" text-anchor="end" >M3 · 5 SP · 10 h · W28</text>
+<text x="1337.0" y="723.0" font-size="14" fill="#1F2A3C" font-weight="bold" text-anchor="start" >Independent second solution of answer</text>
+<text x="1337.0" y="740.0" font-size="14" fill="#1F2A3C" font-weight="bold" text-anchor="start" >keys</text>
+<line x1="1336.0" y1="752.0" x2="1620.0" y2="752.0" stroke="#E4E8EF" stroke-width="1" />
+<text x="1337.0" y="768.0" font-size="12" fill="#5B6473" font-weight="normal" text-anchor="start" >needs from other areas: none</text>
+<text x="1337.0" y="784.0" font-size="12" fill="#5B6473" font-weight="normal" text-anchor="start" >feeds other areas: 27.02</text>
+<rect x="206.0" y="684.0" width="300.0" height="112.0" rx="5" fill="#FFFFFF" stroke="#B0619A" stroke-width="1.8" />
+<rect x="208.0" y="686.0" width="296.0" height="20.0" rx="3" fill="#FAF1F7" stroke="none" stroke-width="0" />
+<text x="215.0" y="701.0" font-size="14" fill="#1F2A3C" font-weight="bold" text-anchor="start" >23.03</text>
+<text x="497.0" y="701.0" font-size="12.5" fill="#1F2A3C" font-weight="normal" text-anchor="end" >M3 · 5 SP · 10 h · W22-W23</text>
+<text x="215.0" y="723.0" font-size="14" fill="#1F2A3C" font-weight="bold" text-anchor="start" >Assessment engine</text>
+<line x1="214.0" y1="752.0" x2="498.0" y2="752.0" stroke="#E4E8EF" stroke-width="1" />
+<text x="215.0" y="768.0" font-size="12" fill="#1F3864" font-weight="normal" text-anchor="start" >needs from other areas: 05.04, 07.02</text>
+<text x="215.0" y="784.0" font-size="12" fill="#5B6473" font-weight="normal" text-anchor="start" >feeds other areas: none</text>
+<rect x="1328.0" y="810.0" width="300.0" height="112.0" rx="5" fill="#FFFFFF" stroke="#C00000" stroke-width="3" />
+<rect x="1330.0" y="812.0" width="296.0" height="20.0" rx="3" fill="#FBE9E9" stroke="none" stroke-width="0" />
+<text x="1337.0" y="827.0" font-size="14" fill="#C00000" font-weight="bold" text-anchor="start" >23.04</text>
+<text x="1619.0" y="827.0" font-size="12.5" fill="#1F2A3C" font-weight="normal" text-anchor="end" >M4 · 5 SP · 10 h · W28</text>
+<text x="1337.0" y="849.0" font-size="14" fill="#1F2A3C" font-weight="bold" text-anchor="start" >Optional diagnostic assessment</text>
+<line x1="1336.0" y1="878.0" x2="1620.0" y2="878.0" stroke="#E4E8EF" stroke-width="1" />
+<text x="1337.0" y="894.0" font-size="12" fill="#5B6473" font-weight="normal" text-anchor="start" >needs from other areas: none</text>
+<text x="1337.0" y="910.0" font-size="12" fill="#5B6473" font-weight="normal" text-anchor="start" >feeds other areas: 28.01</text>
+<rect x="1702.0" y="810.0" width="300.0" height="112.0" rx="5" fill="#FFFFFF" stroke="#C00000" stroke-width="3" />
+<rect x="1704.0" y="812.0" width="296.0" height="20.0" rx="3" fill="#FBE9E9" stroke="none" stroke-width="0" />
+<text x="1711.0" y="827.0" font-size="14" fill="#C00000" font-weight="bold" text-anchor="start" >23.05</text>
+<text x="1993.0" y="827.0" font-size="12.5" fill="#1F2A3C" font-weight="normal" text-anchor="end" >M3 · 5 SP · 10 h · W31</text>
+<text x="1711.0" y="849.0" font-size="14" fill="#1F2A3C" font-weight="bold" text-anchor="start" >Personal exercises with hints first</text>
+<line x1="1710.0" y1="878.0" x2="1994.0" y2="878.0" stroke="#E4E8EF" stroke-width="1" />
+<text x="1711.0" y="894.0" font-size="12" fill="#5B6473" font-weight="normal" text-anchor="start" >needs from other areas: none</text>
+<text x="1711.0" y="910.0" font-size="12" fill="#5B6473" font-weight="normal" text-anchor="start" >feeds other areas: none</text>
+<rect x="580.0" y="684.0" width="300.0" height="112.0" rx="5" fill="#FFFFFF" stroke="#B0619A" stroke-width="1.8" />
+<rect x="582.0" y="686.0" width="296.0" height="20.0" rx="3" fill="#FAF1F7" stroke="none" stroke-width="0" />
+<text x="589.0" y="701.0" font-size="14" fill="#1F2A3C" font-weight="bold" text-anchor="start" >23.06</text>
+<text x="871.0" y="701.0" font-size="12.5" fill="#1F2A3C" font-weight="normal" text-anchor="end" >M1 · 5 SP · 10 h · W23-W24</text>
+<text x="589.0" y="723.0" font-size="14" fill="#1F2A3C" font-weight="bold" text-anchor="start" >Practice and diagnostic screens</text>
+<line x1="588.0" y1="752.0" x2="872.0" y2="752.0" stroke="#E4E8EF" stroke-width="1" />
+<text x="589.0" y="768.0" font-size="12" fill="#1F3864" font-weight="normal" text-anchor="start" >needs from other areas: 03.05</text>
+<text x="589.0" y="784.0" font-size="12" fill="#5B6473" font-weight="normal" text-anchor="start" >feeds other areas: none</text>
+<rect x="1702.0" y="684.0" width="300.0" height="112.0" rx="5" fill="#FFFFFF" stroke="#B0619A" stroke-width="1.8" />
+<rect x="1704.0" y="686.0" width="296.0" height="20.0" rx="3" fill="#FAF1F7" stroke="none" stroke-width="0" />
+<text x="1711.0" y="701.0" font-size="14" fill="#1F2A3C" font-weight="bold" text-anchor="start" >23.07</text>
+<text x="1993.0" y="701.0" font-size="12.5" fill="#1F2A3C" font-weight="normal" text-anchor="end" >M1 · 3 SP · 6 h · W28-W29</text>
+<text x="1711.0" y="723.0" font-size="14" fill="#1F2A3C" font-weight="bold" text-anchor="start" >Review of sampled exams by subject</text>
+<text x="1711.0" y="740.0" font-size="14" fill="#1F2A3C" font-weight="bold" text-anchor="start" >reviewers</text>
+<line x1="1710.0" y1="752.0" x2="1994.0" y2="752.0" stroke="#E4E8EF" stroke-width="1" />
+<text x="1711.0" y="768.0" font-size="12" fill="#1F3864" font-weight="normal" text-anchor="start" >needs from other areas: 16.04</text>
+<text x="1711.0" y="784.0" font-size="12" fill="#5B6473" font-weight="normal" text-anchor="start" >feeds other areas: none</text>
+<rect x="2076.0" y="684.0" width="300.0" height="112.0" rx="5" fill="#FFFFFF" stroke="#B0619A" stroke-width="1.8" />
+<rect x="2078.0" y="686.0" width="296.0" height="20.0" rx="3" fill="#FAF1F7" stroke="none" stroke-width="0" />
+<text x="2085.0" y="701.0" font-size="14" fill="#1F2A3C" font-weight="bold" text-anchor="start" >23.08</text>
+<text x="2367.0" y="701.0" font-size="12.5" fill="#1F2A3C" font-weight="normal" text-anchor="end" >M2 · 3 SP · 6 h · W31-W32</text>
+<text x="2085.0" y="723.0" font-size="14" fill="#1F2A3C" font-weight="bold" text-anchor="start" >Test practice and diagnostics</text>
+<line x1="2084.0" y1="752.0" x2="2368.0" y2="752.0" stroke="#E4E8EF" stroke-width="1" />
+<text x="2085.0" y="768.0" font-size="12" fill="#5B6473" font-weight="normal" text-anchor="start" >needs from other areas: none</text>
+<text x="2085.0" y="784.0" font-size="12" fill="#5B6473" font-weight="normal" text-anchor="start" >feeds other areas: 02.04, 29.04</text>
+<rect x="580.0" y="954.0" width="300.0" height="112.0" rx="5" fill="#FFFFFF" stroke="#B0619A" stroke-width="1.8" />
+<rect x="582.0" y="956.0" width="296.0" height="20.0" rx="3" fill="#FAF1F7" stroke="none" stroke-width="0" />
+<text x="589.0" y="971.0" font-size="14" fill="#1F2A3C" font-weight="bold" text-anchor="start" >24.01</text>
+<text x="871.0" y="971.0" font-size="12.5" fill="#1F2A3C" font-weight="normal" text-anchor="end" >M3 · 5 SP · 10 h · W23-W24</text>
+<text x="589.0" y="993.0" font-size="14" fill="#1F2A3C" font-weight="bold" text-anchor="start" >Evidence and confidence model</text>
+<line x1="588.0" y1="1022.0" x2="872.0" y2="1022.0" stroke="#E4E8EF" stroke-width="1" />
+<text x="589.0" y="1038.0" font-size="12" fill="#1F3864" font-weight="normal" text-anchor="start" >needs from other areas: 16.05</text>
+<text x="589.0" y="1054.0" font-size="12" fill="#5B6473" font-weight="normal" text-anchor="start" >feeds other areas: none</text>
+<rect x="1702.0" y="954.0" width="300.0" height="112.0" rx="5" fill="#FFFFFF" stroke="#B0619A" stroke-width="1.8" />
+<rect x="1704.0" y="956.0" width="296.0" height="20.0" rx="3" fill="#FAF1F7" stroke="none" stroke-width="0" />
+<text x="1711.0" y="971.0" font-size="14" fill="#1F2A3C" font-weight="bold" text-anchor="start" >24.02</text>
+<text x="1993.0" y="971.0" font-size="12.5" fill="#1F2A3C" font-weight="normal" text-anchor="end" >M3 · 8 SP · 16 h · W28-W30</text>
+<text x="1711.0" y="993.0" font-size="14" fill="#1F2A3C" font-weight="bold" text-anchor="start" >Infer gaps and strengths and recommend</text>
+<text x="1711.0" y="1010.0" font-size="14" fill="#1F2A3C" font-weight="bold" text-anchor="start" >support</text>
+<line x1="1710.0" y1="1022.0" x2="1994.0" y2="1022.0" stroke="#E4E8EF" stroke-width="1" />
+<text x="1711.0" y="1038.0" font-size="12" fill="#5B6473" font-weight="normal" text-anchor="start" >needs from other areas: none</text>
+<text x="1711.0" y="1054.0" font-size="12" fill="#5B6473" font-weight="normal" text-anchor="start" >feeds other areas: 35.01</text>
+<rect x="954.0" y="954.0" width="300.0" height="112.0" rx="5" fill="#FFFFFF" stroke="#B0619A" stroke-width="1.8" />
+<rect x="956.0" y="956.0" width="296.0" height="20.0" rx="3" fill="#FAF1F7" stroke="none" stroke-width="0" />
+<text x="963.0" y="971.0" font-size="14" fill="#1F2A3C" font-weight="bold" text-anchor="start" >24.03</text>
+<text x="1245.0" y="971.0" font-size="12.5" fill="#1F2A3C" font-weight="normal" text-anchor="end" >M3 · 3 SP · 6 h · W30</text>
+<text x="963.0" y="993.0" font-size="14" fill="#1F2A3C" font-weight="bold" text-anchor="start" >Permission, dispute and correction</text>
+<line x1="962.0" y1="1022.0" x2="1246.0" y2="1022.0" stroke="#E4E8EF" stroke-width="1" />
+<text x="963.0" y="1038.0" font-size="12" fill="#1F3864" font-weight="normal" text-anchor="start" >needs from other areas: 37.04</text>
+<text x="963.0" y="1054.0" font-size="12" fill="#5B6473" font-weight="normal" text-anchor="start" >feeds other areas: none</text>
+<rect x="1328.0" y="954.0" width="300.0" height="112.0" rx="5" fill="#FFFFFF" stroke="#B0619A" stroke-width="1.8" />
+<rect x="1330.0" y="956.0" width="296.0" height="20.0" rx="3" fill="#FAF1F7" stroke="none" stroke-width="0" />
+<text x="1337.0" y="971.0" font-size="14" fill="#1F2A3C" font-weight="bold" text-anchor="start" >24.04</text>
+<text x="1619.0" y="971.0" font-size="12.5" fill="#1F2A3C" font-weight="normal" text-anchor="end" >M2 · 5 SP · 10 h · W30-W31</text>
+<text x="1337.0" y="993.0" font-size="14" fill="#1F2A3C" font-weight="bold" text-anchor="start" >Student view of findings</text>
+<line x1="1336.0" y1="1022.0" x2="1620.0" y2="1022.0" stroke="#E4E8EF" stroke-width="1" />
+<text x="1337.0" y="1038.0" font-size="12" fill="#1F3864" font-weight="normal" text-anchor="start" >needs from other areas: 03.05</text>
+<text x="1337.0" y="1054.0" font-size="12" fill="#5B6473" font-weight="normal" text-anchor="start" >feeds other areas: none</text>
+<rect x="2076.0" y="954.0" width="300.0" height="112.0" rx="5" fill="#FFFFFF" stroke="#B0619A" stroke-width="1.8" />
+<rect x="2078.0" y="956.0" width="296.0" height="20.0" rx="3" fill="#FAF1F7" stroke="none" stroke-width="0" />
+<text x="2085.0" y="971.0" font-size="14" fill="#1F2A3C" font-weight="bold" text-anchor="start" >24.05</text>
+<text x="2367.0" y="971.0" font-size="12.5" fill="#1F2A3C" font-weight="normal" text-anchor="end" >M1 · 3 SP · 6 h · W30</text>
+<text x="2085.0" y="993.0" font-size="14" fill="#1F2A3C" font-weight="bold" text-anchor="start" >Measure accuracy and false alarms on</text>
+<text x="2085.0" y="1010.0" font-size="14" fill="#1F2A3C" font-weight="bold" text-anchor="start" >test cases</text>
+<line x1="2084.0" y1="1022.0" x2="2368.0" y2="1022.0" stroke="#E4E8EF" stroke-width="1" />
+<text x="2085.0" y="1038.0" font-size="12" fill="#1F3864" font-weight="normal" text-anchor="start" >needs from other areas: 16.02</text>
+<text x="2085.0" y="1054.0" font-size="12" fill="#5B6473" font-weight="normal" text-anchor="start" >feeds other areas: 36.02</text>
+<rect x="2450.0" y="954.0" width="300.0" height="112.0" rx="5" fill="#FFFFFF" stroke="#B0619A" stroke-width="1.8" />
+<rect x="2452.0" y="956.0" width="296.0" height="20.0" rx="3" fill="#FAF1F7" stroke="none" stroke-width="0" />
+<text x="2459.0" y="971.0" font-size="14" fill="#1F2A3C" font-weight="bold" text-anchor="start" >24.06</text>
+<text x="2741.0" y="971.0" font-size="12.5" fill="#1F2A3C" font-weight="normal" text-anchor="end" >M1 · 2 SP · 4 h · W31</text>
+<text x="2459.0" y="993.0" font-size="14" fill="#1F2A3C" font-weight="bold" text-anchor="start" >Test findings and permissions</text>
+<line x1="2458.0" y1="1022.0" x2="2742.0" y2="1022.0" stroke="#E4E8EF" stroke-width="1" />
+<text x="2459.0" y="1038.0" font-size="12" fill="#5B6473" font-weight="normal" text-anchor="start" >needs from other areas: none</text>
+<text x="2459.0" y="1054.0" font-size="12" fill="#5B6473" font-weight="normal" text-anchor="start" >feeds other areas: 02.04</text>
+<rect x="206.0" y="1098.0" width="300.0" height="112.0" rx="5" fill="#FFFFFF" stroke="#B0619A" stroke-width="1.8" />
+<rect x="208.0" y="1100.0" width="296.0" height="20.0" rx="3" fill="#FAF1F7" stroke="none" stroke-width="0" />
+<text x="215.0" y="1115.0" font-size="14" fill="#1F2A3C" font-weight="bold" text-anchor="start" >25.01</text>
+<text x="497.0" y="1115.0" font-size="12.5" fill="#1F2A3C" font-weight="normal" text-anchor="end" >M2 · 2 SP · 4 h · W9</text>
+<text x="215.0" y="1137.0" font-size="14" fill="#1F2A3C" font-weight="bold" text-anchor="start" >Notebook design proposal</text>
+<line x1="214.0" y1="1166.0" x2="498.0" y2="1166.0" stroke="#E4E8EF" stroke-width="1" />
+<text x="215.0" y="1182.0" font-size="12" fill="#1F3864" font-weight="normal" text-anchor="start" >needs from other areas: 01.02, 03.01</text>
+<text x="215.0" y="1198.0" font-size="12" fill="#5B6473" font-weight="normal" text-anchor="start" >feeds other areas: 41.01</text>
+<rect x="954.0" y="1098.0" width="300.0" height="112.0" rx="5" fill="#FFFFFF" stroke="#B0619A" stroke-width="1.8" />
+<rect x="956.0" y="1100.0" width="296.0" height="20.0" rx="3" fill="#FAF1F7" stroke="none" stroke-width="0" />
+<text x="963.0" y="1115.0" font-size="14" fill="#1F2A3C" font-weight="bold" text-anchor="start" >25.02</text>
+<text x="1245.0" y="1115.0" font-size="12.5" fill="#1F2A3C" font-weight="normal" text-anchor="end" >M3 · 5 SP · 10 h · W24</text>
+<text x="963.0" y="1137.0" font-size="14" fill="#1F2A3C" font-weight="bold" text-anchor="start" >Notebook store and rights confirmation</text>
+<line x1="962.0" y1="1166.0" x2="1246.0" y2="1166.0" stroke="#E4E8EF" stroke-width="1" />
+<text x="963.0" y="1182.0" font-size="12" fill="#1F3864" font-weight="normal" text-anchor="start" >needs from other areas: 13.03</text>
+<text x="963.0" y="1198.0" font-size="12" fill="#5B6473" font-weight="normal" text-anchor="start" >feeds other areas: none</text>
+<rect x="1328.0" y="1098.0" width="300.0" height="112.0" rx="5" fill="#FFFFFF" stroke="#B0619A" stroke-width="1.8" />
+<rect x="1330.0" y="1100.0" width="296.0" height="20.0" rx="3" fill="#FAF1F7" stroke="none" stroke-width="0" />
+<text x="1337.0" y="1115.0" font-size="14" fill="#1F2A3C" font-weight="bold" text-anchor="start" >25.03</text>
+<text x="1619.0" y="1115.0" font-size="12.5" fill="#1F2A3C" font-weight="normal" text-anchor="end" >M2 · 5 SP · 10 h · W24-W25</text>
+<text x="1337.0" y="1137.0" font-size="14" fill="#1F2A3C" font-weight="bold" text-anchor="start" >Notebook screens</text>
+<line x1="1336.0" y1="1166.0" x2="1620.0" y2="1166.0" stroke="#E4E8EF" stroke-width="1" />
+<text x="1337.0" y="1182.0" font-size="12" fill="#1F3864" font-weight="normal" text-anchor="start" >needs from other areas: 03.05</text>
+<text x="1337.0" y="1198.0" font-size="12" fill="#5B6473" font-weight="normal" text-anchor="start" >feeds other areas: none</text>
+<rect x="1328.0" y="1224.0" width="300.0" height="112.0" rx="5" fill="#FFFFFF" stroke="#B0619A" stroke-width="1.8" />
+<rect x="1330.0" y="1226.0" width="296.0" height="20.0" rx="3" fill="#FAF1F7" stroke="none" stroke-width="0" />
+<text x="1337.0" y="1241.0" font-size="14" fill="#1F2A3C" font-weight="bold" text-anchor="start" >25.04</text>
+<text x="1619.0" y="1241.0" font-size="12.5" fill="#1F2A3C" font-weight="normal" text-anchor="end" >M4 · 3 SP · 6 h · W26-W27</text>
+<text x="1337.0" y="1263.0" font-size="14" fill="#1F2A3C" font-weight="bold" text-anchor="start" >Use notes in the assistant and create</text>
+<text x="1337.0" y="1280.0" font-size="14" fill="#1F2A3C" font-weight="bold" text-anchor="start" >summaries</text>
+<line x1="1336.0" y1="1292.0" x2="1620.0" y2="1292.0" stroke="#E4E8EF" stroke-width="1" />
+<text x="1337.0" y="1308.0" font-size="12" fill="#5B6473" font-weight="normal" text-anchor="start" >needs from other areas: none</text>
+<text x="1337.0" y="1324.0" font-size="12" fill="#5B6473" font-weight="normal" text-anchor="start" >feeds other areas: none</text>
+<rect x="1702.0" y="1098.0" width="300.0" height="112.0" rx="5" fill="#FFFFFF" stroke="#B0619A" stroke-width="1.8" />
+<rect x="1704.0" y="1100.0" width="296.0" height="20.0" rx="3" fill="#FAF1F7" stroke="none" stroke-width="0" />
+<text x="1711.0" y="1115.0" font-size="14" fill="#1F2A3C" font-weight="bold" text-anchor="start" >25.05</text>
+<text x="1993.0" y="1115.0" font-size="12.5" fill="#1F2A3C" font-weight="normal" text-anchor="end" >M1 · 2 SP · 4 h · W27</text>
+<text x="1711.0" y="1137.0" font-size="14" fill="#1F2A3C" font-weight="bold" text-anchor="start" >Test the notebook</text>
+<line x1="1710.0" y1="1166.0" x2="1994.0" y2="1166.0" stroke="#E4E8EF" stroke-width="1" />
+<text x="1711.0" y="1182.0" font-size="12" fill="#5B6473" font-weight="normal" text-anchor="start" >needs from other areas: none</text>
+<text x="1711.0" y="1198.0" font-size="12" fill="#5B6473" font-weight="normal" text-anchor="start" >feeds other areas: 02.04</text>
+<polygon points="968.0,1368.0 1240.0,1368.0 1254.0,1414.0 1240.0,1460.0 968.0,1460.0 954.0,1414.0" fill="#FFF4CC" stroke="#B8860B" stroke-width="2" />
+<text x="1104.0" y="1388.0" font-size="13" fill="#7A5B00" font-weight="bold" text-anchor="middle" >G-05 · decision</text>
+<text x="1104.0" y="1404.0" font-size="13" fill="#1F2A3C" font-weight="bold" text-anchor="middle" >Retention, data ownership, distress</text>
+<text x="1104.0" y="1419.0" font-size="13" fill="#1F2A3C" font-weight="bold" text-anchor="middle" >response and minimum age</text>
+<text x="1104.0" y="1451.0" font-size="12" fill="#5B6473" font-weight="normal" text-anchor="middle" >planned W19.8 · latest W20.2</text>
+<polygon points="220.0,1368.0 492.0,1368.0 506.0,1414.0 492.0,1460.0 220.0,1460.0 206.0,1414.0" fill="#FFF4CC" stroke="#B8860B" stroke-width="2" />
+<text x="356.0" y="1388.0" font-size="13" fill="#7A5B00" font-weight="bold" text-anchor="middle" >G-06 · decision · PD-22</text>
+<text x="356.0" y="1404.0" font-size="13" fill="#1F2A3C" font-weight="bold" text-anchor="middle" >Source and content rights policy</text>
+<text x="356.0" y="1451.0" font-size="12" fill="#5B6473" font-weight="normal" text-anchor="middle" >planned W19.8 · latest W23.1</text>
+<polygon points="594.0,1368.0 866.0,1368.0 880.0,1414.0 866.0,1460.0 594.0,1460.0 580.0,1414.0" fill="#FFF4CC" stroke="#B8860B" stroke-width="2" />
+<text x="730.0" y="1388.0" font-size="13" fill="#7A5B00" font-weight="bold" text-anchor="middle" >G-08 · decision · PD-23</text>
+<text x="730.0" y="1404.0" font-size="13" fill="#1F2A3C" font-weight="bold" text-anchor="middle" >Notebook design</text>
+<text x="730.0" y="1451.0" font-size="12" fill="#5B6473" font-weight="normal" text-anchor="middle" >planned W8.9 · latest W23.1</text>
+<rect x="2450.0" y="1368.0" width="300.0" height="92.0" rx="4" fill="url(#wait)" stroke="#2F6DA8" stroke-width="2" />
+<rect x="2455.0" y="1373.0" width="290.0" height="82.0" rx="3" fill="#FFFFFF" stroke="none" stroke-width="0" fill-opacity="0.88"/>
+<text x="2462.0" y="1390.0" font-size="13" fill="#2F6DA8" font-weight="bold" text-anchor="start" >X-12 · external wait · 3 weeks assumed</text>
+<text x="2462.0" y="1409.0" font-size="14" fill="#1F2A3C" font-weight="bold" text-anchor="start" >Volunteer sessions for the difficulty</text>
+<text x="2462.0" y="1426.0" font-size="14" fill="#1F2A3C" font-weight="bold" text-anchor="start" >study</text>
+<text x="2462.0" y="1450.0" font-size="12" fill="#5B6473" font-weight="normal" text-anchor="start" >W32-W35</text></svg>

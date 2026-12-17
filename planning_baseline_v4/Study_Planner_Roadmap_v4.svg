@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2300" height="1266" viewBox="0 0 2300 1266" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif"><defs><pattern id="hatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="10" height="10" fill="#FBE5D6"/><line x1="0" y1="0" x2="0" y2="10" stroke="#E08A3C" stroke-width="3" stroke-opacity="0.5"/></pattern><pattern id="wait" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><rect width="8" height="8" fill="#E3ECF6"/><line x1="0" y1="0" x2="0" y2="8" stroke="#2F6DA8" stroke-width="2" stroke-opacity="0.45"/></pattern><marker id="acritical" markerWidth="11" markerHeight="11" viewBox="0 0 10 10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L10,5 L0,10 z" fill="#C00000"/></marker><marker id="aMandatory" markerWidth="9" markerHeight="9" viewBox="0 0 10 10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L10,5 L0,10 z" fill="#8A94A6"/></marker><marker id="aExternal" markerWidth="9" markerHeight="9" viewBox="0 0 10 10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L10,5 L0,10 z" fill="#2F6DA8"/></marker><marker id="aDecision" markerWidth="9" markerHeight="9" viewBox="0 0 10 10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L10,5 L0,10 z" fill="#B8860B"/></marker><marker id="aOptional" markerWidth="9" markerHeight="9" viewBox="0 0 10 10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L10,5 L0,10 z" fill="#7B5EA7"/></marker><marker id="aConditional" markerWidth="9" markerHeight="9" viewBox="0 0 10 10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L10,5 L0,10 z" fill="#7B5EA7"/></marker></defs><rect width="2300" height="1266" fill="#FFFFFF"/><text x="50.0" y="52.0" font-size="38" fill="#1F3864" font-weight="bold" text-anchor="start" >Study Planner | Product roadmap, baseline v4</text>
+<text x="50.0" y="86.0" font-size="18" fill="#5B6473" font-weight="normal" text-anchor="start" >One expanded MVP, no separate releases. Milestones are internal checkpoints. Coloured stages show the main focus; areas overlap in the detailed plan. Weeks from kick-off, no calendar dates.</text>
+<line x1="50.0" y1="176.0" x2="50.0" y2="190.0" stroke="#8A94A6" stroke-width="1.5" /><text x="50.0" y="168.0" font-size="16" fill="#1F3864" font-weight="bold" text-anchor="start" >start</text>
+<line x1="197.7" y1="176.0" x2="197.7" y2="190.0" stroke="#8A94A6" stroke-width="1.5" /><text x="197.7" y="168.0" font-size="16" fill="#1F3864" font-weight="bold" text-anchor="middle" >week 5</text>
+<line x1="345.4" y1="176.0" x2="345.4" y2="190.0" stroke="#8A94A6" stroke-width="1.5" /><text x="345.4" y="168.0" font-size="16" fill="#1F3864" font-weight="bold" text-anchor="middle" >week 10</text>
+<line x1="493.0" y1="176.0" x2="493.0" y2="190.0" stroke="#8A94A6" stroke-width="1.5" /><text x="493.0" y="168.0" font-size="16" fill="#1F3864" font-weight="bold" text-anchor="middle" >week 15</text>
+<line x1="640.7" y1="176.0" x2="640.7" y2="190.0" stroke="#8A94A6" stroke-width="1.5" /><text x="640.7" y="168.0" font-size="16" fill="#1F3864" font-weight="bold" text-anchor="middle" >week 20</text>
+<line x1="788.4" y1="176.0" x2="788.4" y2="190.0" stroke="#8A94A6" stroke-width="1.5" /><text x="788.4" y="168.0" font-size="16" fill="#1F3864" font-weight="bold" text-anchor="middle" >week 25</text>
+<line x1="936.1" y1="176.0" x2="936.1" y2="190.0" stroke="#8A94A6" stroke-width="1.5" /><text x="936.1" y="168.0" font-size="16" fill="#1F3864" font-weight="bold" text-anchor="middle" >week 30</text>
+<line x1="1083.8" y1="176.0" x2="1083.8" y2="190.0" stroke="#8A94A6" stroke-width="1.5" /><text x="1083.8" y="168.0" font-size="16" fill="#1F3864" font-weight="bold" text-anchor="middle" >week 35</text>
+<line x1="1231.4" y1="176.0" x2="1231.4" y2="190.0" stroke="#8A94A6" stroke-width="1.5" /><text x="1231.4" y="168.0" font-size="16" fill="#1F3864" font-weight="bold" text-anchor="middle" >week 40</text>
+<line x1="1379.1" y1="176.0" x2="1379.1" y2="190.0" stroke="#8A94A6" stroke-width="1.5" /><text x="1379.1" y="168.0" font-size="16" fill="#1F3864" font-weight="bold" text-anchor="middle" >week 45</text>
+<line x1="1526.8" y1="176.0" x2="1526.8" y2="190.0" stroke="#8A94A6" stroke-width="1.5" /><text x="1526.8" y="168.0" font-size="16" fill="#1F3864" font-weight="bold" text-anchor="middle" >week 50</text>
+<line x1="1674.5" y1="176.0" x2="1674.5" y2="190.0" stroke="#8A94A6" stroke-width="1.5" /><text x="1674.5" y="168.0" font-size="16" fill="#1F3864" font-weight="bold" text-anchor="middle" >week 55</text>
+<line x1="1822.2" y1="176.0" x2="1822.2" y2="190.0" stroke="#8A94A6" stroke-width="1.5" /><text x="1822.2" y="168.0" font-size="16" fill="#1F3864" font-weight="bold" text-anchor="middle" >week 60</text>
+<line x1="1969.8" y1="176.0" x2="1969.8" y2="190.0" stroke="#8A94A6" stroke-width="1.5" /><text x="1969.8" y="168.0" font-size="16" fill="#1F3864" font-weight="bold" text-anchor="middle" >week 65</text>
+<line x1="2117.5" y1="176.0" x2="2117.5" y2="190.0" stroke="#8A94A6" stroke-width="1.5" /><text x="2117.5" y="168.0" font-size="16" fill="#1F3864" font-weight="bold" text-anchor="middle" >week 70</text>
+<rect x="51.0" y="190.0" width="243.6" height="130.0" rx="0" fill="#4E8AC8" stroke="none" stroke-width="1" />
+<text x="172.8" y="253.0" font-size="20" fill="#FFFFFF" font-weight="bold" text-anchor="middle" >Foundation</text>
+<text x="172.8" y="276.0" font-size="14" fill="#FFFFFF" font-weight="normal" text-anchor="middle" >architecture, accounts, roles</text>
+<rect x="296.6" y="190.0" width="257.5" height="130.0" rx="0" fill="#2E9C9C" stroke="none" stroke-width="1" />
+<text x="425.3" y="253.0" font-size="20" fill="#FFFFFF" font-weight="bold" text-anchor="middle" >Academic data</text>
+<text x="425.3" y="276.0" font-size="14" fill="#FFFFFF" font-weight="normal" text-anchor="middle" >core, imports, syllabi</text>
+<rect x="556.0" y="190.0" width="113.8" height="130.0" rx="0" fill="#8C74C0" stroke="none" stroke-width="1" />
+<text x="612.9" y="233.0" font-size="20" fill="#FFFFFF" font-weight="bold" text-anchor="middle" >Planning</text>
+<text x="612.9" y="256.0" font-size="20" fill="#FFFFFF" font-weight="bold" text-anchor="middle" >AI</text>
+<text x="612.9" y="279.0" font-size="14" fill="#FFFFFF" font-weight="normal" text-anchor="middle" >priority, weekly</text>
+<text x="612.9" y="296.0" font-size="14" fill="#FFFFFF" font-weight="normal" text-anchor="middle" >plan</text>
+<rect x="671.8" y="190.0" width="303.8" height="130.0" rx="0" fill="#B0619A" stroke="none" stroke-width="1" />
+<text x="823.7" y="244.5" font-size="20" fill="#FFFFFF" font-weight="bold" text-anchor="middle" >Learning assistant</text>
+<text x="823.7" y="267.5" font-size="14" fill="#FFFFFF" font-weight="normal" text-anchor="middle" >Moodle connector on test site, sources, tutor,</text>
+<text x="823.7" y="284.5" font-size="14" fill="#FFFFFF" font-weight="normal" text-anchor="middle" >practice, findings, notebook</text>
+<rect x="977.6" y="190.0" width="313.1" height="130.0" rx="0" fill="#3D6FA3" stroke="none" stroke-width="1" />
+<text x="1134.1" y="253.0" font-size="20" fill="#FFFFFF" font-weight="bold" text-anchor="middle" >Plans, paths, institutions</text>
+<text x="1134.1" y="276.0" font-size="14" fill="#FFFFFF" font-weight="normal" text-anchor="middle" >payments, courses, lecturers</text>
+<rect x="1292.7" y="190.0" width="193.2" height="130.0" rx="0" fill="#A0522D" stroke="none" stroke-width="1" />
+<text x="1389.3" y="253.0" font-size="20" fill="#FFFFFF" font-weight="bold" text-anchor="middle" >Integrate, test</text>
+<text x="1389.3" y="276.0" font-size="14" fill="#FFFFFF" font-weight="normal" text-anchor="middle" >system, security, load</text>
+<rect x="1487.8" y="190.0" width="226.2" height="130.0" rx="0" fill="#E08A3C" stroke="none" stroke-width="1" />
+<text x="1600.9" y="253.0" font-size="20" fill="#FFFFFF" font-weight="bold" text-anchor="middle" >Pilots</text>
+<text x="1600.9" y="276.0" font-size="14" fill="#FFFFFF" font-weight="normal" text-anchor="middle" >students, institution</text>
+<rect x="1716.0" y="190.0" width="90.7" height="130.0" rx="0" fill="#5FA052" stroke="none" stroke-width="1" />
+<text x="1761.3" y="253.0" font-size="20" fill="#FFFFFF" font-weight="bold" text-anchor="middle" >Accept</text>
+<text x="1761.3" y="276.0" font-size="14" fill="#FFFFFF" font-weight="normal" text-anchor="middle" >fixes</text>
+<rect x="1807.7" y="190.0" width="442.3" height="130.0" rx="0" fill="url(#hatch)" stroke="#E08A3C" stroke-width="2.5" stroke-dasharray="9 6"/>
+<text x="2028.8" y="248.0" font-size="22" fill="#8A4513" font-weight="bold" text-anchor="middle" >Schedule buffer</text><text x="2028.8" y="276.0" font-size="20" fill="#8A4513" font-weight="bold" text-anchor="middle" >15.0 weeks</text>
+<line x1="1807.7" y1="320.0" x2="1807.7" y2="400.0" stroke="#C00000" stroke-width="2" />
+<text x="1815.7" y="378.0" font-size="17" fill="#C00000" font-weight="bold" text-anchor="start" >EM-15 · week 59.5</text>
+<text x="1815.7" y="398.0" font-size="15" fill="#1F2A3C" font-weight="bold" text-anchor="start" >Final MVP accepted</text>
+<polygon points="1807.7,303.0 1824.7,320.0 1807.7,337.0 1790.7,320.0" fill="#F5C342" stroke="#C00000" stroke-width="3.5"/>
+<line x1="1715.0" y1="320.0" x2="1715.0" y2="476.0" stroke="#8A94A6" stroke-width="1.2" />
+<text x="1723.0" y="454.0" font-size="17" fill="#1F3864" font-weight="bold" text-anchor="start" >EM-14 · week 56.4</text>
+<text x="1723.0" y="474.0" font-size="15" fill="#1F2A3C" font-weight="normal" text-anchor="start" >Institutional pilot complete</text>
+<polygon points="1715.0,308.0 1727.0,320.0 1715.0,332.0 1703.0,320.0" fill="#F5C342" stroke="#B8860B" stroke-width="2.2"/>
+<line x1="1604.4" y1="320.0" x2="1604.4" y2="570.0" stroke="#8A94A6" stroke-width="1.2" />
+<text x="1612.4" y="530.0" font-size="17" fill="#1F3864" font-weight="bold" text-anchor="start" >EM-13 · week 52.6</text>
+<text x="1612.4" y="550.0" font-size="15" fill="#1F2A3C" font-weight="normal" text-anchor="start" >Student and independent</text>
+<text x="1612.4" y="568.0" font-size="15" fill="#1F2A3C" font-weight="normal" text-anchor="start" >learner pilot complete</text>
+<polygon points="1604.4,308.0 1616.4,320.0 1604.4,332.0 1592.4,320.0" fill="#F5C342" stroke="#B8860B" stroke-width="2.2"/>
+<line x1="1486.8" y1="320.0" x2="1486.8" y2="628.0" stroke="#C00000" stroke-width="2" />
+<text x="1494.8" y="606.0" font-size="17" fill="#C00000" font-weight="bold" text-anchor="start" >EM-11 · week 48.6</text>
+<text x="1494.8" y="626.0" font-size="15" fill="#1F2A3C" font-weight="bold" text-anchor="start" >Engineering-ready MVP</text>
+<polygon points="1486.8,303.0 1503.8,320.0 1486.8,337.0 1469.8,320.0" fill="#F5C342" stroke="#C00000" stroke-width="3.5"/>
+<line x1="1389.0" y1="320.0" x2="1389.0" y2="722.0" stroke="#8A94A6" stroke-width="1.2" />
+<text x="1397.0" y="682.0" font-size="17" fill="#1F3864" font-weight="bold" text-anchor="start" >EM-10 · week 45.3</text>
+<text x="1397.0" y="702.0" font-size="15" fill="#1F2A3C" font-weight="normal" text-anchor="start" >Full system integration</text>
+<text x="1397.0" y="720.0" font-size="15" fill="#1F2A3C" font-weight="normal" text-anchor="start" >complete</text>
+<polygon points="1389.0,308.0 1401.0,320.0 1389.0,332.0 1377.0,320.0" fill="#F5C342" stroke="#B8860B" stroke-width="2.2"/>
+<line x1="1291.7" y1="320.0" x2="1291.7" y2="798.0" stroke="#8A94A6" stroke-width="1.2" />
+<text x="1299.7" y="758.0" font-size="17" fill="#1F3864" font-weight="bold" text-anchor="start" >EM-09 · week 42.0</text>
+<text x="1299.7" y="778.0" font-size="15" fill="#1F2A3C" font-weight="normal" text-anchor="start" >Lecturer analytics and privacy</text>
+<text x="1299.7" y="796.0" font-size="15" fill="#1F2A3C" font-weight="normal" text-anchor="start" >validated</text>
+<polygon points="1291.7,308.0 1303.7,320.0 1291.7,332.0 1279.7,320.0" fill="#F5C342" stroke="#B8860B" stroke-width="2.2"/>
+<line x1="1287.0" y1="320.0" x2="1287.0" y2="874.0" stroke="#8A94A6" stroke-width="1.2" />
+<text x="1295.0" y="834.0" font-size="17" fill="#1F3864" font-weight="bold" text-anchor="start" >EM-08 · week 41.9</text>
+<text x="1295.0" y="854.0" font-size="15" fill="#1F2A3C" font-weight="normal" text-anchor="start" >Institutional capability ready on</text>
+<text x="1295.0" y="872.0" font-size="15" fill="#1F2A3C" font-weight="normal" text-anchor="start" >the sandbox</text>
+<polygon points="1287.0,308.0 1299.0,320.0 1287.0,332.0 1275.0,320.0" fill="#F5C342" stroke="#B8860B" stroke-width="2.2"/>
+<line x1="1273.1" y1="320.0" x2="1273.1" y2="950.0" stroke="#8A94A6" stroke-width="1.2" />
+<text x="1281.1" y="910.0" font-size="17" fill="#1F3864" font-weight="bold" text-anchor="start" >EM-06 · week 41.4</text>
+<text x="1281.1" y="930.0" font-size="15" fill="#1F2A3C" font-weight="normal" text-anchor="start" >Independent course generation</text>
+<text x="1281.1" y="948.0" font-size="15" fill="#1F2A3C" font-weight="normal" text-anchor="start" >validated</text>
+<polygon points="1273.1,308.0 1285.1,320.0 1273.1,332.0 1261.1,320.0" fill="#F5C342" stroke="#B8860B" stroke-width="2.2"/>
+<line x1="1240.7" y1="320.0" x2="1240.7" y2="1026.0" stroke="#8A94A6" stroke-width="1.2" />
+<text x="1248.7" y="986.0" font-size="17" fill="#1F3864" font-weight="bold" text-anchor="start" >EM-07 · week 40.3</text>
+<text x="1248.7" y="1006.0" font-size="15" fill="#1F2A3C" font-weight="normal" text-anchor="start" >Commercial capability ready</text>
+<text x="1248.7" y="1024.0" font-size="15" fill="#1F2A3C" font-weight="normal" text-anchor="start" >(test mode)</text>
+<polygon points="1240.7,308.0 1252.7,320.0 1240.7,332.0 1228.7,320.0" fill="#F5C342" stroke="#B8860B" stroke-width="2.2"/>
+<line x1="976.6" y1="320.0" x2="976.6" y2="418.0" stroke="#8A94A6" stroke-width="1.2" />
+<text x="984.6" y="378.0" font-size="17" fill="#1F3864" font-weight="bold" text-anchor="start" >EM-05 · week 31.4</text>
+<text x="984.6" y="398.0" font-size="15" fill="#1F2A3C" font-weight="normal" text-anchor="start" >Personalized learning assistant</text>
+<text x="984.6" y="416.0" font-size="15" fill="#1F2A3C" font-weight="normal" text-anchor="start" >validated</text>
+<polygon points="976.6,308.0 988.6,320.0 976.6,332.0 964.6,320.0" fill="#F5C342" stroke="#B8860B" stroke-width="2.2"/>
+<line x1="670.8" y1="320.0" x2="670.8" y2="418.0" stroke="#C00000" stroke-width="2" />
+<text x="678.8" y="378.0" font-size="17" fill="#C00000" font-weight="bold" text-anchor="start" >EM-04 · week 21.0</text>
+<text x="678.8" y="398.0" font-size="15" fill="#1F2A3C" font-weight="bold" text-anchor="start" >AI prioritization and adaptive</text>
+<text x="678.8" y="416.0" font-size="15" fill="#1F2A3C" font-weight="bold" text-anchor="start" >planning validated</text>
+<polygon points="670.8,303.0 687.8,320.0 670.8,337.0 653.8,320.0" fill="#F5C342" stroke="#C00000" stroke-width="3.5"/>
+<line x1="555.0" y1="320.0" x2="555.0" y2="494.0" stroke="#8A94A6" stroke-width="1.2" />
+<text x="563.0" y="454.0" font-size="17" fill="#1F3864" font-weight="bold" text-anchor="start" >EM-03 · week 17.1</text>
+<text x="563.0" y="474.0" font-size="15" fill="#1F2A3C" font-weight="normal" text-anchor="start" >Academic data integration</text>
+<text x="563.0" y="492.0" font-size="15" fill="#1F2A3C" font-weight="normal" text-anchor="start" >validated</text>
+<polygon points="555.0,308.0 567.0,320.0 555.0,332.0 543.0,320.0" fill="#F5C342" stroke="#B8860B" stroke-width="2.2"/>
+<line x1="295.6" y1="320.0" x2="295.6" y2="418.0" stroke="#8A94A6" stroke-width="1.2" />
+<text x="303.6" y="378.0" font-size="17" fill="#1F3864" font-weight="bold" text-anchor="start" >EM-02 · week 8.3</text>
+<text x="303.6" y="398.0" font-size="15" fill="#1F2A3C" font-weight="normal" text-anchor="start" >Core infrastructure and</text>
+<text x="303.6" y="416.0" font-size="15" fill="#1F2A3C" font-weight="normal" text-anchor="start" >authentication ready</text>
+<polygon points="295.6,308.0 307.6,320.0 295.6,332.0 283.6,320.0" fill="#F5C342" stroke="#B8860B" stroke-width="2.2"/>
+<line x1="110.2" y1="320.0" x2="110.2" y2="494.0" stroke="#8A94A6" stroke-width="1.2" />
+<text x="118.2" y="454.0" font-size="17" fill="#1F3864" font-weight="bold" text-anchor="start" >EM-01 · week 2.0</text>
+<text x="118.2" y="474.0" font-size="15" fill="#1F2A3C" font-weight="normal" text-anchor="start" >Requirements and architecture</text>
+<text x="118.2" y="492.0" font-size="15" fill="#1F2A3C" font-weight="normal" text-anchor="start" >approved</text>
+<polygon points="110.2,308.0 122.2,320.0 110.2,332.0 98.2,320.0" fill="#F5C342" stroke="#B8860B" stroke-width="2.2"/>
+<text x="50.0" y="1072.0" font-size="19" fill="#2F6DA8" font-weight="bold" text-anchor="start" >Outside the team&#x27;s control (assumed lengths, nothing is agreed)</text>
+<rect x="184.4" y="1088.0" width="590.7" height="24.0" rx="3" fill="url(#wait)" stroke="#2F6DA8" stroke-width="1.5" />
+<text x="785.1" y="1105.0" font-size="15" fill="#1F2A3C" font-weight="normal" text-anchor="start" >X-04 Institution authorizes Moodle API and pilot agreement: 20 weeks; may take 22 weeks longer before the planned end moves (EM-12)</text>
+<rect x="1375.1" y="1120.0" width="88.6" height="24.0" rx="3" fill="url(#wait)" stroke="#2F6DA8" stroke-width="1.5" />
+<text x="1473.7" y="1137.0" font-size="15" fill="#1F2A3C" font-weight="normal" text-anchor="start" >X-05 Independent security test: 3 weeks</text>
+<rect x="1463.1" y="1152.0" width="118.1" height="24.0" rx="3" fill="url(#wait)" stroke="#2F6DA8" stroke-width="1.5" />
+<text x="1591.2" y="1169.0" font-size="15" fill="#1F2A3C" font-weight="normal" text-anchor="start" >X-06 Student pilot: four weeks of use: 4 weeks</text>
+<rect x="1523.9" y="1184.0" width="177.2" height="24.0" rx="3" fill="url(#wait)" stroke="#2F6DA8" stroke-width="1.5" />
+<text x="1711.1" y="1201.0" font-size="15" fill="#1F2A3C" font-weight="normal" text-anchor="start" >X-07 Institutional pilot: six weeks of use: 6 weeks</text>
+<text x="50.0" y="1242.0" font-size="17" fill="#5B6473" font-weight="normal" text-anchor="start" >Plan: 59.5 weeks. Commitment with buffer: 74.5 weeks. Individual AI-derived insights are conditional on PD-09 and a validation study. Planning estimates, not results.</text></svg>

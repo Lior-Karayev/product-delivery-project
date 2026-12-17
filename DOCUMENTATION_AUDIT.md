@@ -269,3 +269,19 @@ Baseline v3, the PRD v1.1 and all submitted presentations are **unchanged**. Two
 | D-37 | The pilot needs real, lasting use; DEC-23 and the free hosting plan do not allow it | B-10, PT-1, PT-2 | PD-03 |
 | D-38 | `R-01`–`R-08` mean resources in the constraints workbook and risks in the risk register | `04_Constraints_and_Resources.xlsx` | Keep both; the register explains the difference |
 | D-39 | The stakeholder analysis and business model presented earlier are not in the repository | — | Add the originals if they exist; the addendum §4 and §5 do not replace them |
+
+---
+
+## 9. Planning baseline v4 (2026-12-17)
+
+The PM decided to plan **one expanded MVP** with all confirmed expansions. The result is in [`planning_baseline_v4/`](planning_baseline_v4/README.md). It is a draft for PM approval.
+
+| Topic | Rule |
+|---|---|
+| Baseline v3 | Unchanged. It stays the record of the submitted eight-week MVP |
+| Location | v4 has its own folder, because the v3 presentation, the risk presentation and the application read the v3 files (DEC-26) |
+| Risk scores | [`RISK_REGISTER.md`](RISK_REGISTER.md) v1.0 is unchanged and matches the risk presentation. The reassessment is in `RISK_REGISTER_v4.md`. **The two differ for R-04, R-09, R-10, R-14 and R-15** |
+| PD-02 and the release order in the addendum | Replaced by the single MVP (DEC-25) |
+| PD-09 | Still intentionally open |
+
+Findings of section 8 in v4: D-34 and D-36 are resolved (new FRD; notification channels are gate G-04). D-37 is resolved by real accounts and persistent hosting. D-38 is resolved: resources are now `RS-`. D-33, D-35 and D-39 concern existing files and stay open.
